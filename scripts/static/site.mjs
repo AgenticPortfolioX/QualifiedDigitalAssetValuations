@@ -83,6 +83,9 @@ article{padding:38px 0 20px}
 .prose tr:nth-child(even) td{background:var(--wash)}
 .prose code{background:var(--wash);padding:1px 5px;border-radius:4px;font-size:.92em}
 .prose img{margin:20px 0;border-radius:8px}
+.post-figure{margin:0 0 30px;padding:0}
+.post-figure img{display:block;width:100%;height:auto;margin:0;border-radius:10px;border:1px solid var(--line);background:var(--wash)}
+.post-figure figcaption{margin-top:8px;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:700}
 .prose hr{border:none;border-top:1px solid var(--line);margin:30px 0}
 
 /* blocks */
@@ -294,6 +297,49 @@ ${gaLoader(CFG.ga4Id)}
 ${mailScript()}
 </body>
 </html>`;
+}
+
+/** Hard SEO limits, measured on the HTML-escaped form because that is what ships. */
+const escLen = (t) =>
+  t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').length;
+
+export function clampTitle(s, max = 60) {
+  const t = String(s || '').replace(/\s+/g, ' ').trim();
+  if (escLen(t) <= max) return t;
+  let cut = t;
+  while (cut.length && escLen(cut) > max) cut = cut.slice(0, -1);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > cut.length * 0.5 ? cut.slice(0, sp) : cut).replace(/[\s,;:|-]+$/, '');
+}
+
+export function clampDesc(s, max = 155) {
+  const t = String(s || '').replace(/\s+/g, ' ').trim();
+  if (escLen(t) <= max) return t;
+  const stop = Math.max(t.lastIndexOf('. ', max), t.lastIndexOf('? ', max), t.lastIndexOf('! ', max));
+  if (stop > max * 0.6) {
+    const sentence = t.slice(0, stop + 1);
+    if (escLen(sentence) <= max) return sentence;
+  }
+  let cut = t;
+  while (cut.length && escLen(cut) > max - 1) cut = cut.slice(0, -1);
+  const sp = cut.lastIndexOf(' ');
+  return (sp > 0 ? cut.slice(0, sp) : cut).replace(/[\s,;:|-]+$/, '') + '\u2026';
+}
+
+export function personRef() {
+  return { '@id': `${BASE}/about-appraiser/#person` };
+}
+
+export function personNode() {
+  return {
+    '@type': 'Person',
+    '@id': `${BASE}/about-appraiser/#person`,
+    name: CFG.appraiser.name,
+    honorificSuffix: 'MBA, CAMS',
+    jobTitle: CFG.appraiser.jobTitle,
+    url: `${BASE}/about-appraiser/`,
+    worksFor: orgRef(),
+  };
 }
 
 export function orgRef() {

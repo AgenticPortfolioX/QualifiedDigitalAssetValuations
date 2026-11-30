@@ -23,7 +23,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
-import { CFG, BASE, esc, document as doc, orgNode, orgRef, breadcrumb } from './static/site.mjs';
+import { CFG, BASE, esc, document as doc, orgNode, orgRef, breadcrumb, clampTitle, clampDesc, personRef, personNode } from './static/site.mjs';
 import { forCpas, forAttorneys, sdiraValuations, faqSchema } from './static/pages.mjs';
 import { aboutAppraiser } from './static/appraiser.mjs';
 
@@ -138,11 +138,29 @@ function loadPosts() {
     const description = data.description || data.meta_description || '';
     const pillar = classify(`${displayTitle} ${data.title || ''} ${description}`);
 
+    // Real pixel dimensions, so the inline <img> reserves the correct box
+    // (CLS) instead of assuming every feature image is 1280x720.
+    let imgW = 1280;
+    let imgH = 720;
+    const imgPath = path.join(folder, 'feature_image.png');
+    if (fs.existsSync(imgPath)) {
+      const head = Buffer.alloc(26);
+      const fd = fs.openSync(imgPath, 'r');
+      fs.readSync(fd, head, 0, 26, 0);
+      fs.closeSync(fd);
+      if (head.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) {
+        imgW = head.readUInt32BE(16);
+        imgH = head.readUInt32BE(20);
+      }
+    }
+
     posts.push({
       slug: dir,
       folder,
       url: `/blog/${dir}/`,
       absUrl: `${BASE}/blog/${dir}/`,
+      imgW,
+      imgH,
       title: data.title || displayTitle,
       displayTitle,
       description,
@@ -233,7 +251,8 @@ function articleGraph(post, related) {
       node.url = post.absUrl;
       node.datePublished = node.datePublished || post.date;
       node.dateModified = node.dateModified || post.date;
-      node.author = node.author || { '@id': `${BASE}/about-appraiser/#person` };
+      // E-E-A-T: the named appraiser authors the analysis, the firm publishes it.
+      node.author = personRef();
       node.publisher = orgRef();
     }
   }
@@ -253,6 +272,8 @@ function articleGraph(post, related) {
     for (const v of Object.values(node)) if (v && typeof v === 'object') normaliseContact(v);
   };
   clean.forEach(normaliseContact);
+
+  if (!clean.some((n) => n['@id'] === `${BASE}/about-appraiser/#person`)) clean.push(personNode());
 
   clean.push(breadcrumb([
     { name: 'Home', url: `${BASE}/` },
@@ -302,6 +323,14 @@ function serviceCta(post) {
 }
 
 function postPage(post, related) {
+  const alt = esc(`Illustration for the QDAV analysis "${post.displayTitle.replace(/\s+/g, ' ').slice(0, 110)}"`);
+  const figure = post.hasImage
+    ? `<figure class="post-figure">
+      <img src="/blog/${post.slug}/feature_image.png" alt="${alt}" width="${post.imgW}" height="${post.imgH}" loading="eager" decoding="async">
+      <figcaption>${esc(post.pillar.label)} &middot; ${post.date}</figcaption>
+    </figure>`
+    : '';
+
   const body = `
 <main id="main">
 <article>
@@ -311,6 +340,7 @@ function postPage(post, related) {
     ${post.description ? `<p class="lede" style="font-size:18px;color:#3c4043;max-width:40em">${esc(firstSentence(post.description, 220))}</p>` : ''}
   </div></header>
   <div class="prose">
+    ${figure}
     ${post.html}
     ${serviceCta(post)}
     ${relatedBlock(post, related)}
@@ -319,8 +349,8 @@ function postPage(post, related) {
 </main>`;
 
   return doc({
-    title: `${post.title} | QDAV`.length > 175 ? `${post.displayTitle} | QDAV` : `${post.title} | QDAV`,
-    description: firstSentence(post.description, 300),
+    title: clampTitle(`${post.displayTitle} | QDAV`, 60),
+    description: clampDesc(firstSentence(post.description, 300), 155),
     canonical: post.absUrl,
     body,
     jsonLd: articleGraph(post, related),
@@ -356,9 +386,11 @@ function blogIndex(posts) {
 </main>`;
 
   return doc({
-    title: 'Insights — digital asset valuation analysis | QDAV',
-    description:
+    title: clampTitle('Insights — digital asset valuation analysis | QDAV', 60),
+    description: clampDesc(
       'Every published QDAV analysis of digital asset valuation: Form 8283 charitable appraisals, Form 706 and 709 estate valuations, self-directed IRA reporting, IRS penalties, and USPAP methodology.',
+      155
+    ),
     canonical: `${BASE}/blog/`,
     body,
     jsonLd: [
@@ -388,8 +420,8 @@ function blogIndex(posts) {
 /* ---------------------------------------------------- persona/static pages */
 function staticPage(page, extraLd = []) {
   return doc({
-    title: page.title,
-    description: page.description,
+    title: clampTitle(page.title, 60),
+    description: clampDesc(page.description, 155),
     canonical: `${BASE}${page.path}`,
     body: `<main id="main">${page.body}</main>`,
     jsonLd: [
@@ -498,6 +530,10 @@ function llmsTxt(posts) {
     .join('\n');
 
   return `${base}
+
+## Extended Knowledge Base
+- Full extended knowledge base (statutory authority, appraisal workflow, service index, compliance notes): ${BASE}/llms-full.txt
+- Short index (this file): ${BASE}/llms.txt
 
 ## Core Service Pages
 - For CPAs and tax preparers (Form 8283 Section B, basis reconstruction, CP2000): ${BASE}/for-cpas/

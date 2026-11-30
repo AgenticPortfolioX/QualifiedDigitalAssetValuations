@@ -62,9 +62,9 @@ const cpasFaq = [
 export const forCpas = {
   path: '/for-cpas/',
   activePath: '/for-cpas/',
-  title: 'Digital Asset Appraisals for CPAs and Tax Preparers | QDAV',
+  title: 'Digital Asset Appraisals for CPAs and Tax Preparers',
   description:
-    'Qualified appraisals for Form 8283 Section B donations over $5,000, basis reconstruction, and CP2000 defense. QDAV signs Part IV and carries the IRC 6695A exposure so your firm does not.',
+    'Qualified appraisals for Form 8283 Section B donations over $5,000, basis reconstruction, and CP2000 defense. QDAV signs Part IV, not your firm.',
   h1: 'The digital asset file your CPA practice can hand to an examiner',
   kicker: 'For CPAs, EAs, and tax preparers',
   lede:
@@ -102,6 +102,10 @@ export const forCpas = {
     <li><strong>A workfile</strong> containing the archived market snapshots, the ledger evidence, the retrieval timestamps, and the engagement terms, retained under the USPAP Record Keeping Rule.</li>
     <li><strong>A defensible date of value</strong>, tied to the transfer itself rather than to the date the client got around to calling.</li>
   </ul>
+
+  <h2>See one before you send one</h2>
+  <p>CPAs rarely refer an appraiser whose work product they have never read. A redacted fifteen-page sample of a completed qualified appraisal is published here — the engagement terms, the scope of work, the price evidence, the Form 8283 Section B fields, and the appraiser's declaration, with the parties removed.</p>
+  <p><a href="/about-appraiser/QDAV-Sample-USPAP-Crypto-Appraisal.pdf"><strong>Download the redacted sample qualified appraisal (PDF, 15 pages)</strong></a> &middot; <a href="/about-appraiser/">Credentials and methodology behind it</a></p>
 
   <h2>What you never have to do</h2>
   <p>No wallet connection, no seed phrase, no node, no block explorer, no CSV cleanup, and no crypto vocabulary you have to learn in order to review the work. The report is written for a reader who knows tax law and does not know what a mempool is. If a term matters to the conclusion, it is defined in the report.</p>
@@ -157,9 +161,9 @@ const attorneysFaq = [
 export const forAttorneys = {
   path: '/for-attorneys/',
   activePath: '/for-attorneys/',
-  title: 'Digital Asset Estate and Gift Valuations for Attorneys | QDAV',
+  title: 'Digital Asset Estate and Gift Valuations for Attorneys',
   description:
-    'Form 706 date-of-death valuations, Form 709 gift valuations, alternative valuation date elections, illiquid tokens, DeFi positions, and NFTs, prepared under USPAP Standards 7 and 8 with a defensible workfile.',
+    'Form 706 date-of-death and Form 709 gift valuations, alternate valuation elections, illiquid tokens and DeFi, under USPAP Standards 7 and 8.',
   h1: 'Date-of-death and gift valuations that survive a fiduciary challenge',
   kicker: 'For estate, trust, and tax attorneys',
   lede:
@@ -251,9 +255,9 @@ const sdiraFaq = [
 export const sdiraValuations = {
   path: '/sdira-valuations/',
   activePath: '/sdira-valuations/',
-  title: 'Self-Directed IRA Annual Valuations (Form 5498) | QDAV',
+  title: 'Self-Directed IRA Annual Valuations (Form 5498)',
   description:
-    'Annual fair market value valuations for self-directed IRAs holding hard-to-value digital assets, Roth conversion valuations, and custodian-ready Form 5498 support under USPAP Standards 7 and 8.',
+    'Annual fair market value for self-directed IRAs holding hard-to-value digital assets, Roth conversions, and custodian-ready Form 5498 support.',
   h1: 'Annual fair market value for a self-directed IRA, without the custodian chasing you',
   kicker: 'For SDIRA holders, custodians, and their advisers',
   lede:

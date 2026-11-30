@@ -29,9 +29,9 @@ const faq = [
 export const aboutAppraiser = {
   path: '/about-appraiser/',
   activePath: '/about-appraiser/',
-  title: 'Justin Gramke, MBA, CAMS — IRS Qualified Digital Asset Appraiser | QDAV',
+  title: 'Justin Gramke, MBA, CAMS | IRS Qualified Appraiser',
   description:
-    'Justin Gramke, MBA, CAMS. IRS qualified appraiser for digital assets, USPAP personal property trained, CAMS certified, serving clients in all fifty states. Read the credentials, the method, and a redacted sample report.',
+    'IRS qualified digital asset appraiser, MBA and CAMS certified, serving all fifty states. Credentials, the valuation method, and a redacted sample report.',
   h1: 'Justin Gramke, MBA, CAMS',
   kicker: 'The appraiser of record',
   lede:
@@ -81,7 +81,7 @@ export const aboutAppraiser = {
       <a href="QDAV-Sample-USPAP-Crypto-Appraisal.pdf"><img src="sample-cover.jpg" alt="Cover page of a redacted QDAV qualified appraisal of digital assets, showing the date of value and the opinion of value" width="1000" height="1294" style="margin:0;border-radius:0;display:block"></a>
       <div style="padding:16px 18px">
         <p style="margin:0 0 8px"><strong>Sample qualified appraisal</strong><br><span style="font-size:14px;color:#5f6368">15 pages &middot; 287 KB &middot; redacted</span></p>
-        <a href="QDAV-Sample-USPAP-Crypto-Appraisal.pdf"><strong>Download the PDF</strong></a>
+        <a href="QDAV-Sample-USPAP-Crypto-Appraisal.pdf"><strong>Download the redacted sample qualified appraisal (PDF, 15 pages)</strong></a>
       </div>
     </div>
     <div>

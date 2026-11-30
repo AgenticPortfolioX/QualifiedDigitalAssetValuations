@@ -59,6 +59,10 @@ QDAV publishes a redacted, fifteen-page sample of a completed qualified appraisa
 - Report structure: executive summary; engagement and intended use; scope of work; subject property identification; ownership and custody evidence; valuation methodology; market data and analysis; liquidity and marketability; reconciliation and final opinion; Form 8283 Section B informational fields; appraiser's declaration; assumptions and limiting conditions; statement of qualifications; signature and authentication.
 - Live reports are issued only under a signed engagement letter and are identified by a register number and a verifiable appraiser signature.
 
+## Extended Knowledge Base
+- Full extended knowledge base (statutory authority, appraisal workflow, service index, compliance notes): https://qdav.mba/llms-full.txt
+- Short index (this file): https://qdav.mba/llms.txt
+
 ## Core Service Pages
 - For CPAs and tax preparers (Form 8283 Section B, basis reconstruction, CP2000): https://qdav.mba/for-cpas/
 - For estate and tax attorneys (Form 706 and 709 valuations): https://qdav.mba/for-attorneys/
