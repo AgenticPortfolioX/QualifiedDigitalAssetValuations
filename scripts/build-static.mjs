@@ -1,0 +1,634 @@
+#!/usr/bin/env node
+/**
+ * Static prerender for qdav.mba.
+ *
+ * Runs before `vite build` (package.json prebuild). Produces real HTML for every
+ * route that a crawler or an answer engine needs to read without executing JS:
+ *
+ *   public/blog/<slug>/index.html   one per post, with its own <head>, JSON-LD,
+ *                                   article body, related posts and service CTA
+ *   public/blog/index.html          the article index / crawl hub
+ *   public/for-cpas/index.html
+ *   public/for-attorneys/index.html
+ *   public/sdira-valuations/index.html
+ *   public/about-appraiser/index.html
+ *   public/sitemap.xml              every real URL, no fragments
+ *   public/feed.xml                 RSS 2.0, latest 25 posts
+ *   public/llms.txt                 base content + generated guide index
+ *   public/robots.txt               feed declaration (idempotent)
+ *   index.html                      semantic fallback markup inside #root
+ *
+ * Vite copies public/ verbatim into dist/, so all of the above ship as-is.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { marked } from 'marked';
+import { CFG, BASE, esc, document as doc, orgNode, orgRef, breadcrumb } from './static/site.mjs';
+import { forCpas, forAttorneys, sdiraValuations, faqSchema } from './static/pages.mjs';
+import { aboutAppraiser } from './static/appraiser.mjs';
+
+const ROOT = process.cwd();
+const PUB = path.join(ROOT, 'public');
+const BLOG = path.join(PUB, 'blog');
+const PAGE_LASTMOD = CFG.pagesLastmod || '2026-11-30';
+
+marked.setOptions({ gfm: true, breaks: false });
+
+const log = (...a) => console.log('[prerender]', ...a);
+
+/* ------------------------------------------------------------------ utils */
+function writeOut(relPath, content) {
+  const full = path.join(PUB, relPath);
+  fs.mkdirSync(path.dirname(full), { recursive: true });
+  fs.writeFileSync(full, content);
+  return full;
+}
+
+function parseFrontmatter(raw) {
+  const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n?/);
+  if (!m) return { data: {}, body: raw };
+  const data = {};
+  for (const line of m[1].split('\n')) {
+    const t = line.trim();
+    if (!t || t.startsWith('#')) continue;
+    const i = t.indexOf(':');
+    if (i < 0) continue;
+    const key = t.slice(0, i).trim();
+    let v = t.slice(i + 1).trim();
+    if ((v.startsWith('"') && v.endsWith('"')) || (v.startsWith("'") && v.endsWith("'"))) v = v.slice(1, -1);
+    data[key] = v;
+  }
+  return { data, body: raw.slice(m[0].length) };
+}
+
+function readJsonLoose(file) {
+  const raw = fs.readFileSync(file, 'utf8').trim();
+  try {
+    return JSON.parse(raw);
+  } catch {
+    // Some schema files were committed base64-encoded. Decode and retry.
+    try {
+      const dec = Buffer.from(raw, 'base64').toString('utf8').trim();
+      return JSON.parse(dec);
+    } catch {
+      return null;
+    }
+  }
+}
+
+function firstSentence(text = '', max = 230) {
+  const clean = String(text).replace(/\s+/g, ' ').trim();
+  const m = clean.match(/^(.{40,}?[.!?])(\s|$)/);
+  const out = m ? m[1] : clean;
+  return out.length > max ? out.slice(0, max - 1).trimEnd() + '…' : out;
+}
+
+/** Rewrite legacy hash routes and anchor links to the canonical clean paths. */
+function fixLinks(html) {
+  return html
+    .replace(/href="(?:https:\/\/qdav\.mba)?\/?#blog-post\/([a-z0-9-]+)"/gi, 'href="/blog/$1/"')
+    .replace(/href="(?:https:\/\/qdav\.mba)?#blog-post\/([a-z0-9-]+)"/gi, 'href="/blog/$1/"')
+    .replace(/href="(?:https:\/\/qdav\.mba)?\/#(scope|quote|compliance|about|blog|confirmation|privacy|terms)"/gi, 'href="/#$1"')
+    .replace(/href="#(scope|quote|compliance|about|blog|privacy|terms)"/gi, 'href="/#$1"')
+    .replace(/<a (?![^>]*rel=)([^>]*href="https?:\/\/(?!qdav\.mba)[^"]+"[^>]*)>/gi, '<a rel="noopener" $1>');
+}
+
+const PILLARS = [
+  { id: 'charitable', label: 'Charitable Contributions', re: /(charit|8283|donat|170\(|donor|foundation)/i, cta: '/for-cpas/' },
+  { id: 'estate', label: 'Estate & Fiduciary', re: /(estate|706|709|trust|probate|fiduciar|step-?up|1014|death|inheritan|qtip|marital deduction|trustee)/i, cta: '/for-attorneys/' },
+  { id: 'sdira', label: 'Self-Directed IRAs', re: /(sdira|self-directed|5498|\brmd\b|roth|retirement|ira\b)/i, cta: '/sdira-valuations/' },
+  { id: 'audit', label: 'IRS Audit & Penalties', re: /(cp2000|audit|penalt|6662|6695a|examin|underreporter|1099-da|notice|deficiency|6201|6213)/i, cta: '/for-cpas/' },
+  { id: 'method', label: 'Valuation Methodology', re: /(methodolog|fair market value|price evidence|valuation date|principal market|uspap|discount|blockage|liquidity)/i, cta: '/about-appraiser/' },
+  { id: 'standards', label: 'Appraiser Standards', re: /(qualified appraiser|appraiser|credential|standard|competenc|ethic)/i, cta: '/about-appraiser/' },
+  { id: 'compliance', label: 'Regulatory Compliance', re: /(fbar|8938|foreign|cross-border|finCEN|reporting)/i, cta: '/for-cpas/' },
+];
+
+function classify(text) {
+  for (const p of PILLARS) if (p.re.test(text)) return p;
+  return PILLARS[6];
+}
+
+/* ------------------------------------------------------------------ posts */
+function loadPosts() {
+  if (!fs.existsSync(BLOG)) return [];
+  const posts = [];
+  for (const dir of fs.readdirSync(BLOG)) {
+    const folder = path.join(BLOG, dir);
+    if (!fs.statSync(folder).isDirectory()) continue;
+    const finalMd = path.join(folder, 'final.md');
+    if (!fs.existsSync(finalMd)) continue;
+
+    const raw = fs.readFileSync(finalMd, 'utf8');
+    const { data, body } = parseFrontmatter(raw);
+
+    const schemaFile = ['sdira_compliance_schema.json', 'schema.json']
+      .map((n) => path.join(folder, n))
+      .find((p) => fs.existsSync(p));
+    const schema = schemaFile ? readJsonLoose(schemaFile) : null;
+
+    let md = body.replace(/^\s*\*Published:[^\n]*\*\s*$/m, '').trim();
+
+    // Pull the display H1 out of the body so the page has exactly one.
+    const h1Match = md.match(/^#\s+(.+)$/m);
+    const displayTitle = h1Match ? h1Match[1].trim() : (data.title || dir);
+    md = md.replace(/^#\s+.+$/m, '').replace(/^\s*(---\s*)?/, '');
+
+    const html = fixLinks(marked.parse(md));
+    const date = (data.date || dir.slice(0, 10)).slice(0, 10);
+    const description = data.description || data.meta_description || '';
+    const pillar = classify(`${displayTitle} ${data.title || ''} ${description}`);
+
+    posts.push({
+      slug: dir,
+      folder,
+      url: `/blog/${dir}/`,
+      absUrl: `${BASE}/blog/${dir}/`,
+      title: data.title || displayTitle,
+      displayTitle,
+      description,
+      date,
+      category: data.category || 'QDAV',
+      author: data.author || 'QDAV',
+      pillar,
+      html,
+      schema,
+      hasImage: fs.existsSync(path.join(folder, 'feature_image.png')),
+    });
+  }
+  posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug < b.slug ? 1 : -1));
+  return posts;
+}
+
+function relatedFor(post, posts, n = 2) {
+  const scored = posts
+    .filter((p) => p.slug !== post.slug)
+    .map((p) => {
+      let score = 0;
+      if (p.pillar.id === post.pillar.id) score += 100;
+      // adjacent pillars that share a reader
+      const adj = [
+        ['charitable', 'audit'],
+        ['estate', 'charitable'],
+        ['estate', 'sdira'],
+        ['audit', 'compliance'],
+        ['method', 'standards'],
+        ['sdira', 'estate'],
+      ];
+      if (adj.some(([a, b]) => (a === post.pillar.id && b === p.pillar.id) || (b === post.pillar.id && a === p.pillar.id))) score += 40;
+      if (p.category === post.category) score += 5;
+      // prefer recent but let pillar win
+      const days = Math.abs((new Date(post.date) - new Date(p.date)) / 86400000);
+      score += Math.max(0, 20 - days / 30);
+      return { p, score };
+    })
+    .sort((a, b) => b.score - a.score);
+  return scored.slice(0, n).map((s) => s.p);
+}
+
+function articleGraph(post, related) {
+  const graph = [];
+
+  // Start from the post's own schema graph if it parses.
+  if (post.schema && Array.isArray(post.schema['@graph'])) {
+    for (const node of post.schema['@graph']) graph.push(node);
+  } else if (post.schema && post.schema['@type']) {
+    graph.push(post.schema);
+  }
+
+  const hasArticle = graph.some((n) => [].concat(n['@type']).includes('Article'));
+  if (!hasArticle) {
+    graph.unshift({
+      '@type': 'Article',
+      '@id': `${post.absUrl}#article`,
+      headline: post.title.slice(0, 110),
+      description: post.description,
+      datePublished: post.date,
+      dateModified: post.date,
+      inLanguage: 'en-US',
+      wordCount: post.html.replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length,
+      author: { '@id': `${BASE}/about-appraiser/#person` },
+      publisher: orgRef(),
+      mainEntityOfPage: { '@type': 'WebPage', '@id': post.absUrl },
+      image: post.hasImage ? `${BASE}/blog/${post.slug}/feature_image.png` : `${BASE}/banner.png`,
+    });
+  }
+
+  // Normalise every URL in the graph onto the clean route, and stamp the article.
+  const clean = JSON.parse(JSON.stringify(graph), (k, v) => {
+    if (typeof v === 'string') {
+      return v
+        .replace(/#blog-post\/([a-z0-9-]+)/gi, '/blog/$1/')
+        .replace(`${BASE}/#blog`, post.absUrl)
+        .replace(`${BASE}/#article-${post.slug.slice(0, 10)}`, `${post.absUrl}#article`);
+    }
+    if ((k === 'mainEntityOfPage' || k === 'url') && typeof v === 'object' && v && v['@id']) {
+      if (String(v['@id']).startsWith(`${BASE}/#blog`)) v['@id'] = post.absUrl;
+    }
+    return v;
+  });
+
+  for (const node of clean) {
+    if ([].concat(node['@type']).includes('Article')) {
+      node.mainEntityOfPage = { '@type': 'WebPage', '@id': post.absUrl };
+      node.url = post.absUrl;
+      node.datePublished = node.datePublished || post.date;
+      node.dateModified = node.dateModified || post.date;
+      node.author = node.author || { '@id': `${BASE}/about-appraiser/#person` };
+      node.publisher = orgRef();
+    }
+  }
+
+  // NAP authority: whatever a legacy schema file says, contact details ship from
+  // site-config.json. A single wrong phone number in one post's LocalBusiness
+  // node is enough to put two numbers in the same search snippet.
+  const normaliseContact = (node) => {
+    if (!node || typeof node !== 'object') return;
+    if (Array.isArray(node)) return node.forEach(normaliseContact);
+    for (const k of ['telephone', 'email']) {
+      if (typeof node[k] === 'string') {
+        node[k] = k === 'telephone' ? CFG.phoneDisplay : CFG.email;
+      }
+    }
+    if (node.contactPoint) normaliseContact(node.contactPoint);
+    for (const v of Object.values(node)) if (v && typeof v === 'object') normaliseContact(v);
+  };
+  clean.forEach(normaliseContact);
+
+  clean.push(breadcrumb([
+    { name: 'Home', url: `${BASE}/` },
+    { name: 'Insights', url: `${BASE}/blog/` },
+    { name: post.displayTitle.slice(0, 90), url: post.absUrl },
+  ]));
+
+  // Related posts as a lightweight ItemList for entity association.
+  clean.push({
+    '@type': 'ItemList',
+    '@id': `${post.absUrl}#related`,
+    name: 'Related analysis',
+    itemListElement: related.map((r, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      url: r.absUrl,
+      name: r.displayTitle,
+    })),
+  });
+
+  return clean;
+}
+
+function relatedBlock(post, related) {
+  if (!related.length) return '';
+  return `<section class="related">
+  <h2>Related analysis</h2>
+  <ul>${related
+    .map((r) => `<li><a href="${r.url}">${esc(r.displayTitle)}</a><span>${esc(r.pillar.label)} &middot; ${r.date}</span></li>`)
+    .join('')}</ul>
+</section>`;
+}
+
+function serviceCta(post) {
+  const map = {
+    '/for-cpas/': ['For CPAs and tax preparers', 'Qualified appraisals for Form 8283 Section B, basis reconstruction, and CP2000 responses.'],
+    '/for-attorneys/': ['For estate and tax attorneys', 'Date-of-death and gift valuations under USPAP Standards 7 and 8.'],
+    '/sdira-valuations/': ['For self-directed IRA holders', 'Annual fair market value for Form 5498, plus Roth conversion valuations.'],
+    '/about-appraiser/': ['The appraiser and the method', 'Credentials, the price evidence hierarchy, and a redacted sample report.'],
+  };
+  const [label, copy] = map[post.pillar.cta] || map['/for-cpas/'];
+  return `<div class="callout" style="margin-top:34px">
+  <p style="margin:0 0 6px"><strong>${label}</strong></p>
+  <p style="margin:0 0 10px">${copy}</p>
+  <p style="margin:0"><a href="${post.pillar.cta}"><strong>See how an engagement works &rarr;</strong></a> &nbsp;&middot;&nbsp; <a href="/#quote">Request a quote</a></p>
+</div>`;
+}
+
+function postPage(post, related) {
+  const body = `
+<main id="main">
+<article>
+  <header class="article-head"><div class="narrow">
+    <p class="article-meta"><span class="pillar">${esc(post.pillar.label)}</span>${post.date} &middot; ${esc(post.author)}</p>
+    <h1>${esc(post.displayTitle)}</h1>
+    ${post.description ? `<p class="lede" style="font-size:18px;color:#3c4043;max-width:40em">${esc(firstSentence(post.description, 220))}</p>` : ''}
+  </div></header>
+  <div class="prose">
+    ${post.html}
+    ${serviceCta(post)}
+    ${relatedBlock(post, related)}
+  </div>
+</article>
+</main>`;
+
+  return doc({
+    title: `${post.title} | QDAV`.length > 175 ? `${post.displayTitle} | QDAV` : `${post.title} | QDAV`,
+    description: firstSentence(post.description, 300),
+    canonical: post.absUrl,
+    body,
+    jsonLd: articleGraph(post, related),
+    ogType: 'article',
+    image: post.hasImage ? `${BASE}/blog/${post.slug}/feature_image.png` : `${BASE}/banner.png`,
+    published: post.date,
+    modified: post.date,
+    activePath: '/blog/',
+  });
+}
+
+function blogIndex(posts) {
+  const body = `
+<main id="main">
+<section class="hero"><div class="narrow">
+  <p class="kicker">Insights</p>
+  <h1>Digital asset valuation, documented</h1>
+  <p class="lede">${posts.length} published analyses on the statutes, forms, and valuation questions that decide a digital asset appraisal. Written for the attorney or CPA who has to defend the number, not for a trading audience.</p>
+</div></section>
+<article><div class="prose" style="max-width:52rem">
+  <ul class="post-list">
+    ${posts
+      .map(
+        (p) => `<li>
+      <a href="${p.url}">${esc(p.displayTitle)}</a>
+      <p>${esc(firstSentence(p.description, 200))}</p>
+      <div class="d">${p.date} &middot; ${esc(p.pillar.label)}</div>
+    </li>`
+      )
+      .join('')}
+  </ul>
+</div></article>
+</main>`;
+
+  return doc({
+    title: 'Insights — digital asset valuation analysis | QDAV',
+    description:
+      'Every published QDAV analysis of digital asset valuation: Form 8283 charitable appraisals, Form 706 and 709 estate valuations, self-directed IRA reporting, IRS penalties, and USPAP methodology.',
+    canonical: `${BASE}/blog/`,
+    body,
+    jsonLd: [
+      breadcrumb([
+        { name: 'Home', url: `${BASE}/` },
+        { name: 'Insights', url: `${BASE}/blog/` },
+      ]),
+      {
+        '@type': 'CollectionPage',
+        '@id': `${BASE}/blog/#collection`,
+        name: 'QDAV Insights',
+        url: `${BASE}/blog/`,
+        description: 'Published analyses of digital asset valuation, tax and estate reporting, and USPAP methodology.',
+        isPartOf: orgRef(),
+        hasPart: posts.slice(0, 25).map((p) => ({
+          '@type': 'Article',
+          headline: p.displayTitle,
+          url: p.absUrl,
+          datePublished: p.date,
+        })),
+      },
+    ],
+    activePath: '/blog/',
+  });
+}
+
+/* ---------------------------------------------------- persona/static pages */
+function staticPage(page, extraLd = []) {
+  return doc({
+    title: page.title,
+    description: page.description,
+    canonical: `${BASE}${page.path}`,
+    body: `<main id="main">${page.body}</main>`,
+    jsonLd: [
+      {
+        '@type': 'WebPage',
+        '@id': `${BASE}${page.path}#webpage`,
+        url: `${BASE}${page.path}`,
+        name: page.title,
+        description: page.description,
+        inLanguage: 'en-US',
+        isPartOf: orgRef(),
+        publisher: orgRef(),
+        about: orgRef(),
+      },
+      {
+        '@type': 'Service',
+        '@id': `${BASE}${page.path}#service`,
+        name: page.service.name,
+        description: page.service.description,
+        serviceType: page.service.name,
+        provider: orgRef(),
+        areaServed: { '@type': 'Country', name: 'United States' },
+        url: `${BASE}${page.path}`,
+      },
+      faqSchema(page.faq),
+      breadcrumb([
+        { name: 'Home', url: `${BASE}/` },
+        { name: page.h1.replace(/<[^>]+>/g, '').slice(0, 80), url: `${BASE}${page.path}` },
+      ]),
+      ...extraLd,
+    ],
+    activePath: page.activePath,
+  });
+}
+
+/* ------------------------------------------------------------------- feeds */
+function sitemap(posts) {
+  const urls = [
+    { loc: `${BASE}/`, lastmod: PAGE_LASTMOD, pri: '1.0', freq: 'weekly' },
+    { loc: `${BASE}/for-cpas/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
+    { loc: `${BASE}/for-attorneys/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
+    { loc: `${BASE}/sdira-valuations/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
+    { loc: `${BASE}/about-appraiser/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
+    { loc: `${BASE}/blog/`, lastmod: posts[0]?.date || PAGE_LASTMOD, pri: '0.8', freq: 'weekly' },
+    ...posts.map((p) => ({ loc: p.absUrl, lastmod: p.date, pri: '0.7', freq: 'yearly' })),
+    { loc: `${BASE}/about-appraiser/QDAV-Sample-USPAP-Crypto-Appraisal.pdf`, lastmod: PAGE_LASTMOD, pri: '0.5', freq: 'yearly' },
+  ];
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls
+  .map(
+    (u) => `  <url>
+    <loc>${u.loc}</loc>
+    <lastmod>${u.lastmod}</lastmod>
+    <changefreq>${u.freq}</changefreq>
+    <priority>${u.pri}</priority>
+  </url>`
+  )
+  .join('\n')}
+</urlset>
+`;
+}
+
+function rfc822(dateStr) {
+  const d = new Date(`${dateStr}T12:00:00Z`);
+  return d.toUTCString();
+}
+
+function feed(posts) {
+  const items = posts.slice(0, 25);
+  const build = new Date(`${items[0]?.date || PAGE_LASTMOD}T12:00:00Z`).toUTCString();
+  const xmlEsc = (s = '') => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>${xmlEsc(CFG.feedTitle)} — ${xmlEsc(CFG.brand)}</title>
+    <link>${BASE}/blog/</link>
+    <atom:link href="${BASE}${CFG.feedPath}" rel="self" type="application/rss+xml" />
+    <description>Digital asset valuation analysis: IRS Form 8283 charitable appraisals, Form 706 and 709 estate valuations, self-directed IRA reporting, penalties, and USPAP methodology.</description>
+    <language>en-US</language>
+    <lastBuildDate>${build}</lastBuildDate>
+    <generator>QDAV static publisher</generator>
+    <image><url>${BASE}/banner.png</url><title>${xmlEsc(CFG.brand)}</title><link>${BASE}/</link></image>
+${items
+  .map(
+    (p) => `    <item>
+      <title>${xmlEsc(p.displayTitle)}</title>
+      <link>${p.absUrl}</link>
+      <guid isPermaLink="true">${p.absUrl}</guid>
+      <pubDate>${rfc822(p.date)}</pubDate>
+      <category>${xmlEsc(p.pillar.label)}</category>
+      <description>${xmlEsc(firstSentence(p.description, 400))}</description>
+${p.hasImage ? `      <enclosure url="${BASE}/blog/${p.slug}/feature_image.png" type="image/png" length="0" />\n` : ''}    </item>`
+  )
+  .join('\n')}
+  </channel>
+</rss>
+`;
+}
+
+function llmsTxt(posts) {
+  const base = fs.readFileSync(path.join(ROOT, 'scripts', 'static', 'llms-base.txt'), 'utf8').trimEnd();
+  const guides = posts
+    .slice(0, 60)
+    .map((p) => `- ${p.displayTitle.replace(/\s+/g, ' ')}: ${p.absUrl} — ${firstSentence(p.description, 180)}`)
+    .join('\n');
+
+  return `${base}
+
+## Core Service Pages
+- For CPAs and tax preparers (Form 8283 Section B, basis reconstruction, CP2000): ${BASE}/for-cpas/
+- For estate and tax attorneys (Form 706 and 709 valuations): ${BASE}/for-attorneys/
+- Self-directed IRA annual valuations (Form 5498, Roth conversions): ${BASE}/sdira-valuations/
+- The appraiser: credentials, methodology, and the redacted sample report: ${BASE}/about-appraiser/
+- All published analysis: ${BASE}/blog/
+- RSS feed of new analysis: ${BASE}${CFG.feedPath}
+
+## Published Guides and Research
+${guides}
+`;
+}
+
+/* ------------------------------------------------------------- home markup */
+const HOME_MARKUP = `
+<div id="prerender-home">
+  <div class="ph-hero">
+    <p class="ph-kicker">USPAP-compliant &middot; IRS-qualified</p>
+    <h1>Digital asset appraisals an examiner cannot argue with</h1>
+    <p class="ph-lede">Qualified appraisals of cryptocurrency, tokens, and NFTs for charitable contributions, estate and gift returns, self-directed IRAs, and litigation. One appraiser signs the report, certifies the number, and keeps the workfile.</p>
+    <p class="ph-cta"><a class="ph-btn" href="/#quote">Request a quote</a> <a class="ph-link" href="/about-appraiser/">See the credentials and a sample report</a></p>
+  </div>
+  <div class="ph-grid">
+    <div class="ph-card"><h2><a href="/for-cpas/">For CPAs and tax preparers</a></h2><p>Form 8283 Section B donations over $5,000, cost basis reconstruction, and CP2000 responses. QDAV signs Part IV and carries the IRC 6695A exposure.</p></div>
+    <div class="ph-card"><h2><a href="/for-attorneys/">For estate and tax attorneys</a></h2><p>Form 706 date-of-death and Form 709 gift valuations, alternate valuation elections, illiquid tokens and DeFi positions, USPAP Standards 7 and 8 workfile.</p></div>
+    <div class="ph-card"><h2><a href="/sdira-valuations/">For self-directed IRAs</a></h2><p>Annual fair market value for Form 5498, Roth conversion values, and custodian-ready schedules for positions no market feed can price.</p></div>
+    <div class="ph-card"><h2><a href="/blog/">Published analysis</a></h2><p>The statutes, forms, and valuation questions that decide an appraisal, written for the adviser who has to defend the number.</p></div>
+  </div>
+  <p class="ph-foot">${esc(CFG.phoneDisplay)} &middot; ${esc(CFG.address.city)}, ${esc(CFG.address.region)} &middot; <a href="/about-appraiser/">Justin Gramke, MBA, CAMS — IRS Qualified Appraiser</a>, all fifty states</p>
+</div>`.trim();
+
+const HOME_CSS = `
+<style id="prerender-home-style">
+#prerender-home{position:absolute;inset:0;background:#fff;color:#202124;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;padding:56px 22px;overflow:auto;z-index:0}
+#prerender-home .ph-hero{max-width:980px;margin:0 auto 34px}
+#prerender-home .ph-kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:#1a73e8;font-weight:800;margin:0 0 12px}
+#prerender-home h1{font-size:40px;line-height:1.1;letter-spacing:-.025em;margin:0 0 14px;font-weight:900;max-width:24ch}
+#prerender-home .ph-lede{font-size:18.5px;line-height:1.6;color:#3c4043;max-width:42em;margin:0 0 20px}
+#prerender-home .ph-btn{display:inline-block;background:#1a73e8;color:#fff;font-weight:700;padding:12px 20px;border-radius:8px;text-decoration:none}
+#prerender-home .ph-link{margin-left:16px;color:#1a73e8;font-weight:600;text-decoration:none}
+#prerender-home .ph-grid{max-width:980px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#prerender-home .ph-card{border:1px solid #e3e6ea;border-radius:12px;padding:18px 20px}
+#prerender-home .ph-card h2{font-size:18px;margin:0 0 8px;font-weight:800}
+#prerender-home .ph-card h2 a{color:#202124;text-decoration:none}
+#prerender-home .ph-card p{margin:0;font-size:15px;line-height:1.55;color:#3c4043}
+#prerender-home .ph-foot{max-width:980px;margin:26px auto 0;font-size:13.5px;color:#5f6368}
+#prerender-home a{color:#1a73e8}
+@media(max-width:800px){#prerender-home h1{font-size:30px}#prerender-home .ph-grid{grid-template-columns:1fr}}
+</style>`;
+
+function injectHome() {
+  const idxPath = path.join(ROOT, 'index.html');
+  let html = fs.readFileSync(idxPath, 'utf8');
+
+  // single source of truth for the GA4 id
+  html = html.replace(/id=G-[A-Z0-9]{6,}/g, `id=${CFG.ga4Id}`);
+  html = html.replace(/window\.GA_MEASUREMENT_ID \|\| 'G-[A-Z0-9]{6,}'/g, `window.GA_MEASUREMENT_ID || '${CFG.ga4Id}'`);
+
+  // RSS autodiscovery + prerender style, once
+  if (!html.includes('rel="alternate" type="application/rss+xml"')) {
+    html = html.replace(
+      '<link rel="canonical" href="https://qdav.mba/" />',
+      `<link rel="canonical" href="https://qdav.mba/" />\n    <link rel="alternate" type="application/rss+xml" title="${CFG.feedTitle}" href="${BASE}${CFG.feedPath}" />`
+    );
+  }
+  if (!html.includes('prerender-home-style')) {
+    html = html.replace('</head>', `${HOME_CSS}\n  </head>`);
+  }
+
+  // replace the #root contents with fresh semantic markup
+  const start = '<!--PRERENDER:START-->';
+  const end = '<!--PRERENDER:END-->';
+  const block = `${start}\n${HOME_MARKUP}\n${end}`;
+  if (html.includes(start)) {
+    html = html.replace(new RegExp(`${start}[\\s\\S]*?${end}`), block);
+  } else {
+    html = html.replace('<div id="root"></div>', `<div id="root">${block}</div>`);
+  }
+  fs.writeFileSync(idxPath, html);
+}
+
+function robots() {
+  const p = path.join(PUB, 'robots.txt');
+  let t = fs.readFileSync(p, 'utf8');
+  if (!t.includes('feed.xml')) {
+    t = t.replace(
+      '# LLMs.txt Open Standard for AI Agent Discovery:',
+      `# RSS feed:\n# ${BASE}${CFG.feedPath}\n\n# LLMs.txt Open Standard for AI Agent Discovery:`
+    );
+  }
+  fs.writeFileSync(p, t);
+}
+
+/* -------------------------------------------------------------------- main */
+function main() {
+  const posts = loadPosts();
+  if (!posts.length) {
+    console.error('[prerender] no posts found - aborting');
+    process.exit(1);
+  }
+
+  // posts
+  for (const post of posts) {
+    const related = relatedFor(post, posts, 2);
+    writeOut(path.join('blog', post.slug, 'index.html'), postPage(post, related));
+  }
+
+  // index + persona pages
+  writeOut(path.join('blog', 'index.html'), blogIndex(posts));
+  writeOut(path.join('for-cpas', 'index.html'), staticPage(forCpas));
+  writeOut(path.join('for-attorneys', 'index.html'), staticPage(forAttorneys));
+  writeOut(path.join('sdira-valuations', 'index.html'), staticPage(sdiraValuations));
+  writeOut(
+    path.join('about-appraiser', 'index.html'),
+    staticPage(aboutAppraiser, [aboutAppraiser.person])
+  );
+
+  // feeds and discovery files
+  writeOut('sitemap.xml', sitemap(posts));
+  writeOut('feed.xml', feed(posts));
+  writeOut('llms.txt', llmsTxt(posts));
+  robots();
+  injectHome();
+
+  log(`${posts.length} post pages`);
+  log('indexes: /blog/ + 4 service pages');
+  log('sitemap.xml, feed.xml, llms.txt, robots.txt, index.html updated');
+  const pillars = {};
+  for (const p of posts) pillars[p.pillar.label] = (pillars[p.pillar.label] || 0) + 1;
+  log('pillar distribution:', JSON.stringify(pillars));
+}
+
+main();

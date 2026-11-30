@@ -12,6 +12,16 @@ import { trackPageView } from "./utils/analytics";
 
 const blogPosts = blogPostsRaw as BlogPost[];
 
+/**
+ * Legacy hash routes are retired. A post now lives at /blog/<slug>/ as a real,
+ * prerendered page, so any surviving #blog-post/<slug> link is sent there
+ * immediately instead of rendering the in-app reader.
+ */
+if (typeof window !== "undefined" && window.location.hash.startsWith("#blog-post")) {
+  const legacySlug = window.location.hash.replace(/^#blog-post\/?/, "").replace(/[?#].*$/, "");
+  window.location.replace(legacySlug ? `/blog/${legacySlug}/` : "/blog/");
+}
+
 const HomePage = React.lazy(() => import("./pages/HomePage"));
 const PrivacyPolicyPage = React.lazy(() => import("./pages/PrivacyPolicyPage"));
 const TermsOfServicePage = React.lazy(() => import("./pages/TermsOfServicePage"));
@@ -40,6 +50,14 @@ export default function App() {
     const handleHashChange = () => {
       const rawHash = window.location.hash;
       const hash = rawHash.replace('#', '');
+
+      // Retired route: the reader now lives at /blog/<slug>/ as static HTML.
+      if (hash.startsWith('blog-post')) {
+        const legacySlug = hash.replace(/^blog-post\/?/, '');
+        window.location.replace(legacySlug ? `/blog/${legacySlug}/` : '/blog/');
+        return;
+      }
+
       const [viewName, postId] = hash.split('/');
       
       const validViews = ["home", "compliance", "about", "quote", "confirmation", "scope", "blog", "blog-post", "compliance-links", "privacy", "terms"];

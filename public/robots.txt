@@ -41,6 +41,9 @@ Allow: /
 
 # Sitemaps and AI Documentation
 Sitemap: https://qdav.mba/sitemap.xml
+# RSS feed:
+# https://qdav.mba/feed.xml
+
 # LLMs.txt Open Standard for AI Agent Discovery:
 # See https://qdav.mba/llms.txt
 

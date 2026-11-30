@@ -196,7 +196,7 @@ export default function AboutPage({ onBack, onStart, setView }: { onBack: () => 
                 className="inline-flex items-center gap-2 px-6 py-4 bg-accent-blue text-white font-bold rounded-xl hover:opacity-90 transition-opacity"
               >
                 <FileText className="w-5 h-5" />
-                Read the sample report
+                The appraiser and the sample report
               </a>
               <a
                 href="/about-appraiser/QDAV-Sample-USPAP-Crypto-Appraisal.pdf"

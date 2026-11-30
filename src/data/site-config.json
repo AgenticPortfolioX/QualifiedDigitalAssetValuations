@@ -1,0 +1,32 @@
+{
+  "brand": "Qualified Digital Asset Valuations",
+  "legalName": "Renowned Value Restoration LLC",
+  "dba": "QDAV",
+  "baseUrl": "https://qdav.mba",
+  "phoneDisplay": "(248) 313-8955",
+  "phoneE164": "+12483138955",
+  "email": "appraisal@qdav.mba",
+  "address": {
+    "street": "2711 Williamsburg Circle",
+    "city": "Auburn Hills",
+    "region": "MI",
+    "postalCode": "48326",
+    "country": "US"
+  },
+  "appraiser": {
+    "name": "Justin Gramke",
+    "honorific": "Justin Gramke, MBA, CAMS",
+    "jobTitle": "IRS Qualified Appraiser",
+    "credentials": [
+      "MBA, University of Michigan",
+      "CAMS \u2014 Certified Anti-Money Laundering Specialist (ACAMS)",
+      "15-Hour Personal Property USPAP",
+      "Certified Cryptocurrency Auditor",
+      "IRS Qualified Appraiser, all 50 US states"
+    ]
+  },
+  "ga4Id": "G-QDAVTRACK1",
+  "feedPath": "/feed.xml",
+  "feedTitle": "QDAV Insights",
+  "pagesLastmod": "2026-11-30"
+}

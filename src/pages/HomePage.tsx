@@ -20,13 +20,15 @@ export default function HomePage({ setView }: { setView: (v: string) => void }) 
           About
         </button>
       </nav>
-      <nav className="absolute top-6 md:top-8 right-6 md:right-12 z-20">
-        <button 
-          onClick={() => setView("blog")}
-          className="text-white font-medium hover:opacity-80 transition-opacity cursor-pointer flex items-center gap-2"
-        >
+      <nav className="absolute top-6 md:top-8 right-6 md:right-12 z-20 flex items-center gap-5 md:gap-7 text-white font-medium">
+        <div className="hidden md:flex items-center gap-6">
+          <a href="/for-cpas/" className="hover:opacity-80 transition-opacity">For CPAs</a>
+          <a href="/for-attorneys/" className="hover:opacity-80 transition-opacity">For Attorneys</a>
+          <a href="/sdira-valuations/" className="hover:opacity-80 transition-opacity">SDIRA</a>
+        </div>
+        <a href="/blog/" className="hover:opacity-80 transition-opacity flex items-center gap-2">
           Stay Current
-        </button>
+        </a>
       </nav>
 
       <footer className="absolute bottom-6 md:bottom-8 left-6 md:left-12 z-20 flex flex-col items-start gap-3">
@@ -185,6 +187,18 @@ export default function HomePage({ setView }: { setView: (v: string) => void }) 
 
       {/* Global Compliance Footer */}
       <div className="absolute bottom-2 left-0 right-0 z-30 flex flex-col items-center gap-2 pointer-events-none">
+
+        <div className="flex flex-wrap justify-center items-center gap-x-3 gap-y-1 pointer-events-auto text-[13px] text-white uppercase tracking-[0.1em] font-black">
+          <a href="/for-cpas/" className="hover:text-accent-yellow transition-colors">For CPAs</a>
+          <span className="opacity-50">|</span>
+          <a href="/for-attorneys/" className="hover:text-accent-yellow transition-colors">For Attorneys</a>
+          <span className="opacity-50">|</span>
+          <a href="/sdira-valuations/" className="hover:text-accent-yellow transition-colors">SDIRA Valuations</a>
+          <span className="opacity-50">|</span>
+          <a href="/about-appraiser/" className="hover:text-accent-yellow transition-colors">The Appraiser</a>
+          <span className="opacity-50">|</span>
+          <a href="/blog/" className="hover:text-accent-yellow transition-colors">Insights</a>
+        </div>
 
         <div className="flex gap-4 pointer-events-auto text-[15px] text-white uppercase tracking-[0.1em] font-black">
           <a href="tel:2483138955" className="hover:text-accent-yellow transition-colors">(248) 313-8955</a>

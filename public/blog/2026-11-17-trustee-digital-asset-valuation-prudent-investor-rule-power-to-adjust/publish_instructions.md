@@ -46,4 +46,4 @@ brand: "QDAV"
 
 - Statutory citations are to Michigan's Estates and Protected Individuals Code (Act 386 of 1998) and the Michigan Uniform Principal and Income Act (Act 159 of 2004). Section numbers are current as of publication; re-verify if the UPI Act is amended.
 - The post cites *Estate of Janes* for the diversification analysis. No reported decision addresses digital assets in trust administration; the post says so rather than implying a body of authority exists.
-- Contact block: appraisal@qdav.mba / (248) 955-1491.
+- Contact block: appraisal@qdav.mba / (248) 313-8955.

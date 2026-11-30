@@ -4,7 +4,12 @@ import { HelmetProvider } from 'react-helmet-async';
 import App from './App.tsx';
 import './index.css';
 
-createRoot(document.getElementById('root')!).render(
+const rootEl = document.getElementById('root')!;
+// index.html ships prerendered semantic markup for crawlers and answer engines.
+// Mounting replaces it with the live app, so the two never coexist.
+rootEl.replaceChildren();
+
+createRoot(rootEl).render(
   <StrictMode>
     <HelmetProvider>
       <App />

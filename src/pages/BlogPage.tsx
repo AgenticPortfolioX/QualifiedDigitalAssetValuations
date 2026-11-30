@@ -84,15 +84,15 @@ export default function BlogPage({ onBack, onSelectPost, setView }: { onBack: ()
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
           <AnimatePresence mode="popLayout">
             {filteredPosts.map((post, i) => (
-              <motion.button 
+              <motion.a 
                 key={post.id}
+                href={`/blog/${post.id}/`}
                 layout
                 initial={{ scale: 0.9, opacity: 0 }}
                 animate={{ scale: 1, opacity: 1 }}
                 exit={{ scale: 0.9, opacity: 0 }}
                 transition={{ delay: i * 0.05 }}
-                onClick={() => onSelectPost(post.id)}
-                className="flex flex-col text-left group cursor-pointer"
+                className="flex flex-col text-left group cursor-pointer no-underline"
               >
                 <div className="relative aspect-[4/3] rounded-[32px] overflow-hidden mb-6 bg-gray-100 border border-gray-100">
                   {post.image ? (
@@ -121,7 +121,7 @@ export default function BlogPage({ onBack, onSelectPost, setView }: { onBack: ()
                 <p className="text-sm text-gray-500 font-medium line-clamp-2 leading-relaxed">
                   {post.excerpt}
                 </p>
-              </motion.button>
+              </motion.a>
             ))}
           </AnimatePresence>
         </div>

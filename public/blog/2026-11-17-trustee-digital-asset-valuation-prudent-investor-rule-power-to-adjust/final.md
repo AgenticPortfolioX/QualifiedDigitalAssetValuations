@@ -206,4 +206,4 @@ Three duties consume that number: the duty to review and decide at inception, wh
 
 The trustee who gets this right does not predict the market and does not need to. The trustee documents what it knew, when it knew it, what it concluded, and on what evidence — and obtains that evidence from an appraiser whose scope matches the legal question being answered.
 
-Qualified Digital Asset Valuations prepares USPAP-compliant, IRS-qualified appraisals for trustees, executors, attorneys, and CPAs administering digital asset positions, with the valuation date, standard of value, and scope language matched to the fiduciary question at issue. Engagements are accepted at appraisal@qdav.mba or (248) 955-1491.
+Qualified Digital Asset Valuations prepares USPAP-compliant, IRS-qualified appraisals for trustees, executors, attorneys, and CPAs administering digital asset positions, with the valuation date, standard of value, and scope language matched to the fiduciary question at issue. Engagements are accepted at appraisal@qdav.mba or (248) 313-8955.
