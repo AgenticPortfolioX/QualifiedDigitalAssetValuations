@@ -7,6 +7,7 @@
 <meta name="description" content="Download a redacted, fifteen-page sample of a QDAV qualified appraisal: USPAP Standards 7 and 8, a $45,000 ETH and USDC charitable contribution, and the market approach that supports the number.">
 <link rel="canonical" href="https://qdav.mba/about-appraiser/">
 <meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="ga4-id" content="">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Qualified Digital Asset Valuations">
 <meta property="og:url" content="https://qdav.mba/about-appraiser/">
@@ -283,6 +284,24 @@ footer .legal{font-size:12.6px;line-height:1.65;border-top:1px solid var(--line)
 </footer>
 
 
+<script>
+/* GA4 loader. The measurement ID is written into <meta name="ga4-id"> by the
+   deploy script; an empty or placeholder value means no tag is loaded, so the
+   page never sends hits to a property that does not exist. */
+(function () {
+  var m = document.querySelector('meta[name="ga4-id"]');
+  var id = (m && m.getAttribute('content') || '').trim();
+  if (!/^G-[A-Z0-9]{6,}$/.test(id) || id === 'G-QDAVTRACK1') return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { window.dataLayer.push(arguments); };
+  var s = document.createElement('script');
+  s.async = true;
+  s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+  document.head.appendChild(s);
+  gtag('js', new Date());
+  gtag('config', id, { anonymize_ip: true });
+})();
+</script>
 <script>
 /* Assemble the mailto at runtime so the address is not exposed to email
    obfuscation proxies in the served HTML, and so no-JS visitors still get a
