@@ -253,10 +253,10 @@ footer .legal{font-size:12.6px;line-height:1.65;border-top:1px solid var(--line)
     <div class="band">
       <h2>Retaining the firm</h2>
       <p>Engagements begin with a signed letter that fixes the fee, names the intended use, and identifies the date of value. Standard turnaround is forty-eight to seventy-two hours from receipt of verified wallet records and transaction data. Twenty-four hour delivery is available for filing deadlines.</p>
-      <p style="margin-bottom:22px">Quotes are initiated at <a href="https://qdav.mba/#quote">qdav.mba</a>, by email to <a href="mailto:appraisal@qdav.mba">appraisal@qdav.mba</a>, or by telephone at <a href="tel:+12483138955">(248) 313-8955</a>.</p>
+      <p style="margin-bottom:22px">Quotes are initiated at <a href="https://qdav.mba/#quote">qdav.mba</a>, by email to <a id="mail-inline" data-addr="1" href="https://qdav.mba/#quote">the appraisal desk</a>, or by telephone at <a href="tel:+12483138955">(248) 313-8955</a>.</p>
       <div class="cta">
         <a class="btn primary" href="https://qdav.mba/#quote">Request a quote</a>
-        <a class="btn ghost" href="mailto:appraisal@qdav.mba?subject=Sample%20appraisal%20question">Email the firm</a>
+        <a class="btn ghost" id="mail-btn" href="https://qdav.mba/#quote">Email the firm</a>
       </div>
     </div>
   </section>
@@ -273,7 +273,7 @@ footer .legal{font-size:12.6px;line-height:1.65;border-top:1px solid var(--line)
       <div class="fine">
         <p><a href="https://qdav.mba/">qdav.mba</a><br>
         <a href="QDAV-Sample-USPAP-Crypto-Appraisal.pdf">Sample appraisal (PDF)</a><br>
-        <a href="mailto:appraisal@qdav.mba">appraisal@qdav.mba</a><br>
+        <a id="mail-footer" data-addr="1" href="https://qdav.mba/#quote">the appraisal desk</a><br>
         (248) 313-8955<br>
         2711 Williamsburg Circle, Auburn Hills, Michigan 48326</p>
       </div>
@@ -282,5 +282,22 @@ footer .legal{font-size:12.6px;line-height:1.65;border-top:1px solid var(--line)
   </div>
 </footer>
 
+
+<script>
+/* Assemble the mailto at runtime so the address is not exposed to email
+   obfuscation proxies in the served HTML, and so no-JS visitors still get a
+   working route to the intake form. */
+(function () {
+  var desk = 'appraisal' + String.fromCharCode(64) + 'qdav' + '.mba';
+  ['mail-inline', 'mail-footer'].forEach(function (id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.href = 'mailto:' + desk;
+    if (el.getAttribute('data-addr') === '1') el.textContent = desk;
+  });
+  var btn = document.getElementById('mail-btn');
+  if (btn) btn.href = 'mailto:' + desk + '?subject=' + encodeURIComponent('Sample appraisal question');
+})();
+</script>
 </body>
 </html>
