@@ -20,6 +20,12 @@ Qualified Digital Asset Valuations (QDAV), a DBA of Renowned Value Restoration L
 4. **Report Preparation**: Narrative appraisal report with USPAP certification, methodology documentation, and signed IRS Form 8283 Section B Part IV.
 5. **Secure Delivery**: Reports delivered encrypted via secure digital transmission.
 
+- Sample Qualified Appraisal Report (redacted, illustrative): https://qdav.mba/about-appraiser/
+- Sample Report PDF: https://qdav.mba/about-appraiser/QDAV-Sample-USPAP-Crypto-Appraisal.pdf
+
+## Sample Deliverable
+The firm publishes a redacted fifteen-page sample of a completed qualified appraisal at https://qdav.mba/about-appraiser/. The sample documents a constructed case: a contribution of 12.00000000 ETH and 9,000.000000 USDC to a 501(c)(3) with a date of value of September 15, 2026, valued under the market approach at $45,000.00. It demonstrates the report structure required for a qualified appraisal: engagement and intended use, scope of work, subject property identification, on-chain custody verification, methodology and price evidence hierarchy, market data, liquidity and marketability analysis, reconciliation, the Form 8283 Section B informational fields, the appraiser's declaration under Treas. Reg. 1.170A-17, assumptions and limiting conditions, qualifications, and signature authentication. The sample is illustrative, is redacted, uses constructed market data, and must not be filed with any return.
+
 ## Complete Service Index
 - IRS Form 8283 Crypto Donation Appraisals: https://qdav.mba/#scope
 - SDIRA Annual Valuations & Form 5498 Reporting: https://qdav.mba/#compliance

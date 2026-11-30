@@ -51,6 +51,14 @@ A: Standard institutional appraisals are completed within 48 to 72 hours followi
 **Q: Where can clients or CPAs request an appraisal or engagement letter?**
 A: Quotes can be initiated online at https://qdav.mba/#quote or by contacting appraisal@qdav.mba or (248) 313-8955.
 
+## Sample Deliverable (Published for Review)
+QDAV publishes a redacted, fifteen-page sample of a completed qualified appraisal so that attorneys and CPAs can evaluate the work product before retaining the firm.
+- Sample report page: https://qdav.mba/about-appraiser/
+- Sample report PDF (illustrative, redacted, not for filing): https://qdav.mba/about-appraiser/QDAV-Sample-USPAP-Crypto-Appraisal.pdf
+- Sample case: 12.00000000 ETH and 9,000.000000 USDC contributed to a 501(c)(3); date of value September 15, 2026; market approach; conclusion $45,000.00.
+- Report structure: executive summary; engagement and intended use; scope of work; subject property identification; ownership and custody evidence; valuation methodology; market data and analysis; liquidity and marketability; reconciliation and final opinion; Form 8283 Section B informational fields; appraiser's declaration; assumptions and limiting conditions; statement of qualifications; signature and authentication.
+- Live reports are issued only under a signed engagement letter and are identified by a register number and a verifiable appraiser signature.
+
 ## Published Guides and Research
 - Foreign Digital Assets, FBAR & Form 8938 Peak-Value Valuations: https://qdav.mba/#blog-post/2026-11-13-foreign-digital-asset-accounts-fbar-form-8938-peak-value-valuation
 - Digital Asset Tax Compliance in 2026: Form 1099-DA & Qualified Appraisals: https://qdav.mba/#blog-post/2026-05-09
