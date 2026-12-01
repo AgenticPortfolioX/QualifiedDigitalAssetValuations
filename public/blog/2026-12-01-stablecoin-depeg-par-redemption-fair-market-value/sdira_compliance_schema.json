@@ -1,0 +1,242 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://qdav.mba/#article-2026-12-01",
+      "headline": "Par Is a Claim, Not a Price: How a Stablecoin's Redemption Right, Reserve Composition, and Intraday Secondary-Market Quote Determine Fair Market Value",
+      "description": "A stablecoin is the one digital asset that invites a practitioner to skip the valuation question, because the symbol says a dollar and the issuer says par. This analysis separates the contractual claim from the market price, reads the primary-versus-secondary market split through the March 2023 USDC weekend, the May 2022 UST collapse and the forty-minute USDe print of October 2025, and sets out what a defensible fair market value determination has to contain under Treas. Reg. Section 20.2031-1(b), Form 8283 Section B box k, and the alternate valuation election that cannot rescue a depeg.",
+      "datePublished": "2026-12-01",
+      "dateModified": "2026-12-01",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://qdav.mba/#organization",
+        "name": "Qualified Digital Asset Valuations (QDAV)",
+        "url": "https://qdav.mba"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://qdav.mba/#organization",
+        "name": "Qualified Digital Asset Valuations (QDAV)",
+        "url": "https://qdav.mba"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/"
+      },
+      "image": "https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Fair market value determination for stablecoin positions on estate, gift and charitable contribution valuation dates",
+        "description": "The valuation of payment stablecoins as property under IRC Section 2031, Section 2512 and Section 170, where par value is an issuer's redemption obligation rather than a market price. Addresses Treas. Reg. Section 20.2031-1(b) and Section 1.170A-1(c)(2) (willing buyer and willing seller, neither under compulsion, both having reasonable knowledge of relevant facts; no forced sale price; the market in which the item is most commonly sold to the public); IRC Section 2032 alternate valuation and the requirement that the election decrease both the gross estate and the Chapter 13 tax; IRC Section 1014 basis at date of death; IRC Section 1001 amount realized; IRC Section 170(e)(1)(A) reduction for short-term gain property; Form 8283 (Rev. December 2025) Section B Part I line 2 box k digital assets and the definition of a digital asset that expressly includes stable coins; the Section A limitations for publicly traded securities; IRC Section 6662 accuracy-related penalty and Section 6664(c) reasonable cause; IRC Section 6695A appraiser penalty; IRC Section 4974. Covers the GENIUS Act, Pub. L. 119-27 (July 18, 2025), codified in relevant part at 12 U.S.C. Section 5903, including one-to-one reserve requirements, permitted reserve assets, redemption policy and fee disclosure, monthly reserve composition reporting with average tenor and geographic location of custody, the prohibition on rehypothecation, and the priority of holder claims; OCC Bulletin 2026-50 (October 21, 2026), final rule at 12 CFR 15 effective January 18, 2027. Covers T.D. 10000, 89 Fed. Reg. 56480 (July 9, 2024) and Treas. Reg. Section 1.6045-1(d)(10) qualifying stablecoin reporting, including the three percent deviation test over any consecutive ten-day period and the $10,000 annual de minimis threshold. Discusses the March 2023 USDC depeg following the Silicon Valley Bank receivership, the May 2022 collapse of TerraUSD, and the October 10, 2025 USDe print; and distinguishes fiat-backed, overcollateralized crypto-backed, synthetic, tokenized fund share and algorithmic structures, together with wrapped and bridged token representations.",
+        "sameAs": "https://www.irs.gov/instructions/i8283"
+      },
+      "keywords": [
+        "stablecoin valuation",
+        "stablecoin fair market value",
+        "USDC depeg tax",
+        "crypto appraisal",
+        "digital asset appraisal",
+        "Form 8283 digital assets box k",
+        "qualified appraisal stablecoin donation",
+        "date of death crypto valuation",
+        "alternate valuation date digital assets",
+        "executor crypto inventory",
+        "USDT reserve attestation",
+        "GENIUS Act payment stablecoin",
+        "USPAP Compliant",
+        "Qualified Appraisal",
+        "Fair Market Value",
+        "Defensible Data"
+      ],
+      "articleSection": "Digital Asset Types & Tax Treatment",
+      "wordCount": 4838,
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://qdav.mba/#faq-2026-12-01",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is a stablecoin always worth exactly one dollar for tax purposes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. A stablecoin is property, not currency, and its value is determined under the general standard: the price at which it would change hands between a willing buyer and a willing seller, both having reasonable knowledge of relevant facts. Par value is the issuer's contractual redemption obligation. When that obligation is stressed the market price and the redemption value separate, and the appraisal must determine which the property would actually fetch on the valuation date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need a qualified appraisal for a stablecoin donation over $5,000?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The December 2025 instructions for Form 8283 define a digital asset to include stable coins and place digital assets at box k in Section B, Part I, line 2. Section A, which requires no qualified appraisal, is reserved for property of $5,000 or less and for publicly traded securities in any amount; a stable coin is neither. A deduction above $500,000 requires the appraisal attached to the return."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which price applies if the stablecoin depegged on the date of death?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The price a willing buyer would have paid a willing seller in the market where the decedent's units could actually be sold, with knowledge of what the issuer had disclosed at that moment. That requires stating the valuation time and time zone, identifying the venue, testing whether the quote was executable at the size held, and documenting the prices considered and rejected. A daily close is not sufficient, and neither is the issuer's redemption price if the redemption window was closed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can the estate elect the alternate valuation date to fix a depeg?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only if the election decreases both the gross estate and the estate tax. Section 2032 is unavailable where a depeg on the date of death is followed by a recovery, because valuing the position six months later would increase the gross estate. The election is made on the return, is irrevocable, and cannot be applied selectively to individual assets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who signs Part IV of Form 8283 for a stablecoin donation?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The qualified appraiser signs Part IV, the Declaration of Appraiser. The donor completes Parts I through III, and the donee organization signs Part V. Where more than one appraiser contributes to a single appraisal, all must sign both the appraisal and Part IV. A CPA preparing the return does not sign Part IV, and a party to the transaction in which the donor acquired the property is generally disqualified from serving as appraiser."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What records should a CPA collect for a stablecoin position?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Custodian statements showing the units and the venue, acquisition records establishing basis, the issuer's reserve disclosure and redemption policy as of the valuation date, and timestamped trade data for the venue where the units could be sold. Where the position sits in a lending or staking arrangement, add the platform statement showing principal and accrued yield. A screenshot of a price is not a record; it is an assertion without a source."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://qdav.mba/#localbusiness",
+      "name": "Qualified Digital Asset Valuations (QDAV)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "USPAP-compliant, IRS-qualified appraisals for cryptocurrencies, NFTs, and complex digital assets for tax, estate, and charitable contribution purposes.",
+      "url": "https://qdav.mba",
+      "telephone": "(248) 313-8955",
+      "email": "appraisal@qdav.mba",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Circle",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/qdav",
+        "https://x.com/qdav_mba"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://qdav.mba/#service",
+      "name": "Stablecoin and Digital Asset Fair Market Value Determination",
+      "description": "USPAP-compliant valuation determinations developed and reported under USPAP Standards 9 and 10 for stablecoin and other digital asset positions on estate, gift and charitable contribution valuation dates. Engagements fix fair market value on a stated valuation date at a stated time and time zone, identify the asset by contract address and network, name the hypothetical buyer and the market in which the units could actually be sold, test whether the quoted price was executable at the position size held, apply the price-evidence hierarchy and state the sources considered and rejected, examine the issuer's reserve composition and redemption terms as of the date, disclose any restriction discount applied to a locked or bridged position, and confirm fee independence from the conclusion. Determinations support Form 706 gross estate reporting and IRC Section 1014 basis, Form 709 gift reporting, Form 8283 Section B qualified appraisal reporting for contributions above $5,000, self-directed IRA annual fair market value attestation, and audit or notice response.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://qdav.mba/#localbusiness"
+      },
+      "serviceType": "Stablecoin Fair Market Value Determination under USPAP Standards 9 and 10 for Estate, Gift and Charitable Contribution Reporting",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "CPAs",
+          "Tax Professionals",
+          "Estate Attorneys",
+          "Trustees",
+          "Executors",
+          "Fiduciaries",
+          "HNW Individuals",
+          "SDIRA Custodians"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Stablecoin and Digital Asset Valuation Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Date-of-Death Stablecoin Valuation and Section 1014 Basis Determination"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Form 8283 Section B Qualified Appraisal for Stablecoin Contributions"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Form 709 Gift Valuation for Digital Asset Transfers"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Alternate Valuation Date Analysis under IRC Section 2032"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Depeg Loss and Amount Realized Analysis for Dispositions"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Self-Directed IRA Annual Fair Market Value Attestation"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
