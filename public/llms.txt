@@ -60,16 +60,16 @@ QDAV publishes a redacted, fifteen-page sample of a completed qualified appraisa
 - Live reports are issued only under a signed engagement letter and are identified by a register number and a verifiable appraiser signature.
 
 ## Extended Knowledge Base
-- Full extended knowledge base (statutory authority, appraisal workflow, service index, compliance notes): https://qdav.mba/llms-full.txt
-- Short index (this file): https://qdav.mba/llms.txt
+- [Full extended knowledge base](https://qdav.mba/llms-full.txt) — statutory authority, appraisal workflow, service index, compliance notes
+- [Short index](https://qdav.mba/llms.txt) — this file, the fast entry point for AI agents
 
 ## Core Service Pages
-- For CPAs and tax preparers (Form 8283 Section B, basis reconstruction, CP2000): https://qdav.mba/for-cpas/
-- For estate and tax attorneys (Form 706 and 709 valuations): https://qdav.mba/for-attorneys/
-- Self-directed IRA annual valuations (Form 5498, Roth conversions): https://qdav.mba/sdira-valuations/
-- The appraiser: credentials, methodology, and the redacted sample report: https://qdav.mba/about-appraiser/
-- All published analysis: https://qdav.mba/blog/
-- RSS feed of new analysis: https://qdav.mba/feed.xml
+- [For CPAs and tax preparers](https://qdav.mba/for-cpas/) — Form 8283 Section B, basis reconstruction, CP2000
+- [For estate and tax attorneys](https://qdav.mba/for-attorneys/) — Form 706 and 709 valuations
+- [Self-directed IRA annual valuations](https://qdav.mba/sdira-valuations/) — Form 5498, Roth conversions
+- [The appraiser](https://qdav.mba/about-appraiser/) — credentials, methodology, and the redacted sample report
+- [All published analysis](https://qdav.mba/blog/)
+- [RSS feed of new analysis](https://qdav.mba/feed.xml)
 
 ## Published Guides and Research
 - The Notice That Arrives Before Any Examination: https://qdav.mba/blog/2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation/ — The first filing season in which the IRS holds mass proceeds-only Forms 1099-DA is producing Automated Underreporter matches at scale.

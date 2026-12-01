@@ -326,8 +326,20 @@ export function clampDesc(s, max = 155) {
   return (sp > 0 ? cut.slice(0, sp) : cut).replace(/[\s,;:|-]+$/, '') + '\u2026';
 }
 
+/**
+ * Author reference used by every Article node. It carries the @type and the
+ * display name as well as the @id, so the author is a resolvable Person on the
+ * Article itself and not merely a dangling pointer for parsers that do not
+ * follow @id references. The canonical Person node stays at
+ * /about-appraiser/#person.
+ */
 export function personRef() {
-  return { '@id': `${BASE}/about-appraiser/#person` };
+  return {
+    '@type': 'Person',
+    '@id': `${BASE}/about-appraiser/#person`,
+    name: CFG.appraiser.honorific,
+    url: `${BASE}/about-appraiser/`,
+  };
 }
 
 export function personNode() {
@@ -342,13 +354,19 @@ export function personNode() {
   };
 }
 
+/** Publisher reference: the firm publishes, the named appraiser authors. */
 export function orgRef() {
-  return { '@id': `${BASE}/#organization` };
+  return {
+    '@type': 'Organization',
+    '@id': `${BASE}/#organization`,
+    name: CFG.brand,
+    url: `${BASE}/`,
+  };
 }
 
 export function orgNode() {
   return {
-    '@type': ['ProfessionalService', 'FinancialService'],
+    '@type': ['Organization', 'ProfessionalService', 'FinancialService'],
     '@id': `${BASE}/#organization`,
     name: CFG.brand,
     alternateName: CFG.dba,

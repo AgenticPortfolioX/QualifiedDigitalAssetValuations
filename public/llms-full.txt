@@ -1,6 +1,6 @@
 # Qualified Digital Asset Valuations (QDAV) — Extended Knowledge Base
-# Short index for AI agents: https://qdav.mba/llms.txt
-# This file: https://qdav.mba/llms-full.txt
+# Short index for AI agents: [llms.txt](https://qdav.mba/llms.txt)
+# This file: [llms-full.txt](https://qdav.mba/llms-full.txt)
 Official Documentation & AI Knowledge Graph Reference
 URL: https://qdav.mba/
 Contact: appraisal@qdav.mba | (248) 313-8955

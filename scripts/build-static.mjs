@@ -232,7 +232,7 @@ function articleGraph(post, related) {
   }
 
   // Normalise every URL in the graph onto the clean route, and stamp the article.
-  const clean = JSON.parse(JSON.stringify(graph), (k, v) => {
+  const normalised = JSON.parse(JSON.stringify(graph), (k, v) => {
     if (typeof v === 'string') {
       return v
         .replace(/#blog-post\/([a-z0-9-]+)/gi, '/blog/$1/')
@@ -245,7 +245,24 @@ function articleGraph(post, related) {
     return v;
   });
 
+  // Drop leftover template entities (the legacy "Sage Financial" LocalBusiness
+  // pointing at example.com). A placeholder business in the graph is worse than
+  // no entity at all: it competes with the real firm for the same properties.
+  const isPlaceholder = (node) => {
+    const types = [].concat(node['@type'] || []);
+    const orgish = types.some((t) => /LocalBusiness|Organization|ProfessionalService|FinancialService/.test(String(t)));
+    return orgish && (/example\.com/i.test(JSON.stringify(node)) || /^sage financial$/i.test(String(node.name || '')));
+  };
+  const clean = normalised.filter((node) => node && typeof node === 'object' && !isPlaceholder(node));
+
   for (const node of clean) {
+    // Legacy post schema files model the firm as a bare LocalBusiness at the
+    // canonical #organization id. LocalBusiness is an Organization subtype, but
+    // the publisher reference says Organization, so make the node say it too.
+    if (node['@id'] === `${BASE}/#organization`) {
+      const t = [].concat(node['@type'] || []);
+      if (!t.includes('Organization')) node['@type'] = ['Organization', ...t];
+    }
     if ([].concat(node['@type']).includes('Article')) {
       node.mainEntityOfPage = { '@type': 'WebPage', '@id': post.absUrl };
       node.url = post.absUrl;
@@ -254,6 +271,8 @@ function articleGraph(post, related) {
       // E-E-A-T: the named appraiser authors the analysis, the firm publishes it.
       node.author = personRef();
       node.publisher = orgRef();
+      if (!node.image) node.image = post.hasImage ? `${BASE}/blog/${post.slug}/feature_image.png` : `${BASE}/banner.png`;
+      if (!node.inLanguage) node.inLanguage = 'en-US';
     }
   }
 
@@ -274,6 +293,9 @@ function articleGraph(post, related) {
   clean.forEach(normaliseContact);
 
   if (!clean.some((n) => n['@id'] === `${BASE}/about-appraiser/#person`)) clean.push(personNode());
+  // Every reference to the firm (publisher, provider, isPartOf) needs a node on
+  // the page that defines it, or the reference resolves to nothing.
+  if (!clean.some((n) => n['@id'] === `${BASE}/#organization`)) clean.push(orgNode());
 
   clean.push(breadcrumb([
     { name: 'Home', url: `${BASE}/` },
@@ -451,6 +473,7 @@ function staticPage(page, extraLd = []) {
         { name: 'Home', url: `${BASE}/` },
         { name: page.h1.replace(/<[^>]+>/g, '').slice(0, 80), url: `${BASE}${page.path}` },
       ]),
+      orgNode(),
       ...extraLd,
     ],
     activePath: page.activePath,
@@ -532,16 +555,16 @@ function llmsTxt(posts) {
   return `${base}
 
 ## Extended Knowledge Base
-- Full extended knowledge base (statutory authority, appraisal workflow, service index, compliance notes): ${BASE}/llms-full.txt
-- Short index (this file): ${BASE}/llms.txt
+- [Full extended knowledge base](${BASE}/llms-full.txt) — statutory authority, appraisal workflow, service index, compliance notes
+- [Short index](${BASE}/llms.txt) — this file, the fast entry point for AI agents
 
 ## Core Service Pages
-- For CPAs and tax preparers (Form 8283 Section B, basis reconstruction, CP2000): ${BASE}/for-cpas/
-- For estate and tax attorneys (Form 706 and 709 valuations): ${BASE}/for-attorneys/
-- Self-directed IRA annual valuations (Form 5498, Roth conversions): ${BASE}/sdira-valuations/
-- The appraiser: credentials, methodology, and the redacted sample report: ${BASE}/about-appraiser/
-- All published analysis: ${BASE}/blog/
-- RSS feed of new analysis: ${BASE}${CFG.feedPath}
+- [For CPAs and tax preparers](${BASE}/for-cpas/) — Form 8283 Section B, basis reconstruction, CP2000
+- [For estate and tax attorneys](${BASE}/for-attorneys/) — Form 706 and 709 valuations
+- [Self-directed IRA annual valuations](${BASE}/sdira-valuations/) — Form 5498, Roth conversions
+- [The appraiser](${BASE}/about-appraiser/) — credentials, methodology, and the redacted sample report
+- [All published analysis](${BASE}/blog/)
+- [RSS feed of new analysis](${BASE}${CFG.feedPath})
 
 ## Published Guides and Research
 ${guides}
