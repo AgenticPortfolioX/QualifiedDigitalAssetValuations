@@ -1,5 +1,17 @@
 [
   {
+    "id": "2026-12-01-stablecoin-depeg-par-redemption-fair-market-value",
+    "title": "Par Is a Claim, Not a Price: How a Stablecoin's Redemption Right, Reserve Composition, and Intraday Secondary-Market Quote Determine Fair Market Value on the Date of Death, the Date of Gift, and the Date of Contribution",
+    "excerpt": "A stablecoin is the one digital asset that invites a practitioner to skip the valuation question, because the symbol says a dollar and the issuer says par. This analysis separates the contractual claim from the market price, reads the primary-versus-secondary market split through the March 2023 USDC weekend, the May 2022 UST collapse and the forty-minute USDe print of October 2025, and sets out what a defensible fair market value determination has to contain under Treas. Reg. Section 20.2031-1(b), Form 8283 Section B box k, and the alternate valuation election that cannot rescue a depeg.",
+    "author": "QDAV",
+    "date": "2026-12-01",
+    "description": "A stablecoin is the one digital asset that invites a practitioner to skip the valuation question, because the symbol says a dollar and the issuer says par. This analysis separates the contractual claim from the market price, reads the primary-versus-secondary market split through the March 2023 USDC weekend, the May 2022 UST collapse and the forty-minute USDe print of October 2025, and sets out what a defensible fair market value determination has to contain under Treas. Reg. Section 20.2031-1(b), Form 8283 Section B box k, and the alternate valuation election that cannot rescue a depeg.",
+    "category": "QDAV",
+    "image": "/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/feature_image.png",
+    "path": "/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/final.md",
+    "schema": "/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/sdira_compliance_schema.json"
+  },
+  {
     "id": "2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation",
     "title": "The Notice That Arrives Before Any Examination: How the Automated Underreporter Program Turns a Proceeds-Only Form 1099-DA Into a CP2000 Proposal, Why the Thirty-Day Window Is Administrative Rather Than Statutory, and the Valuation Record That Decides the Ninety-Day Letter",
     "excerpt": "The first filing season in which the IRS holds mass proceeds-only Forms 1099-DA is producing Automated Underreporter matches at scale. This analysis reads the CP2000 from the inside, separates the basis-matching notice a ledger can answer from the valuation-matching notice only fair market value evidence can answer, and traces the Section 6201(d) burden of production through the ninety-day letter.",
