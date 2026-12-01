@@ -36,6 +36,8 @@ jobs:
         run: npm ci
       - name: Build
         run: npm run build
+      - name: Audit SEO/AEO cleanup (blocks deploy on regression)
+        run: npm run audit
       - name: Setup Pages
         uses: actions/configure-pages@v4
       - name: Upload artifact

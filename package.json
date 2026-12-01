@@ -12,7 +12,8 @@
     "predeploy": "npm run build",
     "deploy": "gh-pages -d dist",
     "prebuild": "node scripts/build-static.mjs",
-    "prerender": "node scripts/build-static.mjs"
+    "prerender": "node scripts/build-static.mjs",
+    "audit": "node scripts/seo-audit.mjs"
   },
   "dependencies": {
     "@formspree/react": "^3.0.0",
