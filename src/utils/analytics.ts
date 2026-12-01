@@ -3,6 +3,8 @@
  * QDAV - Qualified Digital Asset Valuations (https://qdav.mba)
  */
 
+import siteConfig from "../data/site-config.json";
+
 declare global {
   interface Window {
     dataLayer: any[];
@@ -11,8 +13,8 @@ declare global {
   }
 }
 
-// Fallback measurement ID or environment variable override
-export const DEFAULT_GA_ID = import.meta.env.VITE_GA_MEASUREMENT_ID || "G-QDAVTRACK1";
+// The measurement ID lives only in src/data/site-config.json
+export const DEFAULT_GA_ID = siteConfig.ga4Id;
 
 /**
  * Safely call window.gtag if initialized
