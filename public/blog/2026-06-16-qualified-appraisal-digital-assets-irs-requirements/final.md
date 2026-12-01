@@ -400,6 +400,6 @@ At Qualified Digital Asset Valuations (QDAV), every appraisal we produce is full
 *Qualified Digital Asset Valuations (QDAV) is a division of Renowned Value Restoration LLC. Our appraisers are USPAP-certified and meet the qualified appraiser requirements under IRC §170(f)(11)(E). This content is for informational purposes only and does not constitute legal or tax advice. Consult with qualified legal counsel and tax professionals regarding your specific circumstances.*
 
 **QDAV | Qualified Digital Asset Valuations**
-2711 Williamsburg Cir. | Auburn Hills, MI 48326
+Auburn Hills, MI
 (248) 313-8955 | appraisal@qdav.mba
 https://qdav.mba

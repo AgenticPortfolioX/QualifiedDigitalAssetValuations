@@ -245,7 +245,7 @@ If you hold cryptocurrency in a self-directed IRA and have not obtained a USPAP-
 
 - **Phone:** (248) 313-8955
 - **Email:** appraisal@qdav.mba
-- **Office:** 2711 Williamsburg Cir, Auburn Hills, MI 48326
+- **Office:** Auburn Hills, MI
 - **Website:** https://qdav.mba
 - **Service Area:** Metro Detroit — Wayne, Oakland & Genesee Counties
 

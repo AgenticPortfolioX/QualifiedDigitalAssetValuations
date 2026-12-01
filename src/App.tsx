@@ -47,7 +47,7 @@ export default function App() {
   const [selectedPostId, setSelectedPostId] = useState<string | null>(null);
 
   useEffect(() => {
-    const handleHashChange = () => {
+    const applyHash = (track: boolean) => {
       const rawHash = window.location.hash;
       const hash = rawHash.replace('#', '');
 
@@ -74,16 +74,16 @@ export default function App() {
         setViewState("home");
       }
 
-      // Track SPA pageview in Google Analytics
-      trackPageView(rawHash || "#home");
+      // In-app navigation only. The Google tag in index.html always sends the
+      // page_view for the initial load itself (it ignores send_page_view: false),
+      // so tracking the first render here would count every visit twice.
+      // Guarded by tests/ga-pageviews.test.mjs.
+      if (track) trackPageView(rawHash || "#home");
     };
 
+    const handleHashChange = () => applyHash(true);
     window.addEventListener("hashchange", handleHashChange);
-    if (window.location.hash) {
-      handleHashChange();
-    } else {
-      trackPageView("#home");
-    }
+    if (window.location.hash) applyHash(false);
     
     return () => window.removeEventListener("hashchange", handleHashChange);
   }, []);

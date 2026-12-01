@@ -7,10 +7,8 @@
   "phoneE164": "+12483138955",
   "email": "appraisal@qdav.mba",
   "address": {
-    "street": "2711 Williamsburg Circle",
     "city": "Auburn Hills",
     "region": "MI",
-    "postalCode": "48326",
     "country": "US"
   },
   "appraiser": {

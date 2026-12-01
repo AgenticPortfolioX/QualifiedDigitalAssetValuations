@@ -31,9 +31,9 @@
       gtag('js', new Date());
 
       window.GA_MEASUREMENT_ID = window.GA_MEASUREMENT_ID || 'G-LWDXZEWDHE';
-      gtag('config', window.GA_MEASUREMENT_ID, {
-        send_page_view: false
-      });
+      // This config sends the page_view for the initial load. src/App.tsx sends
+      // one only for in-app (#hash) navigation.
+      gtag('config', window.GA_MEASUREMENT_ID);
     </script>
 
     <!-- Structured Data (JSON-LD) for SEO and AEO (Answer Engine Optimization) -->

@@ -155,6 +155,33 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 }
 `;
 
+/**
+ * The business is online and its street address is a private residence, so no
+ * street line or ZIP code is ever published on the site (business profiles such
+ * as Bing Places carry the full address). City and state stay.
+ *   PRIVATE_ADDRESS_TEXT  "<number> <Name> <Cir|St|...>" before the city, plus the ZIP after "<city>, MI"
+ *   PRIVATE_ADDRESS_KEYS  schema.org keys that carry the street or ZIP
+ * Enforced on every deploy by scripts/seo-audit.mjs check 8.
+ */
+const CITY = String(CFG.address?.city || 'Auburn Hills').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const STREET_BEFORE_CITY = new RegExp(
+  String.raw`\b\d{1,6}\s+(?:[A-Z][A-Za-z]+\s+){1,3}(?:Cir(?:cle)?|St(?:reet)?|Ave(?:nue)?|R(?:oa)?d|Dr(?:ive)?|Lane|Ln|Ct|Court|Blvd|Way|Pl(?:ace)?|Pkwy)\.?\s*(?:,|\||<br\s*\/?>)?\s*(?=${CITY})`,
+  'g'
+);
+const ZIP_AFTER_STATE = new RegExp(String.raw`(${CITY},?\s*(?:MI|Michigan))\s+\d{5}(?:-\d{4})?`, 'g');
+export const PRIVATE_ADDRESS_KEYS = ['streetAddress', 'postalCode'];
+
+const KEY = String.raw`"(?:${PRIVATE_ADDRESS_KEYS.join('|')})"\s*:\s*"[^"]*"`;
+
+export function scrubPrivateAddress(text) {
+  return String(text)
+    .replace(STREET_BEFORE_CITY, '')
+    .replace(ZIP_AFTER_STATE, '$1')
+    .replace(new RegExp(String.raw`\s*${KEY}\s*,`, 'g'), '') // key followed by another key
+    .replace(new RegExp(String.raw`,\s*${KEY}`, 'g'), '') //    last key in its object
+    .replace(new RegExp(String.raw`\s*${KEY}`, 'g'), ''); //     only key in its object
+}
+
 export function gaLoader(ga4Id) {
   return `<script>
 (function(){
@@ -204,7 +231,7 @@ export function footer() {
         <ul>
           <li><a href="tel:${CFG.phoneE164}">${esc(CFG.phoneDisplay)}</a></li>
           <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
-          <li>${esc(CFG.address.street)}<br>${esc(CFG.address.city)}, ${CFG.address.region} ${esc(CFG.address.postalCode)}</li>
+          <li>${esc(CFG.address.city)}, ${CFG.address.region} &middot; appraisals nationwide</li>
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
@@ -255,7 +282,7 @@ export function document(opts) {
   // Contact details are canonical from site-config everywhere in the output.
   // Legacy posts and their schema files are not a reliable source for NAP data.
   const reconcileContact = (s) =>
-    s
+    scrubPrivateAddress(s)
       .replace(/\(?248\)?[\s.-]*955[\s-]?1491/g, CFG.phoneDisplay)
       .replace(/2489551491/g, CFG.phoneE164.replace('+1', ''))
       .replace(/appraisal@udav\.mba/gi, CFG.email);
@@ -378,11 +405,11 @@ export function orgNode() {
     logo: `${BASE}/banner.png`,
     priceRange: '$$$',
     address: {
+      // City and state only: the business is online and the street address is
+      // a private residence. Business profiles carry the full address.
       '@type': 'PostalAddress',
-      streetAddress: CFG.address.street,
       addressLocality: CFG.address.city,
       addressRegion: CFG.address.region,
-      postalCode: CFG.address.postalCode,
       addressCountry: CFG.address.country,
     },
     areaServed: { '@type': 'Country', name: 'United States' },

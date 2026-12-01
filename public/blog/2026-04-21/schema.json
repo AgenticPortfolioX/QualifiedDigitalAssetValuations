@@ -90,10 +90,8 @@
       "email": "appraisal@qdav.mba",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2711 Williamsburg Cir.",
         "addressLocality": "Auburn Hills",
-        "addressRegion": "MI",
-        "postalCode": "48326"
+        "addressRegion": "MI"
       },
       "areaServed": [
         "Metro Detroit",

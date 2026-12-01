@@ -227,6 +227,42 @@ async function main() {
   }
   record('7 GA4 ID real and on every page', badGa.length === 0, badGa.length ? badGa.join('\n') : `${gaId} on ${pages.length} pages, no placeholder`);
 
+  // 8. No private street address or ZIP anywhere: pages, plus (locally) the raw
+  //    blog files that are served as-is. Two independent tests: the shared
+  //    scrubber must find nothing to remove, and no schema street/ZIP keys or
+  //    "MI 12345" style ZIP may appear.
+  const { scrubPrivateAddress } = await import('./static/site.mjs');
+  const leak = /"(?:streetAddress|postalCode)"\s*:|\b(?:MI|Michigan)\s+\d{5}\b/;
+  const files = pages.map((p) => ({ name: p.route || '/', text: p.html }));
+  if (!LIVE) {
+    for (const slug of fs.readdirSync(path.join(PUB, 'blog'))) {
+      const dir = path.join(PUB, 'blog', slug);
+      if (!fs.statSync(dir).isDirectory()) continue;
+      for (const f of fs.readdirSync(dir).filter((n) => /\.(md|json)$/i.test(n))) {
+        files.push({ name: `blog/${slug}/${f}`, text: fs.readFileSync(path.join(dir, f), 'utf8') });
+      }
+    }
+    files.push({ name: 'llms.txt', text: llms }, { name: 'llms-full.txt', text: llmsFull });
+  }
+  const badAddr = files.filter((f) => leak.test(f.text) || scrubPrivateAddress(f.text) !== f.text).map((f) => f.name);
+  record('8 no private street address / ZIP', badAddr.length === 0, badAddr.length ? badAddr.join('\n') : `${files.length} files clean`);
+
+  // 9. Every og:image hosted on this site resolves (a missing share image
+  //    silently breaks link previews and the Organization logo).
+  const imgs = new Set();
+  for (const { html } of pages) {
+    for (const m of html.matchAll(/<meta\s+property="og:image"\s+content="([^"]+)"/gi)) if (m[1].startsWith(BASE)) imgs.add(m[1]);
+  }
+  const badImgs = [];
+  for (const url of imgs) {
+    const rel = decodeURIComponent(url.slice(BASE.length + 1));
+    if (LIVE) {
+      const res = await fetch(url, { method: 'HEAD' });
+      if (!res.ok || !/^image\//.test(res.headers.get('content-type') || '')) badImgs.push(`${url} -> HTTP ${res.status}`);
+    } else if (!fs.existsSync(path.join(PUB, rel))) badImgs.push(`${url} -> not in public/`);
+  }
+  record('9 og:image files exist', badImgs.length === 0, badImgs.length ? badImgs.join('\n') : `${imgs.size} images OK`);
+
   /* --------------------------------------------------------------- report */
   let failed = 0;
   console.log(`\nQDAV SEO/AEO audit — ${LIVE ? BASE : 'public/'} — ${pages.length} pages\n`);

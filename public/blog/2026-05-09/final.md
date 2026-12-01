@@ -217,6 +217,6 @@ At Qualified Digital Asset Valuations (QDAV), we specialize in providing IRS-qua
 *Disclaimer: This article is for informational purposes only and does not constitute tax advice. Taxpayers should consult qualified tax professionals regarding their specific circumstances.*
 
 **Qualified Digital Asset Valuations (QDAV)**  
-2711 Williamsburg Cir, Auburn Hills, MI 48326  
+Auburn Hills, MI  
 (248) 313-8955 | appraisal@qdav.mba  
 https://qdav.mba

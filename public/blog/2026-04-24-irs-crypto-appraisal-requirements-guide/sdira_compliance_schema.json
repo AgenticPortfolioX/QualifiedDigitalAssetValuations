@@ -13,10 +13,8 @@
       "foundingDate": "2024",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2711 Williamsburg Cir",
         "addressLocality": "Auburn Hills",
         "addressRegion": "MI",
-        "postalCode": "48326",
         "addressCountry": "US"
       },
       "geo": {
@@ -47,10 +45,8 @@
       "priceRange": "$$$",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "2711 Williamsburg Cir",
         "addressLocality": "Auburn Hills",
         "addressRegion": "MI",
-        "postalCode": "48326",
         "addressCountry": "US"
       },
       "telephone": "(248) 313-8955",

@@ -23,7 +23,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { marked } from 'marked';
-import { CFG, BASE, esc, document as doc, orgNode, orgRef, breadcrumb, clampTitle, clampDesc, personRef, personNode } from './static/site.mjs';
+import { CFG, BASE, esc, document as doc, orgNode, orgRef, breadcrumb, clampTitle, clampDesc, personRef, personNode, scrubPrivateAddress } from './static/site.mjs';
 import { forCpas, forAttorneys, sdiraValuations, faqSchema } from './static/pages.mjs';
 import { aboutAppraiser } from './static/appraiser.mjs';
 
@@ -652,7 +652,32 @@ function robots() {
 }
 
 /* -------------------------------------------------------------------- main */
+/**
+ * The raw post files (final.md, *.json) are served as-is from /blog/<slug>/,
+ * so the private street address and ZIP are removed from them in place before
+ * anything else reads them. A new post that carries the address is cleaned here.
+ */
+function scrubRawBlogFiles() {
+  let changed = 0;
+  for (const slug of fs.readdirSync(BLOG)) {
+    const dir = path.join(BLOG, slug);
+    if (!fs.statSync(dir).isDirectory()) continue;
+    for (const name of fs.readdirSync(dir)) {
+      if (!/\.(md|json)$/i.test(name)) continue;
+      const file = path.join(dir, name);
+      const before = fs.readFileSync(file, 'utf8');
+      const after = scrubPrivateAddress(before);
+      if (after !== before) {
+        fs.writeFileSync(file, after);
+        changed++;
+      }
+    }
+  }
+  if (changed) log(`removed private street address / ZIP from ${changed} raw blog files`);
+}
+
 function main() {
+  scrubRawBlogFiles();
   const posts = loadPosts();
   if (!posts.length) {
     console.error('[prerender] no posts found - aborting');

@@ -53,10 +53,8 @@
       "name": "Sage Financial",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "123 Wealth Lane",
         "addressLocality": "Financial District",
         "addressRegion": "ST",
-        "postalCode": "12345",
         "addressCountry": "US"
       },
       "telephone": "555-0199",

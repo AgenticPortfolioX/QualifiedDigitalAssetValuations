@@ -1,10 +1,10 @@
 # QDAV - Qualified Digital Asset Valuations
 
 <div align="center">
-  <img alt="QDAV Preview" src="./banner.png" width="100%" />
+  <img alt="QDAV Preview" src="./public/banner.png" width="100%" />
 </div>
 
-> **Note on Image:** The banner image above references a `banner.png` file in the root of the repository. Before publishing, please save your attached image as `banner.png` to the root folder, or drag-and-drop the image into GitHub's web editor to replace this placeholder.
+> **Note on Image:** `public/banner.png` is the site's share image and logo (og:image). Files outside `public/` are not deployed.
 
 ## Specialized Valuation Expertise 📈
 

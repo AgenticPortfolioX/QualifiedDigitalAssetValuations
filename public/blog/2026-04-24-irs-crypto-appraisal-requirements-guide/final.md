@@ -756,7 +756,7 @@ Cryptocurrency and NFT charitable donations can generate significant tax benefit
 *USPAP-Compliant. IRS-Qualified. Blockchain-Expert.*
 
 **Contact:**  
-📍 2711 Williamsburg Cir, Auburn Hills, MI 48326  
+📍 Auburn Hills, MI  
 📞 (248) 313-8955  
 📧 appraisal@qdav.mba  
 🌐 https://qdav.mba
