@@ -279,7 +279,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 <script>
 (function(){
   var id = "G-LWDXZEWDHE";
-  if (!/^G-[A-Z0-9]{6,}$/.test(id) || id === 'G-QDAVTRACK1') return; /* placeholder: no tag loaded */
+  if (!/^G-[A-Z0-9]{6,}$/.test(id)) return; /* no valid Measurement ID: no tag loaded */
   window.dataLayer = window.dataLayer || [];
   window.gtag = function(){ window.dataLayer.push(arguments); };
   var s = document.createElement('script'); s.async = true;

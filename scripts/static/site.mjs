@@ -159,7 +159,7 @@ export function gaLoader(ga4Id) {
   return `<script>
 (function(){
   var id = ${JSON.stringify(ga4Id || '')};
-  if (!/^G-[A-Z0-9]{6,}$/.test(id) || id === 'G-QDAVTRACK1') return; /* placeholder: no tag loaded */
+  if (!/^G-[A-Z0-9]{6,}$/.test(id)) return; /* no valid Measurement ID: no tag loaded */
   window.dataLayer = window.dataLayer || [];
   window.gtag = function(){ window.dataLayer.push(arguments); };
   var s = document.createElement('script'); s.async = true;

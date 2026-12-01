@@ -214,6 +214,19 @@ async function main() {
     record('6c PDF file present', fs.existsSync(path.join(PUB, PDF)), fs.existsSync(path.join(PUB, PDF)) ? 'present' : 'missing');
   }
 
+  // 7. Every page carries the real GA4 Measurement ID from site-config.json and
+  //    no leftover placeholder ID (G-XXXXXXXXXX or the old G-QDAVTRACK1 sentinel).
+  const cfg = JSON.parse(fs.readFileSync(path.join(ROOT, 'src', 'data', 'site-config.json'), 'utf8'));
+  const gaId = String(cfg.ga4Id || '');
+  const placeholder = /G-(?:QDAVTRACK1|X{6,})/;
+  const badGa = [];
+  if (!/^G-[A-Z0-9]{6,}$/.test(gaId) || placeholder.test(gaId)) badGa.push(`site-config.json ga4Id is not a real ID: "${gaId}"`);
+  for (const { route, html } of pages) {
+    if (!html.includes(gaId)) badGa.push(`${route || '/'}: missing ${gaId}`);
+    if (placeholder.test(html)) badGa.push(`${route || '/'}: contains a placeholder GA4 ID`);
+  }
+  record('7 GA4 ID real and on every page', badGa.length === 0, badGa.length ? badGa.join('\n') : `${gaId} on ${pages.length} pages, no placeholder`);
+
   /* --------------------------------------------------------------- report */
   let failed = 0;
   console.log(`\nQDAV SEO/AEO audit — ${LIVE ? BASE : 'public/'} — ${pages.length} pages\n`);
