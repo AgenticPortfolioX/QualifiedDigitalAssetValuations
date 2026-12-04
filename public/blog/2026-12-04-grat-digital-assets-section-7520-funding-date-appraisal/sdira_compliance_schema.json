@@ -1,0 +1,238 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://qdav.mba/#article-2026-12-04",
+      "headline": "The Hurdle Is Now 6.0 Percent: How a Grantor Retained Annuity Trust Funded With Digital Assets Is Valued, Why the Funding-Date Appraisal Decides Whether the Annuity Qualifies, and What the 2021 Chief Counsel Advice Warns About a Stale Number",
+      "description": "A grantor retained annuity trust funded with bitcoin or another digital asset is a valuation problem before it is an estate planning technique. This analysis sets out the Section 7520 rate of 6.0 percent for December 2026 under Rev. Rul. 2026-24, the IRC Section 2702 zero rule that values a non-qualified retained interest at zero, the annuity arithmetic for two-year and five-year zeroed-out terms, the percentage-of-initial-value drafting with the Treas. Reg. Section 25.2702-3(b)(2) adjustment clause, the funding-date appraisal a digital asset requires, the in-kind annuity payment rules of Treas. Reg. Section 25.2702-3(b)(1)(i) and (b)(4), the Section 2036 and Section 2642(f) consequences of death during the term, and the adequate disclosure requirements of Treas. Reg. Section 301.6501(c)-1(f) that decide whether IRC Section 6501(c)(9) leaves the assessment period open indefinitely.",
+      "datePublished": "2026-12-04",
+      "dateModified": "2026-12-04",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://qdav.mba/#organization",
+        "name": "Qualified Digital Asset Valuations (QDAV)",
+        "url": "https://qdav.mba"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://qdav.mba/#organization",
+        "name": "Qualified Digital Asset Valuations (QDAV)",
+        "url": "https://qdav.mba"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/"
+      },
+      "image": "https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/feature_image.png",
+      "about": {
+        "@type": "Thing",
+        "name": "Valuation of digital assets contributed to a grantor retained annuity trust",
+        "description": "The gift tax valuation of a grantor retained annuity trust funded with digital assets, where the funding-date fair market value determines the retained annuity, the taxable gift and the qualification of the annuity interest under IRC Section 2702. Addresses IRC Section 2702(a)(2)(A) and (a)(2)(B) and Section 2702(b)(1); Treas. Reg. Section 25.2702-3(b)(1)(i) (irrevocable right to a fixed amount, no note or option in satisfaction), (b)(1)(ii)(A) and (B) (stated dollar amount or fixed percentage of initial fair market value as finally determined for federal tax purposes, 120 percent annual ceiling), (b)(2) (adjustment for incorrect valuation under Treas. Reg. Section 1.664-2(a)(1)(iii)), (b)(4) (105-day payment window), (b)(5) (no additional contributions) and (d)(1) (interest must function exclusively as a qualified interest from creation); IRC Section 7520(a) and the two-month election available only where a charitable deduction is allowable; the monthly Section 7520 rate, including 6.0 percent for December 2026 under Rev. Rul. 2026-24, 6.2 percent for November 2026 under Rev. Rul. 2026-21, 5.6 percent for October 2026 and 4.6 percent for January 2026; IRS Section 7520 interest rate table; Treas. Reg. Section 25.2512-1 and Section 20.2031-1(b) (willing buyer and willing seller, neither under compulsion, both having reasonable knowledge of relevant facts); Treas. Reg. Section 20.2031-2 (price evidence hierarchy); Walton v. Commissioner, 115 T.C. 589 (2000); Chief Counsel Advice 202152018 (non-precedential); Notice 2014-21 (digital assets as property); the One Big Beautiful Bill Act, Pub. L. 119-21, and the $15,000,000 federal estate and gift exclusion for 2026; IRC Section 2036(a)(1) inclusion on death during the term; IRC Section 2642(f) estate tax inclusion period and Treas. Reg. Section 26.2642-2(a)(1) valuation at the effective date of allocation; IRC Sections 671 through 679 and Section 675(4)(C) power of substitution; IRC Section 6501(c)(9) and Treas. Reg. Section 301.6501(c)-1(e), (f)(2)(i) through (v) and (f)(3)(i) through (ii); and USPAP Standards 9 and 10.",
+        "sameAs": "https://www.irs.gov/businesses/small-businesses-self-employed/section-7520-interest-rates"
+      },
+      "keywords": [
+        "GRAT digital assets",
+        "grantor retained annuity trust cryptocurrency",
+        "GRAT funding date appraisal",
+        "Section 7520 rate December 2026",
+        "zeroed-out GRAT bitcoin",
+        "in-kind annuity payment",
+        "adequate disclosure gift tax return",
+        "GRAT qualified appraisal",
+        "digital asset appraisal",
+        "crypto gift tax valuation",
+        "USPAP Compliant",
+        "Qualified Appraisal",
+        "Fair Market Value",
+        "Defensible Data"
+      ],
+      "articleSection": "Estate & Tax Planning",
+      "wordCount": 4885,
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://qdav.mba/#faq-2026-12-04",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does a GRAT funded with cryptocurrency need a qualified appraisal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, as a practical matter and usually as a documentary one. Section 2702 does not name an appraisal, but the gift is computed from the funding-date fair market value, and the percentage annuity with the adjustment clause depends on that value being stated and defensible. Without a funding-date appraisal the file contains a number without a method, which is the fact pattern that keeps the assessment period open under Section 6501(c)(9)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Section 7520 rate for December 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "6.0 percent, under Rev. Rul. 2026-24. November 2026 was 6.2 percent under Rev. Rul. 2026-21, October was 5.6 percent, and January 2026 was 4.6 percent. The rate for the month of funding is the one that applies, and a family GRAT cannot elect an earlier month."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a GRAT annuity be paid in bitcoin?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. The regulations permit in-kind satisfaction, and a trust holding only a digital asset will normally pay that way. The payment cannot be satisfied with the trust's own note, option, or similar instrument; the units distributed must be valued on the date of distribution; the payment must be made within 105 days after the anniversary date if the annuity runs on that basis; and no year's payment may exceed the prior year's by more than 20 percent."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens if the IRS values the funding assets higher than reported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If the annuity is stated as a percentage of the initial value as finally determined for federal tax purposes, with the adjustment clause the regulation requires, the annuity rises with the revaluation and the gift stays near zero. If the annuity is a fixed dollar amount, the gift increases by the difference, and the Service may also argue that the retained interest was never qualified, the position IRS counsel took in Chief Counsel Advice 202152018, where the retained interest was valued at zero and the entire transfer became a gift."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to a GRAT if the grantor dies during the term?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The trust is included in the gross estate under Section 2036(a)(1), because the grantor retained the right to the annuity for a period that did not end before death. The estate then needs a date-of-death fair market value of the assets, and an alternate valuation analysis if Section 2032 is elected. The intended transfer does not happen, which is why the term is set to a period the grantor can reasonably expect to survive."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can GST exemption be allocated to a GRAT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not during the term. The term is an estate tax inclusion period under Section 2642(f), and no allocation may be made until it closes. When it does close, the allocation uses the value at that time, so the appreciation the GRAT produced is what consumes the exemption. A GRAT is an estate tax technique; a plan that needs generation-skipping tax efficiency should use a different vehicle for that portion."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://qdav.mba/#localbusiness",
+      "name": "Qualified Digital Asset Valuations (QDAV)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "USPAP-compliant, IRS-qualified appraisals for cryptocurrencies, NFTs, and complex digital assets for tax, estate, and charitable contribution purposes.",
+      "url": "https://qdav.mba",
+      "telephone": "(248) 313-8955",
+      "email": "appraisal@qdav.mba",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2711 Williamsburg Circle",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "postalCode": "48326",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/qdav",
+        "https://x.com/qdav_mba"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://qdav.mba/#service",
+      "name": "Digital Asset Funding Valuation for Grantor Retained Annuity Trusts",
+      "description": "USPAP-compliant valuation determinations developed and reported under USPAP Standards 9 and 10 for digital assets contributed to grantor retained annuity trusts and other gift transfers. Engagements fix fair market value on the funding date at a stated time and time zone, identify the asset by network and contract address, name the principal market in which the units could actually be sold at the size held, test whether the quoted price was executable at that size, apply the price evidence hierarchy and record the sources considered and rejected, disclose any restriction, lock, vesting or bridging that affected the units, and confirm fee independence from the conclusion. Determinations support the IRC Section 2702 gift computation and the percentage annuity with the adjustment clause required by Treas. Reg. Section 25.2702-3(b)(2), date-of-distribution valuations for in-kind annuity payments, IRC Section 2036 date-of-death valuation where the grantor dies during the term, and the adequate disclosure statement required by Treas. Reg. Section 301.6501(c)-1(f).",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://qdav.mba/#localbusiness"
+      },
+      "serviceType": "Digital Asset Funding-Date Fair Market Value Determination for Grantor Retained Annuity Trusts under USPAP Standards 9 and 10",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "Estate Attorneys",
+          "CPAs",
+          "Trusts and Estates Counsel",
+          "Trustees",
+          "Fiduciaries",
+          "High Net Worth Individuals"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Grantor Retained Annuity Trust Valuation Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Funding-Date Fair Market Value Determination for a Digital Asset GRAT"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Date-of-Distribution Valuation for In-Kind Annuity Payments"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Revaluation Response and Adjustment Clause Support"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Date-of-Death Valuation for Section 2036 Inclusion"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Form 709 Adequate Disclosure Appraisal"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Substitution Valuation under a Power of Substitution"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
