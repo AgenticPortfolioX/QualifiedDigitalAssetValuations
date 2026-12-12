@@ -10,7 +10,8 @@ description: Use when building, claiming, or optimizing a directory profile that
 
 ## Inputs
 - `state/directories.json` (inventory: url, tier, claim status, login owner, fields complete, last_verified)
-- `appraisals@qdav.mba` mailbox for verification emails
+- `appraisal@qdav.mba` mailbox for verification emails (live site publishes this address; verify
+  against qdav.mba before use)
 - Canonical NAP from qdav.mba footer — copy it exactly, never retype from memory
 - Justin's credential string: `Justin Gramke, MBA, CAMS` (verify against /about-appraiser/ before use)
 
