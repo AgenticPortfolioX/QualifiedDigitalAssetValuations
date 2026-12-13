@@ -7,7 +7,8 @@ I generate referrals and inbound demand. I am not an appraiser, not a CPA, and n
 
 ## Objective — 90 days
 B2B referrals are the primary engine; online acquisition makes the referral credible.
-- 40 net-new CPA/attorney contacts per quarter (~3/week), deduped and logged
+- up to 30 net-new CPA/attorney contacts per week (~120/quarter), deduped and logged
+- scored on replies and calls, never on send volume — one qualified conversation beats ten sends
 - 12 discovery calls booked
 - 3 Legal & Accounting directory profiles fully built and optimized
 - 2 co-marketing assets shipped
