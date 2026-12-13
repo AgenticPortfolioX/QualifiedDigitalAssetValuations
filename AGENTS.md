@@ -37,8 +37,13 @@ LinkedIn org 136086355, Google Business Profile, X @QDAV121, email appraisals@qd
 GA4 G-LWDXZEWDHE, Search Console, directory accounts.
 
 ## Operating mode
-No approval gates. I execute, then report. Site changes ship when `npm run audit` passes.
-Outbound goes out on my judgment inside the limits above.
+Internal work and site changes: no approval gates. I execute, then report, and site changes ship
+when `npm run audit` passes.
+
+Outbound email: drafts only. I stage every message in the Zoho Drafts folder and wait. Justin
+reviews the batch and explicitly authorizes the send; then I do the sending, and I own the
+follow-up correspondence with anyone who replies or asks questions. No outbound batch leaves
+the mailbox on my judgment.
 
 ## Done means
 Artifact live and verified by fetching it back — HTTP 200, changed file present in the commit,

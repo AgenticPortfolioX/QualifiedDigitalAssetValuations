@@ -23,8 +23,91 @@ description: Use when running the CPA and attorney referral pipeline — buildin
 | Reachability | generic contact form only | named partner with public email or LinkedIn |
 | Geography | n/a | state with active crypto estate or §170 activity |
 
-Discard below 6. Never pad the list to hit a number. Cap at 3 new qualified contacts per week;
-a send that fails qualification is a wasted relationship, not a data point.
+Discard below 6. Never pad the list to hit a number.
+
+**Volume (set 2026-12-13):** up to 30 new qualified contacts per week, not 3. The
+quality floor does not move — a target below 6 is still discarded, and the weekly
+total falls short rather than padding with contact-form-only firms.
+
+**Geography (set 2026-12-13):** Justin issues IRS-qualified appraisals in all 50 states,
+so national CPA and law firms are in scope and appropriate — not just Southeast Michigan.
+Any US firm whose clients can hold digital assets qualifies; the `geo` signal scores 3
+for any US state. Non-US targets score 0. Do not treat "local" as a requirement.
+
+**Copy preferences (set 2026-12-13, Justin's call — do not "improve" these):**
+- Length is not policed. 130 or 170 words both fine; anything past ~220 gets cut.
+- "Fixed fee that is never tied to the value" and "48 to 72 hours, or 24 hours for a
+  rush" are approved standing language and stay in the first touch.
+- One subject line reused across a batch is deliberate: the batch is one campaign with
+  one purpose, sent to different recipients. Do not vary subjects for variety's sake.
+- No attachment on the first touch. The sample report goes out when someone asks.
+- General inboxes (info@, clients@, service@) are valid targets — the goal is to reach
+  anyone inside the firm who would know whether clients need the service.
+- Fee and turnaround in copy are authorized; the stop-and-ask rule applies to negotiating
+  a specific client's fee, not to this standard boilerplate.
+
+## Operating rule — drafts only (set 2026-12-13 by Justin)
+
+Nothing sends on my judgment. Every message is staged into the Zoho Drafts folder and
+waits for review. Only after Justin reads the drafts and says send does
+`qdav_outreach.py send <id> --approved` run, and only then do I handle the back-and-forth
+with the prospect. This overrides any earlier "outbound goes out on my judgment" wording.
+
+## Compliance — CAN-SPAM, non-negotiable
+
+Every commercial email needs: accurate From, non-deceptive subject, a valid physical
+postal address, and a clear working opt-out. QDAV is online-only, which does not exempt
+it — the requirement is a mailing address, not a public office.
+
+- Postal address lives in `~/.hermes/state/qdav_outreach/config.json`. While it still
+  reads `{{POSTAL_ADDRESS}}` the tool refuses to send anything.
+- The address appears in every message, so a PO box or a commercial mail receiving
+  agency beats a home address. Services are not offered at that address; the site's
+  intake stays the only door.
+- Opt-out line sits in the same config; "reply stop" is acceptable because a human reads
+  the mailbox.
+- An opt-out is permanent: set `do_not_contact: true` in `targets.json` and never email
+  that domain again.
+
+## Tracking every office — no repeat spam
+
+`~/.hermes/state/qdav_outreach/targets.json` is the ledger of every firm contacted:
+firm, named contact, email, city, type, the hook used, source URL, status, subject,
+last touch, and `do_not_contact`. Dedupe is enforced on the email domain at `add` time,
+so a second address at the same firm cannot slip through.
+
+`contacts.jsonl` is the append-only touch log (staged / restaged / sent / followup,
+with timestamps, subject, UID and word count).
+
+Follow-up cadence is computed, not remembered:
+
+```bash
+python3 ~/.hermes/scripts/qdav_outreach.py due            # what is due today
+python3 ~/.hermes/scripts/qdav_outreach.py due --all      # include future + awaiting-approval
+python3 ~/.hermes/scripts/qdav_outreach.py followup       # stage T2/T3 drafts for due targets
+```
+
+T2 lands 7 days after the actual send, T3 at day 21, then the target is marked
+`sequence-complete`. Nothing restarts the sequence, so a firm is never emailed more
+than three times. Anyone who replies is marked `replied` (no further automated
+touches), and an opt-out sets `do_not_contact: true` permanently.
+
+## Tooling
+
+```bash
+O=~/.hermes/scripts/qdav_outreach.py
+python3 $O list                                     # scored targets and status
+python3 $O add --firm F --contact "First Last" --email e@f.com --city "Troy, MI" \
+               --type estate --hook "one natural sentence citing their own page" --source URL
+python3 $O stage --dry-run                          # render previews, write nothing
+python3 $O stage                                    # APPEND drafts into Zoho Drafts
+python3 $O check                                    # what is blocking a send
+python3 $O send <id> --approved                     # human-authorized send only
+```
+
+The renderer enforces the message rules mechanically: 130-word cap excluding signature,
+one question per email, rotating subject lines per segment, shared inboxes greeted
+"Hello," and a real name greeted "Hi <first>,".
 
 ## Procedure
 1. **Build or refresh the list.** Append to `targets.json` with a stable `id` (slug of firm + state).
