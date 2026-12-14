@@ -72,6 +72,8 @@ QDAV publishes a redacted, fifteen-page sample of a completed qualified appraisa
 - [RSS feed of new analysis](https://qdav.mba/feed.xml)
 
 ## Published Guides and Research
+- The Hurdle Is Now 6.0 Percent: https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/ — A GRAT funded with bitcoin or another digital asset is a valuation problem before it is an estate planning technique.
+- Par Is a Claim, Not a Price: https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/ — A stablecoin is the one digital asset that invites a practitioner to skip the valuation question, because the symbol says a dollar and the issuer says par.
 - The Notice That Arrives Before Any Examination: https://qdav.mba/blog/2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation/ — The first filing season in which the IRS holds mass proceeds-only Forms 1099-DA is producing Automated Underreporter matches at scale.
 - The One Valuation Date Nobody Gets to Elect: https://qdav.mba/blog/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation/ — A self-directed IRA holding digital assets produces two numbers every year and taxes both of them.
 - The Ladder Was Already in the Regulation: https://qdav.mba/blog/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market/ — A digital asset position carries dozens of simultaneous prices and no closing auction.

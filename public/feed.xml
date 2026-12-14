@@ -6,9 +6,27 @@
     <atom:link href="https://qdav.mba/feed.xml" rel="self" type="application/rss+xml" />
     <description>Digital asset valuation analysis: IRS Form 8283 charitable appraisals, Form 706 and 709 estate valuations, self-directed IRA reporting, penalties, and USPAP methodology.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 27 Nov 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
     <generator>QDAV static publisher</generator>
     <image><url>https://qdav.mba/banner.png</url><title>Qualified Digital Asset Valuations</title><link>https://qdav.mba/</link></image>
+    <item>
+      <title>The Hurdle Is Now 6.0 Percent</title>
+      <link>https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/</link>
+      <guid isPermaLink="true">https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Estate &amp; Fiduciary</category>
+      <description>A GRAT funded with bitcoin or another digital asset is a valuation problem before it is an estate planning technique.</description>
+      <enclosure url="https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/feature_image.png" type="image/png" length="0" />
+    </item>
+    <item>
+      <title>Par Is a Claim, Not a Price</title>
+      <link>https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/</link>
+      <guid isPermaLink="true">https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Charitable Contributions</category>
+      <description>A stablecoin is the one digital asset that invites a practitioner to skip the valuation question, because the symbol says a dollar and the issuer says par.</description>
+      <enclosure url="https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/feature_image.png" type="image/png" length="0" />
+    </item>
     <item>
       <title>The Notice That Arrives Before Any Examination</title>
       <link>https://qdav.mba/blog/2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation/</link>
@@ -215,24 +233,6 @@
       <category>Charitable Contributions</category>
       <description>When the IRS rejects a digital asset valuation, the Section 6662 valuation misstatement penalty follows arithmetic, not intent: 20 percent once the claimed value hits 150 percent of the correct value, 40 percent at 200 percent.</description>
       <enclosure url="https://qdav.mba/blog/2026-09-08-irs-6662-valuation-misstatement-digital-assets-defense/feature_image.png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>The SDIRA Digital Asset Value Attestation: Annual Custodian Requirements, IRS Compliance Expectations, and When a Qualified Appraisal Is the Defensible Standard</title>
-      <link>https://qdav.mba/blog/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/</link>
-      <guid isPermaLink="true">https://qdav.mba/blog/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/</guid>
-      <pubDate>Fri, 04 Sep 2026 12:00:00 GMT</pubDate>
-      <category>Self-Directed IRAs</category>
-      <description>Every self-directed IRA holding digital assets must report a fair market value each year.</description>
-      <enclosure url="https://qdav.mba/blog/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/feature_image.png" type="image/png" length="0" />
-    </item>
-    <item>
-      <title>The Michigan Probate Inventory and Digital Assets: MCL 700.3706 Filing Duties, PC 577 Valuation Standards, and When a Qualified Appraisal Becomes Fiduciary Duty</title>
-      <link>https://qdav.mba/blog/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/</link>
-      <guid isPermaLink="true">https://qdav.mba/blog/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/</guid>
-      <pubDate>Tue, 01 Sep 2026 12:00:00 GMT</pubDate>
-      <category>Estate &amp; Fiduciary</category>
-      <description>A statutory guide for Michigan estate attorneys and personal representatives: what the probate inventory requires under MCL 700.3706, how cryptocurrency and NFTs are valued at fair market value as of the date of death, when MCL 700.3707 obligates the appointment of a qualified and disinterested appraiser, supplemental inventory duties, fiduciary surcharge exposure, and the 2026 federal estate tax…</description>
-      <enclosure url="https://qdav.mba/blog/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/feature_image.png" type="image/png" length="0" />
     </item>
   </channel>
 </rss>

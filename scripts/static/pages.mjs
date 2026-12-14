@@ -62,9 +62,9 @@ const cpasFaq = [
 export const forCpas = {
   path: '/for-cpas/',
   activePath: '/for-cpas/',
-  title: 'Digital Asset Appraisals for CPAs and Tax Preparers',
+  title: 'Crypto Appraisal for CPAs | Form 8283 Section B Support',
   description:
-    'Qualified appraisals for Form 8283 Section B donations over $5,000, basis reconstruction, and CP2000 defense. QDAV signs Part IV, not your firm.',
+    'Qualified crypto appraisals for Form 8283 gifts over $5,000, 1099-DA basis gaps and CP2000 defense. An independent appraiser signs Part IV, not your firm.',
   h1: 'The digital asset file your CPA practice can hand to an examiner',
   kicker: 'For CPAs, EAs, and tax preparers',
   lede:
@@ -161,9 +161,9 @@ const attorneysFaq = [
 export const forAttorneys = {
   path: '/for-attorneys/',
   activePath: '/for-attorneys/',
-  title: 'Digital Asset Estate and Gift Valuations for Attorneys',
+  title: 'Crypto Appraisal for Estates and Divorce | Form 706',
   description:
-    'Form 706 date-of-death and Form 709 gift valuations, alternate valuation elections, illiquid tokens and DeFi, under USPAP Standards 7 and 8.',
+    'Date-of-death and gift-date crypto valuations for probate, Form 706 and 709, divorce and litigation support. USPAP Standards 7 and 8, all 50 states.',
   h1: 'Date-of-death and gift valuations that survive a fiduciary challenge',
   kicker: 'For estate, trust, and tax attorneys',
   lede:
@@ -255,9 +255,9 @@ const sdiraFaq = [
 export const sdiraValuations = {
   path: '/sdira-valuations/',
   activePath: '/sdira-valuations/',
-  title: 'Self-Directed IRA Annual Valuations (Form 5498)',
+  title: 'Crypto IRA Valuation | Year-End FMV, Self-Directed IRAs',
   description:
-    'Annual fair market value for self-directed IRAs holding hard-to-value digital assets, Roth conversions, and custodian-ready Form 5498 support.',
+    'Annual fair market value for self-directed IRAs holding Bitcoin and crypto: Roth conversions, in-kind distributions, custodian-ready Form 5498 support.',
   h1: 'Annual fair market value for a self-directed IRA, without the custodian chasing you',
   kicker: 'For SDIRA holders, custodians, and their advisers',
   lede:

@@ -29,9 +29,9 @@ const faq = [
 export const aboutAppraiser = {
   path: '/about-appraiser/',
   activePath: '/about-appraiser/',
-  title: 'Justin Gramke, MBA, CAMS | IRS Qualified Appraiser',
+  title: 'IRS Qualified Crypto Appraiser | Justin Gramke, MBA, CAMS',
   description:
-    'IRS qualified digital asset appraiser, MBA and CAMS certified, serving all fifty states. Credentials, the valuation method, and a redacted sample report.',
+    'MBA, CAMS, IRS qualified appraiser for Bitcoin and digital assets in all 50 states. Credentials, valuation method, and a redacted sample report.',
   h1: 'Justin Gramke, MBA, CAMS',
   kicker: 'The appraiser of record',
   lede:
