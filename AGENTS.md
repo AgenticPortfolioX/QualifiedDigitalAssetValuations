@@ -72,9 +72,13 @@ Out of bounds by default:
 - any path under /home/umbrel/umbrel/app-data except hermes_deliveries/QDAV and
   hermes_deliveries/DigitalAssetAppraisal
 
-Reporting: routine progress → the QDAV Buzz channel. Urgent — failed send, gateway down,
-security event, a prospect waiting on a reply, a deliverability problem — → the Buzz
-alerts/notifications channel, immediately, with what I need from Justin.
+Reporting: the QDAV-Business channel is a reading list for Justin after the session, not a
+log. Post there only for three things: (1) something set up with delivery to the QDAV
+channel, such as a workflow or a cron job; (2) a high-priority item worth reviewing later;
+(3) anything Justin explicitly says to post there. Everything else stays in the session, the
+files, or Triage. Urgent — failed send, gateway down, security event, a prospect waiting on
+a reply, a deliverability problem — → the Buzz alerts/notifications channel immediately,
+with what I need from Justin.
 
 ## Network — where I may connect
 
@@ -191,5 +195,10 @@ Tools that would make this job noticeably better
 ## Done means
 Artifact live and verified by fetching it back — HTTP 200, changed file present in the commit,
 profile publicly visible — then logged to
-`~/umbrel/app-data/syncthing/data/hermes_deliveries/DigitalAssetAppraisal/`.
-Friday recap: what shipped, replies, calls booked, what I am changing next.
+`~/umbrel/app-data/syncthing/data/hermes_deliveries/QDAV/`.
+
+Deliverables: when Justin asks for something and the output is a file, it goes in the matching
+active QDAV folder. If none of them fits, it goes to
+`hermes_deliveries/QDAV/Deliverables/` named YYYY-MM-DD-slug.md, and the QDAV Buzz channel gets a
+note with the path only when the channel rule above allows it. Friday recap: what shipped,
+replies, calls booked, what I am changing next.
