@@ -121,6 +121,8 @@ export const forCpas = {
   <h2>Where the risk actually sits</h2>
   <p>A charitable deduction of digital assets is examined on two facts: whether the property was valued on the right date by a qualified appraiser, and whether the value claimed is supportable. The first is procedural and binary. The second is where penalties live: IRC § 6662 treats a claimed value of 150 percent or more of the correct value as a substantial valuation misstatement, and 200 percent or more as gross. A report that documents its evidence is what separates a defensible position from an argument.</p>
 
+  <p class="meta">Related pages: <a href="/form-8283-crypto-appraisal/">Crypto appraisal for IRS Form 8283</a> &middot; <a href="/date-of-death-bitcoin-valuation/">Date-of-death Bitcoin valuation</a></p>
+
   <h2>Questions CPAs ask</h2>
   ${faqHtml(cpasFaq)}
 </div></article>
@@ -215,6 +217,8 @@ export const forAttorneys = {
   <h2>Turnaround and scope</h2>
   <p>Standard delivery is 48 to 72 hours from receipt of verified records, with 24-hour delivery for filing deadlines. Multi-account estates and heavy reconstruction take longer and are scoped before the engagement letter is signed. Fees are fixed and never contingent on the value concluded.</p>
 
+  <p class="meta">Related pages: <a href="/estate-crypto-appraisal/">Estate and trust crypto appraisal</a> &middot; <a href="/divorce-crypto-valuation/">Divorce crypto valuation</a> &middot; <a href="/date-of-death-bitcoin-valuation/">Date-of-death Bitcoin valuation</a></p>
+
   <h2>Questions counsel ask</h2>
   ${faqHtml(attorneysFaq)}
 </div></article>
@@ -305,6 +309,8 @@ export const sdiraValuations = {
 
   <h2>The annual rhythm</h2>
   <p>Most clients run the engagement in January for the prior December 31 date, which leaves the custodian time to file. Positions are verified from the ledger or the custodian statement, valued to the reporting date, and delivered with the schedule. Clients with multiple accounts or a changing portfolio typically pre-book the recurring engagement so the date does not slip.</p>
+
+  <p class="meta">Related page: <a href="/self-directed-ira-crypto-valuation/">Self-directed IRA year-end crypto valuation</a></p>
 
   <h2>Questions account holders ask</h2>
   ${faqHtml(sdiraFaq)}

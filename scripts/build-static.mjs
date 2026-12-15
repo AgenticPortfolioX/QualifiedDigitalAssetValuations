@@ -25,6 +25,7 @@ import path from 'node:path';
 import { marked } from 'marked';
 import { CFG, BASE, esc, document as doc, orgNode, orgRef, breadcrumb, clampTitle, clampDesc, personRef, personNode, scrubPrivateAddress } from './static/site.mjs';
 import { forCpas, forAttorneys, sdiraValuations, faqSchema } from './static/pages.mjs';
+import { buyerPages } from './static/buyerPages.mjs';
 import { aboutAppraiser } from './static/appraiser.mjs';
 
 const ROOT = process.cwd();
@@ -488,6 +489,10 @@ function sitemap(posts) {
     { loc: `${BASE}/for-attorneys/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
     { loc: `${BASE}/sdira-valuations/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
     { loc: `${BASE}/about-appraiser/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
+    ...['/form-8283-crypto-appraisal/', '/date-of-death-bitcoin-valuation/', '/self-directed-ira-crypto-valuation/',
+        '/divorce-crypto-valuation/', '/estate-crypto-appraisal/'].map((p) => (
+      { loc: `${BASE}${p}`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' }
+    )),
     { loc: `${BASE}/blog/`, lastmod: posts[0]?.date || PAGE_LASTMOD, pri: '0.8', freq: 'weekly' },
     ...posts.map((p) => ({ loc: p.absUrl, lastmod: p.date, pri: '0.7', freq: 'yearly' })),
     { loc: `${BASE}/about-appraiser/QDAV-Sample-USPAP-Crypto-Appraisal.pdf`, lastmod: PAGE_LASTMOD, pri: '0.5', freq: 'yearly' },
@@ -699,6 +704,9 @@ function main() {
     path.join('about-appraiser', 'index.html'),
     staticPage(aboutAppraiser, [aboutAppraiser.person])
   );
+  for (const page of buyerPages) {
+    writeOut(path.join(page.path.replace(/^\/|\/$/g, ''), 'index.html'), staticPage(page));
+  }
 
   // feeds and discovery files
   writeOut('sitemap.xml', sitemap(posts));
@@ -708,7 +716,7 @@ function main() {
   injectHome();
 
   log(`${posts.length} post pages`);
-  log('indexes: /blog/ + 4 service pages');
+  log('indexes: /blog/ + 4 service pages + 5 buyer-query pages');
   log('sitemap.xml, feed.xml, llms.txt, robots.txt, index.html updated');
   const pillars = {};
   for (const p of posts) pillars[p.pillar.label] = (pillars[p.pillar.label] || 0) + 1;
