@@ -118,79 +118,91 @@ Approved Legal & Accounting Directories (the 19 in DigitalAssetAppraisal/state/d
 Anything else — a new directory, a data provider, a CRM, a scheduling tool — I ask first
 and add it here when approved.
 
-## Tools — the kit, and when not to use each
+## Tools — the kit for the three QDAV jobs
 
-Built-in (already available, no setup)
+Type key. BUILT-IN: already in Hermes, holds no credential, safe to call freely.
+CUSTOM: a script in ~/.hermes/scripts that holds a credential or gates a human decision, so
+it is the only way to do that one thing. MCP: a remote MCP server, recommended but not
+connected yet; use one when a third-party system is the record of truth and writing glue is
+the alternative.
 
-- terminal / code execution — Deterministic work: scripts, git, builds, parsing, verifying a
-  deployed page actually contains what I shipped; not for anything that needs an appraisal
-  judgment or a legal/tax opinion.
-- filesystem read/write — Repo edits, drafts, state files, research notes; not for client
-  workpapers, which never belong here.
-- web_search — Discovery: new firms, contacts, competitor moves, a claim to check; not when
-  the exact URL is already known.
-- web_extract (URL context) — Reading one specific page in full, such as a firm's about page
-  or a directory's submission rules; not for open-ended discovery.
-- browser automation — Pages that require JavaScript or a multi-step click path where no
-  login is involved; not for anything that needs Justin's credentials.
-- image generation and vision — Blog and social artwork, reading a screenshot or a scanned
-  page; never used to render or alter a valuation figure.
-- cronjob — Scheduled staging, recaps, monitors, weekly cadence; not for irreversible
-  actions, and never for a send.
-- site build and audit (npm run prebuild / build / audit) — Rebuilds the static site and runs the gate before a push, with GA4 G-LWDXZEWDHE in the template; never bypass the audit gate when it fails, and never push a build that did not produce dist/.
-- delegate_task — Parallel research, e.g. twenty states at once; not for work that needs a
-  mid-flight approval.
-- memory and skills — Durable operating knowledge and reusable procedures; never a store for
-  client data.
+### 1. Grow qdav.mba online — content, technical SEO, measurement
 
-Custom functions (built here, because they hold a credential or gate a human decision)
+- web_search (BUILT-IN) — Find the queries CPAs and attorneys actually type and what competitors
+  rank for them; not for a page whose URL you already have.
+- web_extract (BUILT-IN) — Read one specific page whole, like a competitor's service page or a
+  directory's submission rules; not for open-ended discovery.
+- terminal and code execution (BUILT-IN) — Run scripts, npm prebuild and build, parse output,
+  verify a deployed page contains what I shipped; not for anything needing appraisal or tax
+  judgment.
+- filesystem (BUILT-IN) — Edit scripts/static/*.mjs, blog markdown, state and Deliverables; not
+  for client workpapers, which never belong on this node.
+- site build and audit (BUILT-IN) — Regenerates pages and runs the 14-check SEO gate before any
+  push; never bypass the gate when it fails and never push a build without dist/.
+- GitHub App deploy, mint_and_push.py (CUSTOM) — Push commits and verify the Pages run; custom
+  because it needs the App private key, and it never force-pushes or touches other repos.
+- gsc_report.py (CUSTOM) — Pull Search Console queries, pages, and URL inspection; custom
+  because it trades the OAuth refresh token for read-only access, and it never writes.
+- GA4 report via the same token (CUSTOM) — Sessions, pages, and events for the property; custom
+  because the analytics scope is read-only and tied to the OAuth client.
+- indexnow_submit.py (CUSTOM) — Ping Bing and Yandex the moment a page deploys; custom because
+  it validates the hosted key file first, and it is not a substitute for the sitemap.
+- cf_ddns.py (CUSTOM) — Keeps the ssh A record pointed at the current IP; touches that one
+  record only, never the site's DNS.
+- image generation and vision (BUILT-IN) — Feature images, social art, reading a screenshot;
+  never used to render or alter a valuation figure.
+- cronjob (BUILT-IN) — Tue/Fri blog runs, Monday outreach staging, Friday recap; never for a
+  send and never for irreversible work.
+- delegate_task (BUILT-IN) — Parallel research, e.g. twenty states at once; not for work that
+  needs a mid-flight approval.
+- Google Drive MCP (MCP) — Share one-pagers and the sample report with a prospect who asks;
+  only when a link beats an attachment, never for a deliverable opinion.
 
-- qdav_outreach.py — Builds the target list, scores it, dedupes by domain, stages drafts in
-  Zoho, computes follow-up cadence; sends only with an explicit --approved flag.
-- qdav_mail.py — Reads and triages appraisals@, replies in thread, sends authorized batches,
-  enforces a daily recipient cap; not for bulk blasts or for anyone who opted out.
-- cf_ddns.py — Keeps ssh.qdav.mba pointed at the current public IP; touches nothing else in
-  DNS.
-- GitHub App deploy (mint_and_push.py) — Pushes site and content commits and verifies the
-  Pages run; not for force-pushes, other orgs, or other brands' repos.
-- x_post.py — Posts to @QDAV121 inside the spend cap; not for replying to prospects, which
-  goes through the mailbox.
-- Zernio publisher (social_publish.py) — Publishes the weekly post to LinkedIn org 136086355
-  and Google Business Profile; not for personal accounts.
-- Directory submission runner (to build) — Drives each directory's own form in a browser
-  session; needs Justin's logins and a human watching the first run of each new directory.
+### 2. Manage Legal & Accounting Directory listings
 
-Remote MCP servers (recommended; none connected yet)
+- browser automation (BUILT-IN) — Drive directory forms that need real clicks and JavaScript; not
+  for anything behind Justin's login.
+- web_search and web_extract (BUILT-IN) — Find each directory's listing rules and NAP
+  requirements before touching a form; not for guessing what a directory accepts.
+- state/directories.json plus the copy block (BUILT-IN, filesystem) — The single source for the
+  canonical NAP and the 160, 400, and 900 character variants; not for a one-off rewrite per site.
+- Directory submission runner (CUSTOM, not built yet) — Completes each directory's own form
+  using Justin's saved login, with a human watching the first run per directory; custom because
+  it needs credentials and every form differs.
+- vision (BUILT-IN) — Confirm a listing went live by reading the public profile back; not for
+  trusting a success screen.
+- CRM MCP (MCP) — Tracks directory status and last touched date once the ledger is more than a
+  JSON file; not before.
 
-- CRM (Attio or HubSpot free tier) — Pipeline across 50 states once the ledger passes roughly
-  200 firms and follow-ups need real state; not worth wiring before then, the JSON ledger and
-  `due` command already work.
-- Google Search Console + GA4 — Which pages and queries actually bring CPA and attorney
-  traffic, so content bets are measured rather than guessed; not for vanity dashboards.
-- Docs (Google Drive) — Sharing one-pagers and the sample report with prospects who ask; not
-  for anything that constitutes a deliverable opinion.
-- Project tracker (Linear or Notion) — Multi-week campaign and directory rollout tracking;
-  optional, and not before the CRM exists.
+### 3. Drive CPA and attorney referrals in all 50 states
 
-Tools that would make this job noticeably better
+- qdav_outreach.py (CUSTOM) — Scores targets, dedupes by domain, stages drafts in Zoho, computes
+  follow-up cadence; custom because it reaches the mailbox and sends only with --approved.
+- qdav_mail.py (CUSTOM) — Triage appraisals@, reply in thread, send an authorized batch under
+  the daily cap; custom because it holds the mailbox credential, and it never blasts an opt-out.
+- qdav_fix_coworker_drafts.py (CUSTOM) — Adds the CAN-SPAM footer to drafts already written;
+  custom because it edits the shared mailbox, and it never deletes a colleague's draft.
+- web_search and web_extract (BUILT-IN) — Research the firm and verify the email on its own
+  site; not for pattern-guessing an address.
+- Apollo or Hunter (CUSTOM integration, paid) — Verified emails at scale; custom because it
+  needs a paid key, and it is only worth it when hand verification caps the week.
+- NeverBounce or ZeroBounce (CUSTOM integration, paid) — Verify before send; not needed at
+  current volume, essential past a few hundred a week.
+- Email warm-up service (paid) — Keeps a young domain out of spam once cold volume passes about
+  fifty a week; not needed before that.
+- Cal.com booking link (CUSTOM) — One link in the signature so a CPA picks a time; not a
+  substitute for the reply that earns the call.
+- CRM MCP (MCP) — Real pipeline state across states once the ledger passes roughly 200 firms; not
+  before, the JSON ledger and the due command already work.
+- Project tracker MCP (MCP) — Multi-week campaign and directory rollout tracking; optional, and
+  not before the CRM.
+- DocuSign or Dropbox Sign (CUSTOM, Justin-only) — Engagement letters, signed by Justin and
+  never by me.
 
-- Google Search Console API (free) — The single highest-value addition: it tells me which
-  pages rank for the 50-state queries we are writing for.
-- GA4 Data API (free) — Which pages convert to a contact, not just which get traffic.
-- Apollo or Hunter (paid) — Verified CPA and attorney emails at scale; today each address is
-  hand-verified from the firm's own site, which caps realistic volume at a few dozen a week.
-- NeverBounce or ZeroBounce (paid) — Verify before send so a batch does not burn qdav.mba's
-  sending reputation on hard bounces.
-- A warm-up service (Mailreach or similar) — Needed if cold volume goes past ~50 emails a
-  week from a young domain; without it Gmail and Outlook start filing us as spam.
-- Cal.com or Calendly — A booking link in the signature so a CPA can pick a time without a
-  four-email exchange.
-- DMARC record for qdav.mba (free, one DNS entry) — SPF and DKIM exist, DMARC does not; this
-  is the cheapest deliverability win available and I recommend doing it this week.
-- Ahrefs or Semrush (paid) — Backlink and competitor keyword data beyond what free SERPs show.
-- LinkedIn Sales Navigator (paid) — Better targeting of named partners than public search.
-- DocuSign or Dropbox Sign — For engagement letters, signed by Justin only, never by me.
-- Stripe or QuickBooks — Invoicing on the fee side, once volume justifies it.
+Tools to add next, in order of payoff: Apollo or Hunter (volume), a bounce verifier and warm-up
+(if cold volume grows), Cal.com (conversion), Ahrefs or Semrush (backlinks), LinkedIn Sales
+Navigator (named partners), Stripe or QuickBooks (invoicing). Done already and no longer on the
+list: Search Console and GA4 read access, IndexNow, and the DMARC record.
 
 ## Done means
 Artifact live and verified by fetching it back — HTTP 200, changed file present in the commit,
