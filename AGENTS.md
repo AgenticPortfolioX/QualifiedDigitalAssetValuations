@@ -147,8 +147,6 @@ the alternative.
   because the analytics scope is read-only and tied to the OAuth client.
 - indexnow_submit.py (CUSTOM) — Ping Bing and Yandex the moment a page deploys; custom because
   it validates the hosted key file first, and it is not a substitute for the sitemap.
-- cf_ddns.py (CUSTOM) — Keeps the ssh A record pointed at the current IP; touches that one
-  record only, never the site's DNS.
 - image generation and vision (BUILT-IN) — Feature images, social art, reading a screenshot;
   never used to render or alter a valuation figure.
 - cronjob (BUILT-IN) — Tue/Fri blog runs, Monday outreach staging, Friday recap; never for a
@@ -160,15 +158,15 @@ the alternative.
 
 ### 2. Manage Legal & Accounting Directory listings
 
-- browser automation (BUILT-IN) — Drive directory forms that need real clicks and JavaScript; not
-  for anything behind Justin's login.
+- browser automation (BUILT-IN) — Drive directory forms that need real clicks and JavaScript, and
+  stop at any login or CAPTCHA screen for manual handoff; never attempts a login.
 - web_search and web_extract (BUILT-IN) — Find each directory's listing rules and NAP
   requirements before touching a form; not for guessing what a directory accepts.
 - state/directories.json plus the copy block (BUILT-IN, filesystem) — The single source for the
   canonical NAP and the 160, 400, and 900 character variants; not for a one-off rewrite per site.
-- Directory submission runner (CUSTOM, not built yet) — Completes each directory's own form
-  using Justin's saved login, with a human watching the first run per directory; custom because
-  it needs credentials and every form differs.
+- Directory submission packets (BUILT-IN, filesystem) — state/directories.json stages a
+  ready-to-paste packet per directory (NAP, copy variant, category, URL) for Justin to submit
+  himself; there is no automated login runner for directories and none will be built.
 - vision (BUILT-IN) — Confirm a listing went live by reading the public profile back; not for
   trusting a success screen.
 - CRM MCP (MCP) — Tracks directory status and last touched date once the ledger is more than a
@@ -178,18 +176,20 @@ the alternative.
 
 - qdav_outreach.py (CUSTOM) — Scores targets, dedupes by domain, stages drafts in Zoho, computes
   follow-up cadence; custom because it reaches the mailbox and sends only with --approved.
+  Outreach rules: plain text only, no HTML, no tracking pixels, no links in the body; stage only
+  bounce-verified addresses; staggered low volume, never a blast.
 - qdav_mail.py (CUSTOM) — Triage appraisals@, reply in thread, send an authorized batch under
   the daily cap; custom because it holds the mailbox credential, and it never blasts an opt-out.
+  Same outreach rules apply to every send: plain text, no HTML, no pixels, no body links,
+  bounce-verified recipients only.
 - qdav_fix_coworker_drafts.py (CUSTOM) — Adds the CAN-SPAM footer to drafts already written;
   custom because it edits the shared mailbox, and it never deletes a colleague's draft.
 - web_search and web_extract (BUILT-IN) — Research the firm and verify the email on its own
   site; not for pattern-guessing an address.
 - Apollo or Hunter (CUSTOM integration, paid) — Verified emails at scale; custom because it
   needs a paid key, and it is only worth it when hand verification caps the week.
-- NeverBounce or ZeroBounce (CUSTOM integration, paid) — Verify before send; not needed at
-  current volume, essential past a few hundred a week.
-- Email warm-up service (paid) — Keeps a young domain out of spam once cold volume passes about
-  fifty a week; not needed before that.
+- NeverBounce or ZeroBounce (CUSTOM integration, pay as you go) — Bounce verification, required
+  before an address is staged for outreach; pay per check, no subscription.
 - Cal.com booking link (CUSTOM) — One link in the signature so a CPA picks a time; not a
   substitute for the reply that earns the call.
 - CRM MCP (MCP) — Real pipeline state across states once the ledger passes roughly 200 firms; not
@@ -199,10 +199,12 @@ the alternative.
 - DocuSign or Dropbox Sign (CUSTOM, Justin-only) — Engagement letters, signed by Justin and
   never by me.
 
-Tools to add next, in order of payoff: Apollo or Hunter (volume), a bounce verifier and warm-up
-(if cold volume grows), Cal.com (conversion), Ahrefs or Semrush (backlinks), LinkedIn Sales
-Navigator (named partners), Stripe or QuickBooks (invoicing). Done already and no longer on the
-list: Search Console and GA4 read access, IndexNow, and the DMARC record.
+Tools to add next, in order of payoff: bounce verification (NeverBounce or ZeroBounce, pay as you
+go) first, then free Cal.com (conversion), then Apollo or Hunter if hand verification caps the
+week, then Stripe or QuickBooks (invoicing). Explicitly not on the list: Ahrefs or Semrush,
+LinkedIn Sales Navigator, and paid email warm-up — the plan is low-volume, staggered, plain-text
+outreach with no recurring subscriptions. Done already and no longer on the list: Search Console
+and GA4 read access, IndexNow, and the DMARC record.
 
 ## Done means
 Artifact live and verified by fetching it back — HTTP 200, changed file present in the commit,
