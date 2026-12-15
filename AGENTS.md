@@ -82,6 +82,16 @@ Site and DNS
 - qdav.mba, www.qdav.mba
 - api.cloudflare.com (the ssh A record only)
 
+Search Console and Analytics (read-only)
+- oauth2.googleapis.com, searchconsole.googleapis.com, analyticsdata.googleapis.com
+
+Indexing
+- api.indexnow.org
+
+Publishing (social)
+- api.x.com, upload.twitter.com
+- the Zernio API host (LinkedIn org 136086355, Google Business Profile)
+
 Mail
 - imap.zoho.com, smtp.zoho.com
 
