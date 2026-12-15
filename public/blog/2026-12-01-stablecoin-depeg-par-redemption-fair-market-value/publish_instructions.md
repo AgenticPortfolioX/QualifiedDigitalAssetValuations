@@ -38,7 +38,7 @@ Never edit `sitemap.xml`, `feed.xml` or `llms.txt` by hand — they are build ar
 - [ ] No `/#blog-post/<slug>` links anywhere (retired route; 307s).
 - [ ] FAQ question count in `final.md` (6) equals FAQPage `mainEntity` count in the schema (6).
 - [ ] No forbidden terms: to the moon, HODL, fencing, lumber, Restoration.
-- [ ] Contact record matches the canonical string: (248) 313-8955 | appraisal@qdav.mba | Auburn Hills, MI.
+- [ ] Contact record matches the canonical string: (248) 313-8955 | appraisals@qdav.mba | Auburn Hills, MI.
 
 ## 4. Post-publication verification
 

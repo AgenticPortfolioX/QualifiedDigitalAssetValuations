@@ -83,7 +83,7 @@ export default function ConfirmationPage({ onBack, setView }: ConfirmationPagePr
               (248) 313-8955
             </a>
             <a
-              href="mailto:appraisal@qdav.mba"
+              href="mailto:appraisals@qdav.mba"
               className="flex items-center gap-1.5 px-4 py-2 bg-white border border-gray-200 text-gray-700 rounded-xl text-xs font-bold hover:bg-gray-50 transition-colors"
             >
               <Mail className="w-3.5 h-3.5 text-accent-blue" />

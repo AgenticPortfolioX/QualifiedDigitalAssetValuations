@@ -13,7 +13,7 @@
         "name": "Qualified Digital Asset Valuations (QDAV)",
         "url": "https://qdav.mba",
         "telephone": "(248) 313-8955",
-        "email": "appraisal@qdav.mba"
+        "email": "appraisals@qdav.mba"
       },
       "publisher": {
         "@type": "Organization",
@@ -44,7 +44,7 @@
       "legalName": "Renowned Value Restoration LLC",
       "url": "https://qdav.mba",
       "telephone": "(248) 313-8955",
-      "email": "appraisal@qdav.mba",
+      "email": "appraisals@qdav.mba",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Auburn Hills",

@@ -29,4 +29,4 @@
 
 - No hashtags, no emojis. American English. Institutional Sage tone.
 - Do NOT add internal links to unpublished posts. Existing anchor: brand site qdav.mba, LinkedIn company page, X @qdav_mba.
-- CTA in post: "(248) 313-8955 | appraisal@qdav.mba" — contact per brand identity.
+- CTA in post: "(248) 313-8955 | appraisals@qdav.mba" — contact per brand identity.

@@ -13,7 +13,7 @@
         "name": "Qualified Digital Asset Valuations (QDAV)",
         "url": "https://qdav.mba",
         "telephone": "(248) 313-8955",
-        "email": "appraisal@qdav.mba"
+        "email": "appraisals@qdav.mba"
       },
       "publisher": {
         "@type": "Organization",
@@ -99,7 +99,7 @@
       "alternateName": "QDAV",
       "url": "https://qdav.mba",
       "telephone": "(248) 313-8955",
-      "email": "appraisal@qdav.mba",
+      "email": "appraisals@qdav.mba",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Auburn Hills",

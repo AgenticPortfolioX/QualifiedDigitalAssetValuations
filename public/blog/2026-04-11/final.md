@@ -290,7 +290,7 @@ Our service area includes Metro Detroit — Wayne, Oakland, and Genesee Counties
 
 **Contact QDAV:**
 - Phone: (248) 313-8955
-- Email: appraisal@qdav.mba
+- Email: appraisals@qdav.mba
 - Web: [qdav.mba](https://qdav.mba)
 
 ---

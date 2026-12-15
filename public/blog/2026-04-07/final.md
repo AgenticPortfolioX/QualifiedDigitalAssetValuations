@@ -225,7 +225,7 @@ Yes. SDIRAs are subject to the same audit authority as any other retirement acco
 
 ### How much does a professional crypto appraisal cost?
 
-Appraisal costs vary based on the complexity and number of assets. QDAV provides transparent pricing for each engagement. Contact us at (248) 313-8955 or appraisal@qdav.mba for a consultation and estimate. The cost is typically a small percentage of the value being protected.
+Appraisal costs vary based on the complexity and number of assets. QDAV provides transparent pricing for each engagement. Contact us at (248) 313-8955 or appraisals@qdav.mba for a consultation and estimate. The cost is typically a small percentage of the value being protected.
 
 ### What is the difference between a crypto appraisal and a crypto tax report?
 
@@ -244,7 +244,7 @@ If you hold cryptocurrency in a self-directed IRA and have not obtained a USPAP-
 **Contact QDAV to schedule your qualified digital asset appraisal:**
 
 - **Phone:** (248) 313-8955
-- **Email:** appraisal@qdav.mba
+- **Email:** appraisals@qdav.mba
 - **Office:** Auburn Hills, MI
 - **Website:** https://qdav.mba
 - **Service Area:** Metro Detroit — Wayne, Oakland & Genesee Counties

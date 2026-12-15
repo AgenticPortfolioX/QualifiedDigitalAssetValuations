@@ -203,7 +203,7 @@ export default function HomePage({ setView }: { setView: (v: string) => void }) 
         <div className="flex gap-4 pointer-events-auto text-[15px] text-white uppercase tracking-[0.1em] font-black">
           <a href="tel:2483138955" className="hover:text-accent-yellow transition-colors">(248) 313-8955</a>
           <span className="opacity-50">|</span>
-          <a href="mailto:appraisal@qdav.mba" className="hover:text-accent-yellow transition-colors">appraisal@qdav.mba</a>
+          <a href="mailto:appraisals@qdav.mba" className="hover:text-accent-yellow transition-colors">appraisals@qdav.mba</a>
         </div>
       </div>
     </main>

@@ -23,7 +23,7 @@
         "longitude": -83.2345
       },
       "telephone": "(248) 313-8955",
-      "email": "appraisal@qdav.mba",
+      "email": "appraisals@qdav.mba",
       "sameAs": [
         "https://linkedin.com/company/qdav",
         "https://twitter.com/qdav_mba"
@@ -32,7 +32,7 @@
         "@type": "ContactPoint",
         "contactType": "customer service",
         "telephone": "(248) 313-8955",
-        "email": "appraisal@qdav.mba",
+        "email": "appraisals@qdav.mba",
         "areaServed": "US",
         "availableLanguage": "English"
       }
@@ -50,7 +50,7 @@
         "addressCountry": "US"
       },
       "telephone": "(248) 313-8955",
-      "email": "appraisal@qdav.mba",
+      "email": "appraisals@qdav.mba",
       "url": "https://qdav.mba",
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",

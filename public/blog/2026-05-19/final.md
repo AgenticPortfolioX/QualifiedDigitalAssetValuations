@@ -275,6 +275,6 @@ For estate planning professionals, the time to develop expertise in digital asse
 
 ---
 
-*Qualified Digital Asset Valuations (QDAV) provides USPAP-compliant, IRS-qualified appraisals for cryptocurrencies, NFTs, and complex digital asset portfolios. For more information, visit [qdav.mba](https://qdav.mba) or contact us at (248) 955-1449 or appraisal@qdav.mba.*
+*Qualified Digital Asset Valuations (QDAV) provides USPAP-compliant, IRS-qualified appraisals for cryptocurrencies, NFTs, and complex digital asset portfolios. For more information, visit [qdav.mba](https://qdav.mba) or contact us at (248) 955-1449 or appraisals@qdav.mba.*
 
 *Disclaimer: This article is for educational purposes and does not constitute legal, tax, or appraisal advice. Consult qualified legal counsel and a USPAP-compliant appraiser for your specific situation.*

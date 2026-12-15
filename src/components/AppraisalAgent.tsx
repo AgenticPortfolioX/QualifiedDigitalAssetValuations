@@ -72,7 +72,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     triggers: ["contact", "phone", "email", "call", "human", "speak"],
-    answer: "You can reach our appraisal team directly by phone at (248) 313-8955 or via email at appraisal@qdav.mba. We're based in the US and respond promptly.",
+    answer: "You can reach our appraisal team directly by phone at (248) 313-8955 or via email at appraisals@qdav.mba. We're based in the US and respond promptly.",
     actionText: "Submit Appraisal Scope",
     actionView: "quote"
   }
@@ -224,8 +224,8 @@ export default function AppraisalAgent({ setView }: AppraisalAgentProps) {
                 <Phone className="w-3 h-3 text-accent-blue" /> (248) 313-8955
               </a>
               <span className="text-gray-300">|</span>
-              <a href="mailto:appraisal@qdav.mba" className="flex items-center gap-1 hover:text-accent-blue font-semibold">
-                <Mail className="w-3 h-3 text-accent-blue" /> appraisal@qdav.mba
+              <a href="mailto:appraisals@qdav.mba" className="flex items-center gap-1 hover:text-accent-blue font-semibold">
+                <Mail className="w-3 h-3 text-accent-blue" /> appraisals@qdav.mba
               </a>
             </div>
 
