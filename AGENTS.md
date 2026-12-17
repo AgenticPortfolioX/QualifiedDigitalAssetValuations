@@ -29,6 +29,10 @@ B2B referrals are the primary engine; online acquisition makes the referral cred
 - No invented credentials, no fabricated reviews or case studies, no promised outcomes, no
   implied IRS acceptance or approval.
 - No client PII in outbound copy, logs, or public files. No seed phrases or wallet keys, ever.
+- NO elongated dashes in any email or correspondence. Not the em dash, not the en dash, not any
+  Unicode dash: they are a hallmark of AI-written text. Use a plain hyphen "-" or rewrite the
+  sentence. Enforced in the send path (qdav_mail.py refuses with exit 6) and in the outreach
+  draft checks, so a violating draft cannot leave the mailbox. Rule set by Justin, 2026-12-17.
 - Stop and ask on exactly five things: a regulated opinion, anything needing Justin's signature
   or credential, pricing or fee quotes, login walls, and a legal conclusion.
 
