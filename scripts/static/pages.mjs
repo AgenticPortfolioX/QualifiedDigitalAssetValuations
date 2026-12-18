@@ -24,12 +24,13 @@ export function ext(url, label) {
 }
 
 export function ctaBand(headline, copy, primary = '/#quote') {
+  const bUrl = bookingUrl();
   return `<section class="cta-band"><div class="wrap">
   <h2>${headline}</h2>
   <p>${copy}</p>
   <div class="btn-row">
     <a class="btn" href="${primary}">Request a quote</a>
-    ${bookingUrl() ? `<a class="btn ghost" href="${bookingUrl()}" rel="noopener" target="_blank">Book a 15-minute consult</a>` : ''}
+    ${bUrl ? `<a class="btn ghost" href="${bUrl}" rel="noopener" target="_blank" onclick="gtag('event','booking_click',{'method':'cal_com','url':'${bUrl}'})">Book a 15-minute consult</a>` : ''}
     <a class="btn ghost" id="mail-btn" data-subject="Appraisal question">Email the firm</a>
   </div>
   <p class="meta" style="color:#8e99a6;font-size:13.5px;margin:16px 0 0">${CFG.phoneDisplay} &middot; ${CFG.address.city}, ${CFG.address.region}</p>

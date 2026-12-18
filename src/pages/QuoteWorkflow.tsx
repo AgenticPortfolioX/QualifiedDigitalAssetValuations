@@ -97,7 +97,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
       description: "Why do you need this valuation?",
       icon: <FileText className="w-8 h-8 text-accent-blue" />,
       content: (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {[
             { id: "Form 8283", title: "Charitable Donation", desc: "IRS Form 8283 Compliance" },
             { id: "SDIRA", title: "Self-Directed IRA", desc: "Annual asset valuation / rollover" },
@@ -109,17 +109,17 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
             <div 
               key={item.id}
               onClick={() => setFormData({...formData, purpose: item.id})}
-              className={`p-5 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between ${
-                formData.purpose === item.id 
-                  ? "border-accent-blue bg-accent-blue/5 shadow-md" 
+              className={`p-4 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between ${
+                formData.purpose === item.id
+                  ? "border-accent-blue bg-accent-blue/5 shadow-md"
                   : "border-gray-100 bg-gray-50 hover:border-gray-200"
               }`}
             >
               <div>
-                <h4 className="font-bold text-gray-900 text-base mb-1">{item.title}</h4>
+                <h4 className="font-bold text-gray-900 text-sm mb-1">{item.title}</h4>
                 <p className="text-xs text-gray-500">{item.desc}</p>
               </div>
-              <div className="mt-4 flex justify-end">
+              <div className="mt-3 flex justify-end">
                 <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${
                   formData.purpose === item.id ? "border-accent-blue bg-accent-blue" : "border-gray-300"
                 }`}>
@@ -135,7 +135,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
               <textarea
                 rows={3}
                 placeholder="Explain the statutory or personal valuation need..."
-                className="w-full bg-gray-50 border border-gray-100 rounded-2xl p-4 focus:outline-none focus:ring-2 focus:ring-accent-blue/20 transition-all text-sm"
+                className="w-full bg-gray-50 border border-gray-100 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-accent-blue/20 transition-all text-sm"
                 value={formData.otherPurposeText}
                 onChange={e => setFormData({...formData, otherPurposeText: e.target.value})}
               />
@@ -149,7 +149,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
       description: "What digital asset(s) are we evaluating?",
       icon: <Coins className="w-8 h-8 text-accent-blue" />,
       content: (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
           {[
             { id: "Bitcoin", title: "Bitcoin (BTC)", desc: "Spot holdings & multisig storage" },
             { id: "Layer 1 / Layer 2", title: "Ethereum & Major L1/L2s", desc: "ETH, SOL, AVAX, MATIC, ARB, OP" },
@@ -161,17 +161,17 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
             <div 
               key={item.id}
               onClick={() => setFormData({...formData, assetType: item.id})}
-              className={`p-5 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between ${
-                formData.assetType === item.id 
-                  ? "border-accent-blue bg-accent-blue/5 shadow-md" 
+              className={`p-4 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between ${
+                formData.assetType === item.id
+                  ? "border-accent-blue bg-accent-blue/5 shadow-md"
                   : "border-gray-100 bg-gray-50 hover:border-gray-200"
               }`}
             >
               <div>
-                <h4 className="font-bold text-gray-900 text-base mb-1">{item.title}</h4>
+                <h4 className="font-bold text-gray-900 text-sm mb-1">{item.title}</h4>
                 <p className="text-xs text-gray-500">{item.desc}</p>
               </div>
-              <div className="mt-4 flex justify-end">
+              <div className="mt-3 flex justify-end">
                 <div className={`w-5 h-5 rounded-full border-2 flex items-center justify-center ${
                   formData.assetType === item.id ? "border-accent-blue bg-accent-blue" : "border-gray-300"
                 }`}>
@@ -187,7 +187,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
               <input
                 type="text"
                 placeholder="e.g. SAFT contract, private placement, DAO governance tokens..."
-                className="w-full bg-gray-50 border border-gray-100 rounded-2xl p-4 focus:outline-none focus:ring-2 focus:ring-accent-blue/20 transition-all text-sm"
+                className="w-full bg-gray-50 border border-gray-100 rounded-2xl p-3 focus:outline-none focus:ring-2 focus:ring-accent-blue/20 transition-all text-sm"
                 value={formData.otherAssetTypeText}
                 onChange={e => setFormData({...formData, otherAssetTypeText: e.target.value})}
               />
@@ -201,8 +201,8 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
       description: "What date must the appraisal reflect?",
       icon: <Calendar className="w-8 h-8 text-accent-blue" />,
       content: (
-        <div className="space-y-6">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div className="space-y-5">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-3">
             {[
               { id: "current", title: "Current Date", desc: "Today's Fair Market Value" },
               { id: "yearend", title: "Year-End (Dec 31)", desc: "Annual SDIRA or tax year" },
@@ -217,11 +217,11 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
                     setFormData({...formData, valuationDate: item.id});
                   }
                 }}
-                className={`p-5 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between ${
+                className={`p-4 rounded-2xl border-2 transition-all cursor-pointer flex flex-col justify-between ${
                   (item.id === "current" && formData.valuationDate.match(/^\d{4}-\d{2}-\d{2}$/) && formData.valuationDate === new Date().toISOString().split('T')[0]) ||
                   (item.id === "yearend" && (formData.valuationDate === "yearend" || formData.valuationDate.endsWith("-12-31"))) ||
                   (item.id === "historical" && formData.valuationDate === "historical")
-                    ? "border-accent-blue bg-accent-blue/5 shadow-md" 
+                    ? "border-accent-blue bg-accent-blue/5 shadow-md"
                     : "border-gray-100 bg-gray-50 hover:border-gray-200"
                 }`}
               >
@@ -238,7 +238,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
               <label className="text-xs font-bold text-gray-400 uppercase tracking-widest">Enter Exact Date</label>
               <input 
                 type="date" 
-                className="w-full bg-gray-50 border border-gray-100 rounded-2xl py-4 px-6 focus:outline-none focus:ring-2 focus:ring-accent-blue/20 transition-all font-bold text-gray-800"
+                className="w-full bg-gray-50 border border-gray-100 rounded-2xl py-3 px-4 focus:outline-none focus:ring-2 focus:ring-accent-blue/20 transition-all font-bold text-gray-800"
                 value={formData.valuationDate.match(/^\d{4}-\d{2}-\d{2}$/) ? formData.valuationDate : ""}
                 onChange={e => setFormData({...formData, valuationDate: e.target.value})}
               />
@@ -250,9 +250,9 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
   ];
 
   return (
-    <main className="relative min-h-screen w-screen bg-gray-50 flex flex-col items-center justify-between p-6 md:p-12 overflow-y-auto">
+    <main className="relative min-h-screen w-screen bg-gray-50 flex flex-col items-center p-4 md:p-8 overflow-y-auto pb-24">
       {/* Top Header */}
-      <div className="w-full max-w-4xl flex items-center justify-between mb-8">
+      <div className="w-full max-w-4xl flex items-center justify-between mb-6">
         <button 
           onClick={onBack}
           className="flex items-center gap-2 text-gray-500 hover:text-gray-900 font-bold transition-colors cursor-pointer"
@@ -266,10 +266,10 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
       </div>
 
       {/* Main Form Box */}
-      <div className="w-full max-w-3xl bg-white rounded-3xl shadow-xl border border-gray-100 p-8 md:p-12 flex-1 flex flex-col justify-between">
+      <div className="w-full max-w-3xl bg-white rounded-3xl shadow-xl border border-gray-100 p-6 md:p-8">
         <div>
           {/* Progress Bar */}
-          <div className="w-full h-1.5 bg-gray-100 rounded-full mb-8 overflow-hidden">
+          <div className="w-full h-1.5 bg-gray-100 rounded-full mb-6 overflow-hidden">
             <motion.div 
               className="h-full bg-accent-blue"
               initial={{ width: "25%" }}
@@ -313,14 +313,14 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
                   animate={{ x: 0, opacity: 1 }}
                   exit={{ x: -20, opacity: 0 }}
                   transition={{ duration: 0.2 }}
-                  className="space-y-6"
+                  className="space-y-5"
                 >
-                  <div className="flex items-center gap-4 mb-6">
+                  <div className="flex items-center gap-3 mb-4">
                     <div className="p-3 bg-accent-blue/10 rounded-2xl">
                       {steps[step - 1].icon}
                     </div>
                     <div>
-                      <h2 className="text-2xl font-black text-gray-900 leading-tight">
+                      <h2 className="text-xl font-black text-gray-900 leading-tight">
                         {steps[step - 1].title}
                       </h2>
                       <p className="text-sm text-gray-500 font-medium">
@@ -336,7 +336,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
 
             {/* Bottom Controls */}
             {!state.succeeded && (
-              <div className="mt-12 flex items-center justify-between pt-6 border-t border-gray-100">
+              <div className="mt-8 flex items-center justify-between pt-4 border-t border-gray-100">
                 {step > 1 ? (
                   <button
                     type="button"
@@ -353,9 +353,9 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
                     type="button"
                     disabled={!canContinue}
                     onClick={nextStep}
-                    className={`flex items-center gap-2 px-8 py-4 rounded-2xl font-black uppercase tracking-wider text-xs transition-all shadow-lg cursor-pointer ${
-                      canContinue 
-                        ? "bg-accent-blue text-white hover:opacity-90 hover:scale-105" 
+                    className={`flex items-center gap-2 px-6 py-3 rounded-2xl font-black uppercase tracking-wider text-xs transition-all shadow-lg cursor-pointer ${
+                      canContinue
+                        ? "bg-accent-blue text-white hover:opacity-90 hover:scale-105"
                         : "bg-gray-100 text-gray-400 cursor-not-allowed"
                     }`}
                   >
@@ -366,7 +366,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
                   <button
                     type="submit"
                     disabled={state.submitting || !canContinue || !isReadyForFinalSubmit}
-                    className={`flex items-center gap-2 px-8 py-4 rounded-2xl font-black uppercase tracking-wider text-xs transition-all shadow-xl cursor-pointer ${
+                    className={`flex items-center gap-2 px-6 py-3 rounded-2xl font-black uppercase tracking-wider text-xs transition-all shadow-xl cursor-pointer ${
                       canContinue && isReadyForFinalSubmit
                         ? "bg-accent-green text-white hover:opacity-90 hover:scale-105"
                         : "bg-gray-100 text-gray-400 cursor-not-allowed"
@@ -382,21 +382,21 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
         </div>
 
         {/* Security & SMS Consent Footer */}
-        <div className="mt-8 pt-6 border-t border-gray-100 text-center space-y-4">
+        <div className="mt-6 pt-4 border-t border-gray-100 text-center space-y-3">
           <p className="text-xs text-gray-400 font-medium">
             Your data is encrypted and protected by my Security Promise.
           </p>
-          <div className="flex gap-4 justify-center">
+          <div className="flex gap-3 justify-center">
             <button onClick={() => setView("privacy")} className="text-[10px] text-gray-400 hover:text-accent-blue transition-colors uppercase font-black underline cursor-pointer">Privacy Policy</button>
             <button onClick={() => setView("terms")} className="text-[10px] text-gray-400 hover:text-accent-blue transition-colors uppercase font-black underline cursor-pointer">Terms of Service</button>
           </div>
-          <div className="flex gap-3 items-start max-w-lg mx-auto text-left">
+          <div className="flex gap-2 items-start max-w-lg mx-auto text-left">
             <input 
               type="checkbox" 
               id="sms-consent"
               checked={smsConsent}
               onChange={e => setSmsConsent(e.target.checked)}
-              className="mt-1 w-5 h-5 rounded border-gray-300 text-accent-blue focus:ring-accent-blue cursor-pointer shrink-0"
+              className="mt-1 w-4 h-4 rounded border-gray-300 text-accent-blue focus:ring-accent-blue cursor-pointer shrink-0"
             />
             <label htmlFor="sms-consent" className="text-[10px] text-gray-500 font-bold leading-tight cursor-pointer">
               By providing your phone number, you agree to receive text messages from Qualified Digital Asset Valuations for the purpose of valuation services and project updates. Consent is not a condition of purchase or service. Message and data rates may apply. Message frequency varies. Reply <span className="font-bold">HELP</span> for help or <span className="font-bold">STOP</span> to cancel. View our <a href="#privacy" onClick={(e) => { e.preventDefault(); setView("privacy"); }} className="text-accent-blue underline hover:opacity-80">Privacy Policy</a> and <a href="#terms" onClick={(e) => { e.preventDefault(); setView("terms"); }} className="text-accent-blue underline hover:opacity-80">Terms of Service</a>.

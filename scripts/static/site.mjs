@@ -190,7 +190,7 @@ export function bookingUrl() {
 
 export function bookingAnchor(label = 'Book a 15-minute consult') {
   const u = bookingUrl();
-  return u ? `<a href="${u}" rel="noopener" target="_blank">${label}</a>` : '';
+  return u ? `<a href="${u}" rel="noopener" target="_blank" onclick="gtag('event','booking_click',{'method':'cal_com','url':'${u}'})">${label}</a>` : '';
 }
 
 export function gaLoader(ga4Id) {
