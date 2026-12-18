@@ -6,9 +6,18 @@
     <atom:link href="https://qdav.mba/feed.xml" rel="self" type="application/rss+xml" />
     <description>Digital asset valuation analysis: IRS Form 8283 charitable appraisals, Form 706 and 709 estate valuations, self-directed IRA reporting, penalties, and USPAP methodology.</description>
     <language>en-US</language>
-    <lastBuildDate>Fri, 04 Dec 2026 12:00:00 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:00:00 GMT</lastBuildDate>
     <generator>QDAV static publisher</generator>
     <image><url>https://qdav.mba/banner.png</url><title>Qualified Digital Asset Valuations</title><link>https://qdav.mba/</link></image>
+    <item>
+      <title>Delivery Is the Contribution</title>
+      <link>https://qdav.mba/blog/2026-12-18-year-end-digital-asset-gift-delivery-date-deduction/</link>
+      <guid isPermaLink="true">https://qdav.mba/blog/2026-12-18-year-end-digital-asset-gift-delivery-date-deduction/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Charitable Contributions</category>
+      <description>A digital asset gift counts in the tax year the charity actually receives it and the donor can no longer recall it, not the year the donor decides to give.</description>
+      <enclosure url="https://qdav.mba/blog/2026-12-18-year-end-digital-asset-gift-delivery-date-deduction/feature_image.webp" type="image/webp" length="0" />
+    </item>
     <item>
       <title>The Hurdle Is Now 6.0 Percent</title>
       <link>https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/</link>
@@ -224,15 +233,6 @@
       <category>IRS Audit &amp; Penalties</category>
       <description>Digital assets are property, but a Bitcoin, a stablecoin, an NFT, and a locked DeFi governance token are four different appraisal problems.</description>
       <enclosure url="https://qdav.mba/blog/2026-09-11-digital-asset-types-tax-treatment-valuation-guide/feature_image.webp" type="image/webp" length="0" />
-    </item>
-    <item>
-      <title>IRS Section 6662 Valuation Misstatement Penalties and Digital Assets: Substantial and Gross Overstatement Thresholds, the Reasonable Cause Standard Under Section 6664, and the Qualified Appraisal Defense</title>
-      <link>https://qdav.mba/blog/2026-09-08-irs-6662-valuation-misstatement-digital-assets-defense/</link>
-      <guid isPermaLink="true">https://qdav.mba/blog/2026-09-08-irs-6662-valuation-misstatement-digital-assets-defense/</guid>
-      <pubDate>Tue, 08 Sep 2026 12:00:00 GMT</pubDate>
-      <category>Charitable Contributions</category>
-      <description>When the IRS rejects a digital asset valuation, the Section 6662 valuation misstatement penalty follows arithmetic, not intent: 20 percent once the claimed value hits 150 percent of the correct value, 40 percent at 200 percent.</description>
-      <enclosure url="https://qdav.mba/blog/2026-09-08-irs-6662-valuation-misstatement-digital-assets-defense/feature_image.webp" type="image/webp" length="0" />
     </item>
   </channel>
 </rss>

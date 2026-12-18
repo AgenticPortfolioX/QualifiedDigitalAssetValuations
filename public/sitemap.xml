@@ -74,9 +74,15 @@
   </url>
   <url>
     <loc>https://qdav.mba/blog/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://qdav.mba/blog/2026-12-18-year-end-digital-asset-gift-delivery-date-deduction/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/</loc>
