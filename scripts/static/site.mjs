@@ -404,7 +404,13 @@ export function orgRef() {
 }
 
 export function orgNode() {
+  // sameAs: owned social profiles plus live directory profile URLs once they go live
+  // (site-config.json "sameAs", appended by ~/.hermes/scripts/qdav_sameas.py).
+  const sameAs = Array.isArray(CFG.sameAs)
+    ? CFG.sameAs.filter((u) => typeof u === 'string' && /^https:\/\//.test(u.trim())).map((u) => u.trim())
+    : [];
   return {
+    ...(sameAs.length ? { sameAs } : {}),
     '@type': ['Organization', 'ProfessionalService', 'FinancialService'],
     '@id': `${BASE}/#organization`,
     name: CFG.brand,

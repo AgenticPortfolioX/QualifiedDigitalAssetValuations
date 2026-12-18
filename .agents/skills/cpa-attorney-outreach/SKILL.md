@@ -122,8 +122,11 @@ one question per email, rotating subject lines per segment, shared inboxes greet
    recent post. If no verifiable detail exists, the target is not qualified — drop it.
 4. **Log before and after.** Write the touch to `contacts.jsonl` with status `queued`, send, then
    read the record back and flip to `sent` with the timestamp. Never log "sent" speculatively.
-5. **Handle replies within one business day.** Route: engagement question → `appraisal-lead-triage`;
-   compliance question → Justin; wrong person → ask for the right one and update the org record.
+5. **Handle replies within one business day.** Use the canned reply series in
+   `~/.hermes/state/qdav_outreach/REPLY_PLAYBOOK.md` (signature, tone, nine reply types in
+   order); draft for Justin, never send unprompted. Route: engagement question →
+   `appraisal-lead-triage`; compliance question → Justin; wrong person → ask for the right
+   one and update the org record.
 6. **Suppress** any contact who opts out, bounces hard, or asks to stop — permanent, in
    `targets.json` as `do_not_contact: true`. Check this flag before every send.
 
