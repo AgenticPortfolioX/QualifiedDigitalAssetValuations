@@ -1,0 +1,237 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://qdav.mba/#article-2026-12-18",
+      "headline": "Delivery Is the Contribution: How a Year-End Digital Asset Gift Acquires Its Date, the Four Clocks That Date Sets, and Why the Appraisal Must Be Signed Inside the Sixty Days Before It",
+      "description": "A digital asset gift counts in the tax year the charity actually receives it and the donor can no longer recall it. This analysis works the delivery rule of Treas. Reg. Section 1.170A-1(b) through Londen, Morrison and Estate of Hoensheid, the seven ways a December crypto transfer misses the calendar year, the four clocks the date sets, and the Form 8283 Section B file an attorney or CPA needs without opening a block explorer.",
+      "datePublished": "2026-12-18",
+      "dateModified": "2026-12-18",
+      "author": {
+        "@type": "Organization",
+        "@id": "https://qdav.mba/#organization",
+        "name": "Qualified Digital Asset Valuations (QDAV)",
+        "url": "https://qdav.mba"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "@id": "https://qdav.mba/#organization",
+        "name": "Qualified Digital Asset Valuations (QDAV)",
+        "url": "https://qdav.mba"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://qdav.mba/blog/2026-12-18-year-end-digital-asset-gift-delivery-date-deduction/"
+      },
+      "image": "https://qdav.mba/blog/2026-12-18-year-end-digital-asset-gift-delivery-date-deduction/feature_image.webp",
+      "about": {
+        "@type": "Thing",
+        "name": "Date of contribution and delivery of a year-end digital asset charitable gift",
+        "description": "The date a digital asset charitable contribution is treated as made under Treas. Reg. Section 1.170A-1(b), applied to wallets, exchange withdrawals, book transfers, giving-platform processors, donor-advised fund sponsors, NFTs, and staked positions. Addresses IRC Section 170(a) and Section 1.170A-1(a) (deduction irrespective of the pledge date); Treas. Reg. Section 1.170A-1(b) (contribution made at the time delivery is effected; stock certificate delivered to the donee, delivered to the donor's broker as agent, transfer on the books); Londen v. Commissioner, 45 T.C. 106 (1965); Morrison v. Commissioner, T.C. Memo. 1987-112; Estate of Hoensheid v. Commissioner, T.C. Memo. 2023-34 (delivery must be unconditional and beyond the power of recall; assignment of income); Notice 2014-21 (digital assets are property); IRC Section 170(b)(1)(C)(i) and (ii) (30 percent limitation and five-year carryover); IRC Section 170(b)(1)(I) (0.5 percent floor); IRC Section 170(d)(1)(C); IRC Section 68 (2/37 limitation); IRC Section 1222(3) (more than one year); IRC Section 170(e)(1)(A); IRC Section 170(f)(8)(A) through (C) (contemporaneous written acknowledgment; earlier of filing or due date); IRC Section 170(f)(11)(C) and (D) (qualified appraisal over $5,000; appraisal attached over $500,000); Treas. Reg. Section 1.170A-17(a)(4) (signed no earlier than 60 days before the contribution; received before the return due date) and (a)(5)(ii) (valuation effective date); Instructions for Form 8283 (Rev. December 2025) (digital assets at Section B, Part I, line 2; Part IV appraiser declaration; Part V donee acknowledgment; prior-year Form 8283 and appraisal attached for carryover contributions); IRS Publication 526 (2025) (promissory notes, conditional gifts, digital assets are not publicly traded securities for Form 8283 purposes); Chief Counsel Advice 202302012 (exchange-reported value does not substitute for a qualified appraisal; no reasonable cause); qualification of the appraisal and appraiser under Treas. Reg. Section 1.170A-17 and the Uniform Standards of Professional Appraisal Practice (USPAP).",
+        "sameAs": "https://www.ecfr.gov/current/title-26/section-1.170A-1"
+      },
+      "keywords": [
+        "date of contribution cryptocurrency",
+        "crypto donation delivery date",
+        "year-end crypto gift",
+        "Treas. Reg. 1.170A-1(b)",
+        "digital asset charitable contribution",
+        "Form 8283 Section B digital assets",
+        "qualified appraisal 60 days before contribution",
+        "crypto holding period more than one year",
+        "donor-advised fund crypto gift",
+        "qualified appraisal",
+        "fair market value",
+        "USPAP Compliant",
+        "IRS Section 170",
+        "Defensible Data"
+      ],
+      "articleSection": "Charitable Contributions",
+      "wordCount": 4717,
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://qdav.mba/#faq-2026-12-18",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What date is a cryptocurrency donation considered made for tax purposes?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The date delivery is effected. Treas. Reg. Section 1.170A-1(b) sets that rule, and the Tax Court applies it by asking when the property passed beyond the donor's power to recall. For a digital asset the conservative convention is the date of the block that confirms the transfer to an address the charity controls, recorded in UTC and stated in the donor's local time. The report, the acknowledgment, and the Form 8283 should all reflect that one date."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does a crypto donation count in 2026 if it is broadcast December 31 but confirms January 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not on a conservative file. The transaction is still unconfirmed at midnight, may still be replaceable, and the charity's address is not yet credited on the ledger. No regulation or decision fixes the moment, so the question should never be the one that decides the year. Send earlier, set an adequate fee, and confirm before the end of the day."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a pledge of bitcoin deductible?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Section 1.170A-1(a) provides that the deduction is allowed irrespective of the date on which the contribution is pledged, because the pledge is not a contribution at all. The deduction arrives when the bitcoin is delivered and the charity has control of it. The same rule applies to a promissory note, which Publication 526 treats as a contribution only as its payments are made."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What date should the qualified appraisal use for a year-end crypto gift?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The date of contribution. Under Treas. Reg. Section 1.170A-17(a)(5)(ii) an appraisal dated on or after the contribution uses the contribution date as its valuation effective date, and an appraisal dated earlier must have an effective date no earlier than 60 days before the contribution. The report must also be signed no earlier than 60 days before the gift, which for a December 31, 2026 contribution means November 1 or later."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the charity's acknowledgment fix the date of the gift?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The acknowledgment is evidence of receipt, not the operative fact. The operative fact is delivery. A carefully worded acknowledgment that states a date of receipt the transfer records contradict will not move the date, and an acknowledgment with the wrong date is a defect in the file rather than a correction of it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can a client donate crypto to a charity before a sale the client has already arranged?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Only with care. Under the assignment of income doctrine, a donor must bear at least some risk at the time of contribution that the sale will not close. In Estate of Hoensheid the donor gave shares two days before a closing at a fixed price, and the court held that the right to the proceeds had been fixed before the gift, so the donor recognized the gain. A charity that decides on its own to liquidate after receiving an unconditional gift presents no such issue."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "LocalBusiness",
+      "@id": "https://qdav.mba/#localbusiness",
+      "name": "Qualified Digital Asset Valuations (QDAV)",
+      "legalName": "Renowned Value Restoration LLC",
+      "description": "USPAP-compliant appraisals for cryptocurrencies, NFTs, and complex digital assets for tax, estate, and charitable contribution purposes.",
+      "url": "https://qdav.mba",
+      "telephone": "(248) 313-8955",
+      "email": "appraisals@qdav.mba",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Auburn Hills",
+        "addressRegion": "MI",
+        "addressCountry": "US"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Metro Detroit"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County"
+        }
+      ],
+      "priceRange": "$$",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "17:00"
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/qdav",
+        "https://x.com/qdav_mba"
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://qdav.mba/#service",
+      "name": "Year-End Digital Asset Contribution Valuation and Delivery-Date Documentation",
+      "description": "USPAP-compliant valuation determinations developed and reported under USPAP Standards 9 and 10 for digital assets contributed to public charities, donor-advised fund sponsors, and private foundations. Engagements fix fair market value on the date of contribution under Treas. Reg. Section 1.170A-17(a)(5)(ii), read the transfer record to the block that confirms it, record the transaction id, block height and timestamp in UTC with the local time beside it, verify that the receiving address is controlled by the donee, build the holding-period schedule that separates long-term from short-term units, apply the price evidence hierarchy to a market with no closing price, state the sources considered and rejected, and deliver a report signed inside the 60-day window of Treas. Reg. Section 1.170A-17(a)(4) that is built to be attached to Form 8283 Section B and to carry forward in later years.",
+      "provider": {
+        "@type": "LocalBusiness",
+        "@id": "https://qdav.mba/#localbusiness"
+      },
+      "serviceType": "Digital Asset Contribution-Date Fair Market Value Determination under USPAP Standards 9 and 10",
+      "audience": {
+        "@type": "Audience",
+        "audienceType": [
+          "CPAs",
+          "Tax Preparers",
+          "Estate Attorneys",
+          "Trusts and Estates Counsel",
+          "Fiduciaries",
+          "Donors",
+          "Charitable Organizations"
+        ]
+      },
+      "areaServed": [
+        "Metro Detroit",
+        "Michigan",
+        "United States"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Year-End Digital Asset Contribution Valuation Services",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Contribution-Date Fair Market Value Determination for a Digital Asset Gift"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Transfer Record and Custody Review: Exchange Withdrawals and Book Transfers"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Holding-Period Schedule Separating Long-Term and Short-Term Units"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Form 8283 Section B Appraisal for Digital Assets Over $5,000"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Carryover-Year Appraisal Support for Later Returns"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Valuation of Restricted, Staked, Vesting or Locked Digital Asset Positions"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
