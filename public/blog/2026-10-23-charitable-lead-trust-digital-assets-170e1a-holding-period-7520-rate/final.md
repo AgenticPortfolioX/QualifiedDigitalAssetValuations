@@ -8,7 +8,7 @@ author: "QDAV"
 # Charitable Lead Trusts and Digital Assets: Why the Section 170(e)(1)(A) Basis Limitation Does Not Reach a Charitable Lead Interest, Where the One-Year Holding Period Still Bites, and How Section 7520 Makes the Appraisal the Whole Deduction
 *Published: October 23, 2026 | By QDAV*
 ---
-A charitable lead trust funded with digital assets executes two transfers inside a single instrument. The charity takes an income interest for a term of years. The family takes what remains. Both interests are valued on the same day, by different machinery, and only one of them is a charitable contribution subject to IRS Section 170.
+A charitable lead trust funded with [digital assets](https://www.irs.gov/filing/digital-assets) executes two transfers inside a single instrument. The charity takes an income interest for a term of years. The family takes what remains. Both interests are valued on the same day, by different machinery, and only one of them is a charitable contribution subject to IRS Section 170.
 
 Most commentary on crypto and charitable giving stops at one fork in the road: property held more than one year is deductible at fair market value, property held a year or less is deductible at basis. That fork is real and correctly stated. In a lead trust, it is also largely beside the point.
 
@@ -39,7 +39,7 @@ Start with the statute as written, because the shorthand misleads.
 
 Section 170(e)(1)(A) does not say that short-term property is deductible at basis. It says the contribution "shall be reduced by ... the amount of gain which would not have been long-term capital gain ... if the property contributed had been sold by the taxpayer at its fair market value." The reduction is measured by the built-in ordinary or short-term gain, computed as though the donor had sold at fair market value on the contribution date. For a token bought low and contributed high inside twelve months, the reduction consumes the whole spread and the deduction lands on basis. For a token with a modest short-term gain, the reduction is correspondingly modest.
 
-Note what Section 170(e)(1)(B) is not. That subsection addresses unrelated-use tangible personal property, gifts to or for the use of a private foundation, and patents, copyrights, and similar property. Form 8283's own instructions cite "section 170(e)(1)(B)(iii)" specifically for intellectual property. The short-term and ordinary income reduction lives in subparagraph (A).
+Note what Section 170(e)(1)(B) is not. That subsection addresses unrelated-use tangible personal property, gifts to or for the use of a private foundation, and patents, copyrights, and similar property. [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283)'s own instructions cite "section 170(e)(1)(B)(iii)" specifically for intellectual property. The short-term and ordinary income reduction lives in subparagraph (A).
 
 Now the part that rarely gets stated. A lead trust does not contribute the token. It contributes an income interest in a trust holding the token. And §1.170A-4(b)(1) defines ordinary income property in a way that expressly excludes that interest:
 
@@ -113,7 +113,7 @@ The first is the contribution date. It fixes the holding period, fixes the momen
 
 The second is the Section 7520 valuation date, which for a gift is the same day. The election changes the rate, not the date.
 
-The third is the appraisal's date of value. Under USPAP a report states the date as of which the opinion applies. For a gift appraisal that date has to be the contribution date. A report whose date of value does not match the transfer date is not a small defect; it is an opinion about a different moment in a market that does not stand still.
+The third is the appraisal's date of value. Under [USPAP](https://appraisalfoundation.org/) a report states the date as of which the opinion applies. For a gift appraisal that date has to be the contribution date. A report whose date of value does not match the transfer date is not a small defect; it is an opinion about a different moment in a market that does not stand still.
 
 | Date | What it fixes | Who controls it |
 |---|---|---|
@@ -143,7 +143,7 @@ Because the unitrust amount is a percentage rather than a dollar figure, a CLUT 
 
 ## What a Qualified Appraisal of Digital Assets Must Contain
 
-Under Section 170(f)(11)(C), a qualified appraisal is required for a contribution of property other than cash or publicly traded securities when the claimed deduction exceeds $5,000. Digital assets do not receive the publicly traded securities exception. Exchange-quoted coins are still property valued by reference to a market the IRS does not treat as an established securities market for this purpose, and the practitioner consensus is uniformly that the prudential course is to treat crypto as non-publicly-traded and obtain the appraisal.
+Under Section 170(f)(11)(C), a [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) is required for a contribution of property other than cash or publicly traded securities when the claimed deduction exceeds $5,000. Digital assets do not receive the publicly traded securities exception. Exchange-quoted coins are still property valued by reference to a market the IRS does not treat as an established securities market for this purpose, and the practitioner consensus is uniformly that the prudential course is to treat crypto as non-publicly-traded and obtain the appraisal.
 
 The reporting instrument reflects this. Form 8283, Section B, Line 2 now lists digital assets as a named property category, alongside art, collectibles, other real estate, securities, and vehicles. A contribution of tokens above the threshold belongs in Section B with a qualified appraisal attached to the return, not in Section A.
 

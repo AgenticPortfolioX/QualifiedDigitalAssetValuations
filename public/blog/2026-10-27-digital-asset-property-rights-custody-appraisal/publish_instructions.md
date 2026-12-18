@@ -13,7 +13,7 @@
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Post body, including YAML frontmatter and H1 |
-| `blog_images/feature_image.png` | Featured image, 1280×720 |
+| `blog_images/feature_image.webp` | Featured image, 1280×720 |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | JSON-LD, inject in `<head>` |
 
 ## 2. Body copy
@@ -24,9 +24,9 @@ Retain the H1 and the italic byline line as written. The `---` line beneath the 
 
 ## 3. Images
 
-- Featured image: `feature_image.png`, 1280×720, 16:9.
+- Featured image: `feature_image.webp`, 1280×720, 16:9.
 - Alt text: *Appraiser's workfile showing a token, a custodial account, and a staking receipt described as three distinct property interests.*
-- Set as the Open Graph and Twitter card image; the Article schema `image` property already points to `https://qdav.mba/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/feature_image.png`, so the file must live at that path.
+- Set as the Open Graph and Twitter card image; the Article schema `image` property already points to `https://qdav.mba/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/feature_image.webp`, so the file must live at that path.
 
 ## 4. Schema
 

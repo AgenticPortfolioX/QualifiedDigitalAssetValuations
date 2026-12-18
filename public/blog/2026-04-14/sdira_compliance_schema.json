@@ -43,53 +43,7 @@
       ],
       "wordCount": 4200,
       "inLanguage": "en-US",
-      "image": "https://qdav.mba/blog/2026-04-14-form-1099-da-self-directed-ira-crypto-qualified-appraisal/feature_image.png"
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://qdav.mba/blog/2026-04-14-form-1099-da-self-directed-ira-crypto-qualified-appraisal#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is IRS Form 1099-DA?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Form 1099-DA (Digital Asset Proceeds From Broker Transactions) is a new IRS information return that digital asset brokers must file beginning with the 2025 tax year. It requires brokers to report gross proceeds from cryptocurrency transactions, with cost-basis reporting phased in for subsequent years."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a qualified appraisal for cryptocurrency in my self-directed IRA?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Under IRC §408(i), IRA custodians must report the fair market value (FMV) of all assets annually on Form 5498. With Form 1099-DA creating automated cross-referencing with broker data, a defensible USPAP-compliant qualified appraisal is now essential to substantiate your reported FMV and avoid IRS examination risk."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Why can't I just use the exchange price for my SDIRA crypto valuation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Exchange prices are subject to price fragmentation across platforms, liquidity concerns, and market manipulation risks. The IRS's fair market value standard — the price at which property would change hands between a willing buyer and willing seller — requires professional judgment and a defensible methodology, not merely a spot price from a single exchange."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What are the penalties for incorrect SDIRA cryptocurrency valuation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Penalties include 20% accuracy-related penalties under IRC §6662 for negligence, potential disqualification of the entire IRA for prohibited transactions under IRC §4975, and up to 75% civil fraud penalties under IRC §6663 for intentional misreporting. With Form 1099-DA automated cross-referencing, the likelihood of detection is significantly increased."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is USPAP and why does it matter for crypto appraisals?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "USPAP (Uniform Standards of Professional Appraisal Practice) is the generally recognized set of standards for professional appraisal practice in the United States. USPAP compliance ensures that the appraiser meets competency and ethics requirements, that the valuation methodology is defensible, and that the resulting appraisal can withstand IRS scrutiny."
-          }
-        }
-      ]
+      "image": "https://qdav.mba/blog/2026-04-14-form-1099-da-self-directed-ira-crypto-qualified-appraisal/feature_image.webp"
     },
     {
       "@type": "LocalBusiness",
@@ -155,7 +109,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Charitable Contribution Appraisal (IRC §170)"
+              "name": "Charitable Contribution Appraisal (IRC \u00a7170)"
             }
           },
           {

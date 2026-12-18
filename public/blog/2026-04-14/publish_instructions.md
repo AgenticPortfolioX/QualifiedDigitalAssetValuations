@@ -7,7 +7,7 @@
 
 ## File Locations
 - **Blog Post:** `blog_final/final.md`
-- **Feature Image:** `blog_images/feature_image.png`
+- **Feature Image:** `blog_images/feature_image.webp`
 - **Schema:** `sdira_compliance_schema/sdira_compliance_schema.json`
 - **These Instructions:** `publish_instructions/publish_instructions.md`
 

@@ -11,7 +11,7 @@ author: "QDAV"
 
 ---
 
-**When an individual passes away holding cryptocurrency, the estate faces a dual obligation that few practitioners fully understand: determining the fair market value of digital assets for estate tax purposes on Form 706, and establishing a defensible step-up in basis for beneficiaries under IRC §1014. Both require professional-grade valuation methodology — and for significant holdings, both trigger the IRS's qualified appraisal requirement.**
+**When an individual passes away holding cryptocurrency, the estate faces a dual obligation that few practitioners fully understand: determining the fair market value of digital assets for estate tax purposes on [Form 706](https://www.irs.gov/forms-pubs/about-form-706), and establishing a defensible step-up in basis for beneficiaries under [IRC §1014](https://www.law.cornell.edu/uscode/text/26/1014). Both require professional-grade valuation methodology — and for significant holdings, both trigger the IRS's [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) requirement.**
 
 The intersection of estate tax law and digital asset valuation is one of the most underserved areas in contemporary tax practice. As cryptocurrency holdings among high-net-worth individuals continue to grow, estate attorneys and CPAs are confronting valuation challenges that traditional frameworks were never designed to address.
 
@@ -60,7 +60,7 @@ This is one of the most significant tax benefits available to cryptocurrency hol
 
 ### B. Alternate Valuation and Volatility
 
-If the executor elects alternate valuation under IRC §2032, the basis of inherited property is the FMV on the date six months after death — but only if the property is still held by the estate or distributed to a beneficiary without being sold.
+If the executor elects alternate valuation under [IRC §2032](https://www.law.cornell.edu/uscode/text/26/2032), the basis of inherited property is the FMV on the date six months after death — but only if the property is still held by the estate or distributed to a beneficiary without being sold.
 
 For cryptocurrency, the extreme volatility creates complex scenarios:
 
@@ -124,7 +124,7 @@ The qualified appraisal requirement applies to estate tax purposes in specific c
 
 ### B. USPAP Standards Applied to Digital Assets
 
-The Uniform Standards of Professional Appraisal Practice (USPAP) establish the framework for qualified appraisals. When applied to digital assets, USPAP requires:
+The Uniform Standards of Professional Appraisal Practice ([USPAP](https://appraisalfoundation.org/)) establish the framework for qualified appraisals. When applied to digital assets, USPAP requires:
 
 - **Scope of Work:** Clearly defined parameters of the valuation engagement
 - **Market Analysis:** Assessment of relevant markets, including exchange-based and OTC markets
@@ -261,7 +261,7 @@ For a consultation on your digital asset estate valuation needs, contact QDAV at
 ## Frequently Asked Questions
 
 **When is a qualified appraisal needed for inherited cryptocurrency?**
-While the explicit qualified appraisal mandate under IRC §170 applies to charitable contributions, the IRS strongly expects USPAP-compliant valuations for estate tax purposes — particularly for digital asset positions exceeding $10,000, illiquid assets like NFTs, or any holding that may face audit scrutiny. A qualified appraisal provides the "reasonable cause" defense against accuracy-related penalties under IRC §6662.
+While the explicit qualified appraisal mandate under IRC §170 applies to charitable contributions, the IRS strongly expects USPAP-compliant valuations for estate tax purposes — particularly for digital asset positions exceeding $10,000, illiquid assets like NFTs, or any holding that may face audit scrutiny. A qualified appraisal provides the "reasonable cause" defense against accuracy-related penalties under [IRC §6662](https://www.law.cornell.edu/uscode/text/26/6662).
 
 **How is fair market value determined for inherited digital assets?**
 Fair market value is determined as of the date of death (or alternate valuation date, if elected) using the Market Approach — typically volume-weighted average price (VWAP) from major exchanges for liquid cryptocurrency. For illiquid assets like NFTs and DeFi positions, comparable sales analysis, trait rarity assessment, and underlying asset valuation are required.

@@ -172,14 +172,14 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 
 <article><div class="prose">
   <h2>What the account actually owes the custodian</h2>
-  <p>A self-directed IRA custodian reports the account&rsquo;s fair market value on Form 5498 each year. For liquid assets that is a data feed. For a private placement, a pre-launch token, a lockup, a staking position, or an NFT with no comparable sale, it is a valuation problem the custodian cannot solve and the account holder cannot ignore.</p>
-  <p>The valuation also cascades. It sets the base for required minimum distributions from the following year, it establishes what moved in a Roth conversion, and it is the number that appears in an examination of the account.</p>
+  <p>A self-directed IRA custodian reports the account&rsquo;s fair market value on <a href="https://www.irs.gov/forms-pubs/about-form-5498" rel="noopener" target="_blank">Form 5498</a> each year. For liquid assets that is a data feed. For a private placement, a pre-launch token, a lockup, a staking position, or an NFT with no comparable sale, it is a valuation problem the custodian cannot solve and the account holder cannot ignore.</p>
+  <p>The valuation also cascades. It sets the base for <a href="https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" rel="noopener" target="_blank">required minimum distributions</a> from the following year, it establishes what moved in a Roth conversion, and it is the number that appears in an examination of the account.</p>
 
   <h2>Three engagements, distinguished</h2>
   <div class="grid-3">
     <div class="service-card"><h3>Annual FMV</h3><p>December 31 value of each position for Form 5498 reporting. The recurring annual engagement.</p></div>
     <div class="service-card"><h3>Roth conversion</h3><p>Fair market value on the conversion date, per position, for converting in-kind from a traditional to a Roth self-directed account.</p></div>
-    <div class="service-card"><h3>Distribution or event</h3><p>Value on the date of an in-kind distribution, a prohibited-transaction review, or a plan event that requires a stated value.</p></div>
+    <div class="service-card"><h3>Distribution or event</h3><p>Value on the date of an in-kind distribution, a <a href="https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-prohibited-transactions" rel="noopener" target="_blank">prohibited-transaction</a> review, or a plan event that requires a stated value.</p></div>
   </div>
 
   <h2>What makes a position hard to value</h2>
@@ -220,6 +220,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
   <p>Send the custodian, the account type, and the positions held. You will get a fixed annual fee and a delivery date that clears the filing window.</p>
   <div class="btn-row">
     <a class="btn" href="/#quote">Request a quote</a>
+    
     <a class="btn ghost" id="mail-btn" data-subject="Appraisal question">Email the firm</a>
   </div>
   <p class="meta" style="color:#8e99a6;font-size:13.5px;margin:16px 0 0">(248) 313-8955 &middot; Auburn Hills, MI</p>
@@ -248,6 +249,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
           <li><a href="tel:+12483138955">(248) 313-8955</a></li>
           <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
           <li>Auburn Hills, MI &middot; appraisals nationwide</li>
+          
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
@@ -269,7 +271,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 </script>
 <script>
 (function(){
-  var desk = 'appraisal' + String.fromCharCode(64) + 'qdav' + '.mba';
+  var desk = 'appraisals' + String.fromCharCode(64) + 'qdav' + '.mba';
   ['mail-footer','mail-inline','mail-btn'].forEach(function(id){
     var el = document.getElementById(id); if (!el) return;
     el.href = 'mailto:' + desk + (el.getAttribute('data-subject') ? '?subject=' + encodeURIComponent(el.getAttribute('data-subject')) : '');

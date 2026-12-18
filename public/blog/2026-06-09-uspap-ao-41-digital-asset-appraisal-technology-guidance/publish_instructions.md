@@ -11,7 +11,7 @@
 
 ## Files to Publish
 1. **Blog Post**: `blog_final/final.md`
-2. **Featured Image**: `blog_images/feature_image.png`
+2. **Featured Image**: `blog_images/feature_image.webp`
 3. **Schema**: `sdira_compliance_schema/sdira_compliance_schema.json`
 
 ## Platform: qdav.mba (GitHub Pages / #blog section)

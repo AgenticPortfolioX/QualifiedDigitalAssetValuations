@@ -11,14 +11,14 @@
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Post body. Frontmatter supplies title, date, description, category, author. |
-| `blog_images/feature_image.png` | 1280×720 featured image, 16:9 |
+| `blog_images/feature_image.webp` | 1280×720 featured image, 16:9 |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | JSON-LD, paste into `<head>` as a single `<script type="application/ld+json">` block |
 
 ## Steps
 
 1. Create the post at `/blog/2026-11-10-qualified-appraiser-seven-tests-section-6695a-appraiser-penalty/`.
 2. Paste the contents of `final.md` starting from the H1. The five frontmatter keys must be written to the CMS fields — `title`, `date` (`2026-11-10`), `description`, `category` (`QDAV`), `author` (`QDAV`). Do not paste the YAML block into the body.
-3. Upload `feature_image.png` as the featured/OG image. Set the slug-based image path so the schema's `image` URL resolves: `https://qdav.mba/blog/2026-11-10-qualified-appraiser-seven-tests-section-6695a-appraiser-penalty/feature_image.png`.
+3. Upload `feature_image.webp` as the featured/OG image. Set the slug-based image path so the schema's `image` URL resolves: `https://qdav.mba/blog/2026-11-10-qualified-appraiser-seven-tests-section-6695a-appraiser-penalty/feature_image.webp`.
 4. Paste the JSON-LD file into the page head as one block. Validate at `https://validator.schema.org/` — expect four graph nodes: `Article`, `FAQPage`, `LocalBusiness`, `Service`.
 5. Confirm the page renders all six FAQ questions as visible H3s. The FAQPage schema mirrors them one-for-one; if any question is hidden by a collapsed layout, keep it in the DOM (Google requires the content to be present on the page).
 6. Add internal links, if the CMS supports inline linking:

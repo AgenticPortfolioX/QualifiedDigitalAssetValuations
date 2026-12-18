@@ -13,7 +13,7 @@ author: "QDAV"
 
 ## Executive Summary
 
-The three approaches to value — market, income, and cost — form the methodological foundation of every USPAP-compliant appraisal. For digital asset appraisers, the **market approach** (comparing asset prices observed in exchange transactions) has received the most attention, simply because exchange-quoted prices are abundant and easily accessible for liquid crypto assets. The **cost approach** (estimating replacement or reproduction cost) has limited application to digital assets that lack physical substance or replicable production costs. But the **income approach** — which derives fair market value from the present value of expected future economic benefits — occupies a unique and growing niche in digital asset valuation that is poorly understood by many tax professionals, estate attorneys, and even some appraisers.
+The three approaches to value — market, income, and cost — form the methodological foundation of every [USPAP](https://appraisalfoundation.org/)-compliant appraisal. For [digital asset](https://www.irs.gov/filing/digital-assets) appraisers, the **market approach** (comparing asset prices observed in exchange transactions) has received the most attention, simply because exchange-quoted prices are abundant and easily accessible for liquid crypto assets. The **cost approach** (estimating replacement or reproduction cost) has limited application to digital assets that lack physical substance or replicable production costs. But the **income approach** — which derives fair market value from the present value of expected future economic benefits — occupies a unique and growing niche in digital asset valuation that is poorly understood by many tax professionals, estate attorneys, and even some appraisers.
 
 As the digital asset ecosystem matures, a growing class of tokens generate measurable cash flows. Ethereum's transition to proof-of-stake consensus in September 2022 created a base of validators earning staking rewards that now exceed $3 billion annually. Decentralized finance (DeFi) protocols process hundreds of billions of dollars in monthly trading volume and lending activity, generating fee revenue that accrues to protocol treasuries and token holders. Liquidity staking derivatives, revenue-sharing governance tokens, and protocol-owned liquidity positions all create income streams that, under appropriate conditions, can support income approach valuation analysis.
 
@@ -52,7 +52,7 @@ Standard 8 governs how the appraisal is communicated. Standard 8-2(a)(vii) requi
 
 > "the value of the personal property using the approaches to value that were developed, and the rationale for excluding any approaches to value that were not developed."
 
-This means the appraiser must not only apply the income approach when appropriate but must also **explain in writing** why the income approach was or was not used. A qualified appraisal report that omits the income approach for a staking-derived asset must include a reasoned explanation for that omission.
+This means the appraiser must not only apply the income approach when appropriate but must also **explain in writing** why the income approach was or was not used. A [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) report that omits the income approach for a staking-derived asset must include a reasoned explanation for that omission.
 
 ### 1.3 The Role of Advisory Opinion 41
 
@@ -141,7 +141,7 @@ The capitalization rate must reflect the risks specific to staked ETH, including
 
 A critical distinction for appraisers: **the income approach values the staked position, not the unstaked asset.** A qualified appraisal for IRS purposes must reflect the fair market value of the asset as held. If the taxpayer has staked their ETH in a validator contract, the staked position is the appraised entity — not the unstaked ETH token.
 
-This distinction becomes particularly important for Form 706 estate tax reporting and Form 709 gift tax reporting, where the valuation date may capture the asset in a staked or unstaked state. The difference in value between staked and unstaked ETH, all else being equal, should theoretically converge to the present value of expected staking rewards — which is precisely the output of an income approach analysis.
+This distinction becomes particularly important for [Form 706](https://www.irs.gov/forms-pubs/about-form-706) estate tax reporting and [Form 709](https://www.irs.gov/forms-pubs/about-form-709) gift tax reporting, where the valuation date may capture the asset in a staked or unstaked state. The difference in value between staked and unstaked ETH, all else being equal, should theoretically converge to the present value of expected staking rewards — which is precisely the output of an income approach analysis.
 
 For SDIRA custodians requiring annual digital asset valuations, the income approach provides a defensible methodology when the IRA holds staked positions. The annual staking yield is directly observable through on-chain data and can be consistently applied year over year.
 

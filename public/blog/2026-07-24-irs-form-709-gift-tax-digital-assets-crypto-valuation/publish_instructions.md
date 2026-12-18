@@ -12,12 +12,12 @@
 | File | Path |
 |------|------|
 | Blog post (Markdown) | `blog_final/final.md` |
-| Featured image | `blog_images/feature_image.png` |
+| Featured image | `blog_images/feature_image.webp` |
 | Schema (JSON-LD) | `sdira_compliance_schema/sdira_compliance_schema.json` |
 
 ## Publishing Steps
 
-1. **Upload feature_image.png** to `qdav.mba/assets/images/2026-07-24-irs-form-709-gift-tax-digital-assets-crypto-valuation/feature_image.png`
+1. **Upload feature_image.webp** to `qdav.mba/assets/images/2026-07-24-irs-form-709-gift-tax-digital-assets-crypto-valuation/feature_image.webp`
 2. **Post the Markdown** content from `final.md` to the blog CMS
 3. **Inject the JSON-LD schema** from `sdira_compliance_schema.json` into the page `<head>` section
 4. **Set category** to "QDAV"

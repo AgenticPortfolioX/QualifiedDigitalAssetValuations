@@ -5,7 +5,7 @@
       "@type": "Article",
       "@id": "https://qdav.mba/#article-2026-10-27",
       "headline": "What Are You Actually Appraising? Property Rights, Custody Structures, and the Subject-Property Identification That Determines a Digital Asset Valuation",
-      "description": "An analysis of subject-property identification in digital asset appraisals. Explains why two identical token balances can be two different interests — a property interest held directly, a property interest held through a custodian, an unsecured contractual claim, a staking receipt token, a license-bearing NFT, a contract right to tokens not yet issued, an encumbered equity interest, or a membership interest in a holding entity. Covers USPAP Standards Rule 9-2 problem identification and the requirement to identify the interest, its attributes of ownership, any agreements or restrictions affecting it, the extent of control, and the extent of marketability; the USPAP definitions of intangible property and personal property, the latter expressly reaching intangible property created and stored electronically including designs for digital tokens; Standards Rule 9-4 and approach selection as a function of the interest; Standards Rule 10-2 reporting; the Record Keeping Rule and workfile retention; In re Celsius Network LLC, 647 B.R. 631 (Bankr. S.D.N.Y. 2023) and the line between property of the estate under 11 U.S.C. Section 541 and general unsecured contractual claims, including the contrasting treatment of Custody Accounts; the SEC Division of Corporation Finance staff statement on certain liquid staking activities dated August 5, 2025 and the characterization of staking receipt tokens as receipts for deposited assets redeemable subject to an unbonding period; wrapped and bridged asset structures and the custodian, reserve, rehypothecation, and redemption questions they introduce; the Yuga Labs Bored Ape Yacht Club license, the separation of copyright from the material object, the absence of an executed copyright assignment, and the scope of the personal and commercial licenses; IRS Notice 2023-27 and the look-through approach to nonfungible tokens as Section 408(m) collectibles, together with the collectibles rate and the prohibition on IRA acquisition; simple agreements for future tokens, warrants, and unvested grants as contract rights valued through probability-weighted delivery discounted for time and counterparty credit; pledged positions, lien adjustments, multi-signature control, and UCC Article 12 controllable electronic records; self-directed IRA custodial structures and beneficial ownership; fractionalized interests and vault shares; entity-held positions and the limits of look-through; the downstream consequences of misidentification under IRS Section 170 and Form 8283 Section B Line 2, Form 706 inclusion, Section 408(m) and Section 4975 eligibility, and the Section 6662 valuation misstatement penalty architecture; and the use of hypothetical conditions where a right cannot be verified.",
+      "description": "An analysis of subject-property identification in digital asset appraisals. Explains why two identical token balances can be two different interests \u2014 a property interest held directly, a property interest held through a custodian, an unsecured contractual claim, a staking receipt token, a license-bearing NFT, a contract right to tokens not yet issued, an encumbered equity interest, or a membership interest in a holding entity. Covers USPAP Standards Rule 9-2 problem identification and the requirement to identify the interest, its attributes of ownership, any agreements or restrictions affecting it, the extent of control, and the extent of marketability; the USPAP definitions of intangible property and personal property, the latter expressly reaching intangible property created and stored electronically including designs for digital tokens; Standards Rule 9-4 and approach selection as a function of the interest; Standards Rule 10-2 reporting; the Record Keeping Rule and workfile retention; In re Celsius Network LLC, 647 B.R. 631 (Bankr. S.D.N.Y. 2023) and the line between property of the estate under 11 U.S.C. Section 541 and general unsecured contractual claims, including the contrasting treatment of Custody Accounts; the SEC Division of Corporation Finance staff statement on certain liquid staking activities dated August 5, 2025 and the characterization of staking receipt tokens as receipts for deposited assets redeemable subject to an unbonding period; wrapped and bridged asset structures and the custodian, reserve, rehypothecation, and redemption questions they introduce; the Yuga Labs Bored Ape Yacht Club license, the separation of copyright from the material object, the absence of an executed copyright assignment, and the scope of the personal and commercial licenses; IRS Notice 2023-27 and the look-through approach to nonfungible tokens as Section 408(m) collectibles, together with the collectibles rate and the prohibition on IRA acquisition; simple agreements for future tokens, warrants, and unvested grants as contract rights valued through probability-weighted delivery discounted for time and counterparty credit; pledged positions, lien adjustments, multi-signature control, and UCC Article 12 controllable electronic records; self-directed IRA custodial structures and beneficial ownership; fractionalized interests and vault shares; entity-held positions and the limits of look-through; the downstream consequences of misidentification under IRS Section 170 and Form 8283 Section B Line 2, Form 706 inclusion, Section 408(m) and Section 4975 eligibility, and the Section 6662 valuation misstatement penalty architecture; and the use of hypothetical conditions where a right cannot be verified.",
       "datePublished": "2026-10-27",
       "dateModified": "2026-10-27",
       "author": {
@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-10-27-digital-asset-property-rights-custody-appraisal"
       },
-      "image": "https://qdav.mba/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Subject-property identification and property rights in digital asset appraisal",
@@ -83,7 +83,7 @@
           "name": "Does buying an NFT give me the copyright?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Generally no. Copyright and the material object are separate interests, and a token transfer is not a written assignment of copyright. The Bored Ape terms grant a broad license, including unlimited commercial use for derivative works, while Yuga Labs remains the copyright owner. Collections differ substantially, so the terms of the specific project define the interest."
+            "text": "Generally no. Copyright and the material object are separate interests, and a token transfer is not a written assignment of copyright. The Bored Ape terms grant a broad license \u2014 including unlimited commercial use for derivative works \u2014 while Yuga Labs remains the copyright owner. Collections differ substantially, so the terms of the specific project define the interest."
           }
         },
         {
@@ -99,7 +99,7 @@
           "name": "What is a hypothetical condition, and why is it in my report?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is an assumption stated as fact for purposes of the assignment where the fact is contrary to what exists or cannot be verified, for example that a custodian holds the assets it reports. It appears when verification is impossible or impractical, and it is disclosed because the opinion depends on it."
+            "text": "It is an assumption stated as fact for purposes of the assignment where the fact is contrary to what exists or cannot be verified \u2014 for example, that a custodian holds the assets it reports. It appears when verification is impossible or impractical, and it is disclosed because the opinion depends on it."
           }
         },
         {
@@ -120,7 +120,7 @@
         },
         {
           "@type": "Question",
-          "name": "Who decides what the interest is, counsel or the appraiser?",
+          "name": "Who decides what the interest is \u2014 counsel or the appraiser?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Counsel determines the legal character of the interest and the documents that govern it. The appraiser identifies the characteristics relevant to value and reaches the value conclusion. The file fails when either party assumes the other has answered the identification question."

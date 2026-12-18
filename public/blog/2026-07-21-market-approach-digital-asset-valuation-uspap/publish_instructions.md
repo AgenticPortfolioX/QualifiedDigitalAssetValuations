@@ -10,13 +10,13 @@
 
 ## Files to Publish
 1. `blog_final/final.md` — The complete blog post with YAML frontmatter
-2. `blog_images/feature_image.png` — Featured 16:9 image (1280x720)
+2. `blog_images/feature_image.webp` — Featured 16:9 image (1280x720)
 3. `sdira_compliance_schema/sdira_compliance_schema.json` — JSON-LD structured data (Article + FAQPage + LocalBusiness + Service)
 4. `publish_instructions/publish_instructions.md` — This file
 
 ## Deployment Steps
 1. Upload `final.md` to QDAV blog CMS as the post body
-2. Upload `feature_image.png` to `/assets/images/2026-07-21-market-approach-digital-asset-valuation-uspap/feature_image.png`
+2. Upload `feature_image.webp` to `/assets/images/2026-07-21-market-approach-digital-asset-valuation-uspap/feature_image.webp`
 3. Inject the `sdira_compliance_schema.json` into the blog post `<head>` as a `<script type="application/ld+json">` tag
 4. Set publication date to July 21, 2026
 5. Set category to "QDAV"

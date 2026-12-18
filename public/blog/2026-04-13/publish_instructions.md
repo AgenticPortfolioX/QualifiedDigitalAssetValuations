@@ -39,12 +39,12 @@
 - Deploy `sdira_compliance_schema.json` to the page `<head>` as a `<script type="application/ld+json">` block.
 
 ## Image
-- Feature image: `feature_image.png` (1280x720 landscape)
+- Feature image: `feature_image.webp` (1280x720 landscape)
 - Alt text: "Professional digital asset valuation — cryptocurrency charitable donation appraisal documentation and IRS compliance"
 
 ## Publication Checklist
 - [ ] Deploy final.md content to CMS
-- [ ] Upload feature_image.png as featured image
+- [ ] Upload feature_image.webp as featured image
 - [ ] Insert schema markup in page head
 - [ ] Verify YAML frontmatter renders correctly
 - [ ] Set category to "Regulatory Compliance"

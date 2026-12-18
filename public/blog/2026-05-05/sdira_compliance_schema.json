@@ -6,7 +6,7 @@
       "headline": "The Methodology Behind Digital Asset Fair Market Value Determination: A USPAP-Compliant Framework",
       "datePublished": "2026-05-05",
       "dateModified": "2026-05-05",
-      "description": "A deep-dive into how professional appraisers determine fair market value for cryptocurrencies, NFTs, and complex digital assets under USPAP Standards 7 and 9 — and why exchange spot prices alone do not constitute a qualified appraisal.",
+      "description": "A deep-dive into how professional appraisers determine fair market value for cryptocurrencies, NFTs, and complex digital assets under USPAP Standards 7 and 9 \u2014 and why exchange spot prices alone do not constitute a qualified appraisal.",
       "author": {
         "@type": "Organization",
         "name": "Qualified Digital Asset Valuations (QDAV)",
@@ -21,67 +21,6 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       }
-    },
-    {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the difference between an exchange spot price and a qualified appraisal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "An exchange spot price reflects the last matched trade on a single order book. A qualified appraisal considers multiple data sources, market depth, cross-exchange variance, liquidity discounts, and asset-specific attributes to arrive at a fair market value conclusion that meets IRS standards under USPAP."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What USPAP standards apply to digital asset appraisals?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "USPAP Standard 7 (Personal Property Appraisal) applies to most digital asset valuations, requiring identification of the asset, purpose, effective date, scope of work, and data analysis. For tokens representing equity in protocols or DAO membership, USPAP Standard 9 (Business Appraisal) may also be applicable."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use Coinbase or Gemini prices for my IRS appraisal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A single exchange spot price is insufficient for a qualified appraisal. A professionally sound appraisal uses volume-weighted multi-exchange averaging, considers market depth for position size, adjusts for timing and block confirmation, and documents the methodology applied."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are NFTs valued for tax purposes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "NFT valuation depends on the asset type. Collection-based NFTs are valued using comparable sales with trait rarity adjustments. One-of-one NFTs require artist sales history, comparable works, and secondary market analysis. Floor prices serve as minimum value indicators but are not conclusive fair market value."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is a blockage discount in digital asset valuation?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A blockage discount adjusts the per-unit value of a large digital asset position when selling the entire position would move the market price. IRS Revenue Ruling 59-60 provides guidance on applying these discounts, which courts have extended to digital asset holdings in estate and gift tax contexts."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What must a qualified appraisal report include for digital assets?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Under Treasury Regulation § 1.170A-17, a qualified appraisal must include: a detailed description of the digital asset (blockchain, contract address, wallet), condition, effective date, fair market value conclusion, methodology description, appraiser qualifications, USPAP compliance statement, and a signed declaration acknowledging penalty exposure under IRC Section 6701."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How are staked cryptocurrency positions valued?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Staked asset valuation must consider the unbonding period duration (e.g., 21 days for Ethereum validators), slashing risk during unbonding, accrued staking rewards, and any discount between the staked derivative and the underlying asset (e.g., stETH vs. ETH)."
-          }
-        }
-      ]
     },
     {
       "@type": "LocalBusiness",

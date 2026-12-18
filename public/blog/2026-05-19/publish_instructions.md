@@ -13,7 +13,7 @@
 - **Meta Description**: A comprehensive guide to estate planning for cryptocurrency and NFT holders, covering Form 706 estate tax requirements, step-up in basis rules, digital executor roles, and the critical importance of USPAP-compliant qualified appraisals for IRS-defensible digital asset valuations.
 
 ## Image
-- **Featured Image**: blog_images/feature_image.png (1280x720, 16:9)
+- **Featured Image**: blog_images/feature_image.webp (1280x720, 16:9)
 - **Alt Text**: Estate planning documents and cryptocurrency concept image representing digital asset inheritance planning
 
 ## Schema

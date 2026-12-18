@@ -11,7 +11,7 @@
 
 ## Files (4)
 1. `blog_final/final.md` — full post with YAML frontmatter (5 keys: title, date, description, category, author)
-2. `blog_images/feature_image.png` — 16:9 (1280x720) featured image
+2. `blog_images/feature_image.webp` — 16:9 (1280x720) featured image
 3. `sdira_compliance_schema.json` — JSON-LD schema (Article + FAQPage + LocalBusiness + Service); **deploy to GitHub as `schema.json`**
 4. `publish_instructions.md` — this file
 

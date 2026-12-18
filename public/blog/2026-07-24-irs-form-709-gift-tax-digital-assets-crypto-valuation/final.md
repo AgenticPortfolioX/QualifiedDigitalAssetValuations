@@ -11,11 +11,11 @@ author: "QDAV"
 
 ---
 
-When a high-net-worth client transfers 50 Bitcoin to a family trust, gifts a Bored Ape Yacht Club NFT to their adult child, or moves USDC into a custodial account for a minor — the question that lands on the estate attorney's or CPA's desk is deceptively simple: *Is this a gift, and do we need to file Form 709?*
+When a high-net-worth client transfers 50 Bitcoin to a family trust, gifts a Bored Ape Yacht Club NFT to their adult child, or moves USDC into a custodial account for a minor — the question that lands on the estate attorney's or CPA's desk is deceptively simple: *Is this a gift, and do we need to file [Form 709](https://www.irs.gov/forms-pubs/about-form-709)?*
 
-The answer, under IRC Chapter 12, is rarely simple. Digital assets present unique valuation challenges that conventional property — cash, securities, real estate — does not. The IRS has made clear that the gift tax applies to transfers of digital assets, and Form 709 now includes a specific digital asset question on Line 21. Yet most guidance available to practitioners addresses either gift tax in the abstract or crypto taxation on Form 8949 — leaving a critical gap when it comes to **Form 709 compliance for cryptocurrency and NFT transfers**.
+The answer, under IRC Chapter 12, is rarely simple. Digital assets present unique valuation challenges that conventional property — cash, securities, real estate — does not. The IRS has made clear that the gift tax applies to transfers of digital assets, and Form 709 now includes a specific digital asset question on Line 21. Yet most guidance available to practitioners addresses either gift tax in the abstract or crypto taxation on [Form 8949](https://www.irs.gov/forms-pubs/about-form-8949) — leaving a critical gap when it comes to **Form 709 compliance for cryptocurrency and NFT transfers**.
 
-This guide closes that gap. Written for estate planning attorneys, CPAs, trust officers, and high-net-worth individuals who hold significant digital assets, it provides the definitive framework for reporting digital asset gifts on Form 709 — including fair market value determination, annual exclusion mechanics, qualified appraisal considerations, and audit defense strategies grounded in USPAP methodology.
+This guide closes that gap. Written for estate planning attorneys, CPAs, trust officers, and high-net-worth individuals who hold significant digital assets, it provides the definitive framework for reporting digital asset gifts on Form 709 — including fair market value determination, annual exclusion mechanics, qualified appraisal considerations, and audit defense strategies grounded in [USPAP](https://appraisalfoundation.org/) methodology.
 
 ---
 
@@ -248,7 +248,7 @@ The gift tax treatment of digital asset gifts to non-U.S. persons depends on the
 
 ### 7.2 FBAR and FATCA Considerations
 
-A donee who receives digital assets as a gift may have foreign account reporting obligations if the assets are held on a foreign exchange or in a self-custody wallet that does not meet the definition of a "financial account" for FBAR purposes. The Financial Crimes Enforcement Network (FinCEN) has issued guidance (FinCEN Notice 2020-2) clarifying that virtual currency held in a foreign financial account may be reportable on the FBAR.
+A donee who receives digital assets as a gift may have foreign account reporting obligations if the assets are held on a foreign exchange or in a self-custody wallet that does not meet the definition of a "financial account" for [FBAR](https://www.irs.gov/businesses/small-businesses-self-employed/report-of-foreign-bank-and-financial-accounts-fbar) purposes. The Financial Crimes Enforcement Network (FinCEN) has issued guidance (FinCEN Notice 2020-2) clarifying that virtual currency held in a foreign financial account may be reportable on the FBAR.
 
 For the donor, any gift from a non-U.S. person — including a gift of digital assets — exceeding $100,000 in a single year is reportable on Form 3520 (Annual Return to Report Transactions with Foreign Trusts and Receipt of Certain Foreign Gifts).
 
@@ -269,7 +269,7 @@ This does not mean the consequences are benign. The IRS may:
 
 ### 8.2 Valuation Misstatement Penalties
 
-IRC §6662 imposes a 20% accuracy-related penalty for:
+[IRC §6662](https://www.law.cornell.edu/uscode/text/26/6662) imposes a 20% accuracy-related penalty for:
 
 - **Substantial valuation misstatement:** The reported value is 65% or less of the correct value (150% or greater overstatement for charitable contributions)
 - **Gross valuation misstatement:** The reported value is 40% or less of the correct value
@@ -314,7 +314,7 @@ A Qualified Appraisal prepared in accordance with USPAP Standards 7 (Personal Pr
 
 ### 9.3 Qualified Appraiser Qualifications
 
-To be a "qualified appraiser" for IRS purposes, the appraiser must (IRC §170(f)(11)(E)(ii)):
+To be a "qualified appraiser" for IRS purposes, the appraiser must ([IRC §170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170)(E)(ii)):
 
 - Have earned an appraisal designation from a recognized professional appraiser organization or have otherwise met minimum education and experience requirements
 - Regularly perform appraisals and receive compensation for such work

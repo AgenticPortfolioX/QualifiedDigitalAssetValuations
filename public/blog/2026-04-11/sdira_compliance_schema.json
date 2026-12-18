@@ -28,13 +28,33 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/blog/2026-04-11-irs-section-170-crypto-charitable-donation-qualified-appraisal"
       },
-      "image": "https://qdav.mba/blog/2026-04-11-irs-section-170-crypto-charitable-donation-qualified-appraisal/feature_image.png",
-      "keywords": ["IRS Section 170", "crypto donation", "qualified appraisal", "charitable contribution", "digital asset", "Form 8283", "NFT donation", "USPAP", "fair market value", "CCA 202302012"],
+      "image": "https://qdav.mba/blog/2026-04-11-irs-section-170-crypto-charitable-donation-qualified-appraisal/feature_image.webp",
+      "keywords": [
+        "IRS Section 170",
+        "crypto donation",
+        "qualified appraisal",
+        "charitable contribution",
+        "digital asset",
+        "Form 8283",
+        "NFT donation",
+        "USPAP",
+        "fair market value",
+        "CCA 202302012"
+      ],
       "articleSection": "Estate & Tax Planning",
       "about": [
-        {"@type": "Thing", "name": "Internal Revenue Code Section 170"},
-        {"@type": "Thing", "name": "USPAP"},
-        {"@type": "Thing", "name": "Digital Asset Appraisal"}
+        {
+          "@type": "Thing",
+          "name": "Internal Revenue Code Section 170"
+        },
+        {
+          "@type": "Thing",
+          "name": "USPAP"
+        },
+        {
+          "@type": "Thing",
+          "name": "Digital Asset Appraisal"
+        }
       ]
     },
     {
@@ -52,10 +72,22 @@
         "addressCountry": "US"
       },
       "areaServed": [
-        {"@type": "AdministrativeArea", "name": "Wayne County, MI"},
-        {"@type": "AdministrativeArea", "name": "Oakland County, MI"},
-        {"@type": "AdministrativeArea", "name": "Genesee County, MI"},
-        {"@type": "Country", "name": "United States"}
+        {
+          "@type": "AdministrativeArea",
+          "name": "Wayne County, MI"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Oakland County, MI"
+        },
+        {
+          "@type": "AdministrativeArea",
+          "name": "Genesee County, MI"
+        },
+        {
+          "@type": "Country",
+          "name": "United States"
+        }
       ],
       "serviceType": "USPAP-Compliant Digital Asset Appraisal",
       "priceRange": "$$"
@@ -64,7 +96,9 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service-charitable-appraisal",
       "name": "IRS Section 170 Qualified Appraisal for Digital Asset Charitable Contributions",
-      "provider": {"@id": "https://qdav.mba/#organization"},
+      "provider": {
+        "@id": "https://qdav.mba/#organization"
+      },
       "serviceType": "Digital Asset Appraisal",
       "description": "USPAP-compliant qualified appraisals for cryptocurrency and NFT charitable contributions exceeding $5,000, meeting IRS Section 170(f)(11)(C) requirements.",
       "areaServed": "United States",
@@ -98,12 +132,12 @@
           "name": "Do I need a qualified appraisal for donating Bitcoin?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if the claimed deduction exceeds $5,000. Despite Bitcoin trading on public exchanges, the IRS has determined that cryptocurrency does not qualify as a publicly traded security or readily valued property exempt from the appraisal requirement. A qualified appraisal is mandatory under Section 170(f)(11)(C)."
+            "text": "Yes, if the claimed deduction exceeds $5,000. Despite Bitcoin trading on public exchanges, the IRS has determined that cryptocurrency does not qualify as a \"publicly traded security\" or \"readily valued property\" exempt from the appraisal requirement. A qualified appraisal is mandatory under Section 170(f)(11)(C)."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I use the exchange price as my valuation for a crypto donation?",
+          "name": "Can I use the exchange price as my valuation?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "No. The IRS Chief Counsel Advice Memorandum 202302012 specifically addresses this question. Exchange-reported values do not constitute a qualified appraisal, and relying on them as a substitute will result in deduction denial."
@@ -114,7 +148,7 @@
           "name": "Does the charity need to get the appraisal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The appraisal obligation falls on the donor, not the donee. The charity must sign Form 8283 to acknowledge receipt of the donation, but it is not responsible for obtaining or providing the valuation."
+            "text": "No. The appraisal obligation falls on the donor, not the donee. The charity must sign Form 8283 to acknowledge receipt of the donation, but it is not responsible for obtaining or providing the valuation. The charity's own valuation or acknowledgment does not satisfy the qualified appraisal requirement."
           }
         },
         {
@@ -122,15 +156,23 @@
           "name": "What if I donate less than $5,000 worth of cryptocurrency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If your total claimed deduction for all noncash charitable contributions in a tax year is $500 or less, you report the donation on Schedule A without Form 8283. Between $501 and $5,000, you must file Form 8283 Section A, but a qualified appraisal is not required. The qualified appraisal requirement applies only when the claimed deduction exceeds $5,000."
+            "text": "If your total claimed deduction for all noncash charitable contributions in a tax year is $500 or less, you report the donation on Schedule A without Form 8283. Between $501 and $5,000, you must file Form 8283, Section A, but a qualified appraisal is not required. The qualified appraisal requirement applies only when the claimed deduction exceeds $5,000."
           }
         },
         {
           "@type": "Question",
-          "name": "What makes an appraiser qualified for digital assets?",
+          "name": "What makes an appraiser \"qualified\" for digital assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A qualified appraiser for digital assets must hold professional valuation credentials, demonstrate specific education and experience in valuing the type of digital asset being donated, and produce an appraisal that meets USPAP standards and IRS requirements under Regs. Sec. 1.170A-17."
+            "text": "A qualified appraiser for digital assets must hold professional valuation credentials, demonstrate specific education and experience in valuing the type of digital asset being donated, and produce an appraisal that meets USPAP standards and IRS requirements under Regs. Sec. 1.170A-17. The appraiser cannot be the donor, the donee, or a party to the original acquisition."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does the appraisal process take?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The timeline depends on the complexity of the donated asset. A liquid cryptocurrency (e.g., Bitcoin) donation may be completed within days, while complex NFT collections or DeFi positions may require additional analysis. Donors should engage an appraiser at least 30 days before their tax filing deadline to ensure timely completion."
           }
         },
         {
@@ -138,7 +180,7 @@
           "name": "Can I deduct an NFT donation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, subject to the same rules as any other noncash charitable contribution. NFT donations exceeding $5,000 require a qualified appraisal that addresses the specific characteristics of the NFT including rarity traits, provenance, creator reputation, comparable sales, and market conditions."
+            "text": "Yes, subject to the same rules as any other noncash charitable contribution. NFT donations exceeding $5,000 require a qualified appraisal. The appraisal must address the specific characteristics of the NFT \u2014 including rarity traits, provenance, creator reputation, comparable sales, and market conditions \u2014 to support the concluded fair market value. ---"
           }
         }
       ]

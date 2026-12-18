@@ -20,7 +20,7 @@ author: "QDAV"
 | File | Purpose |
 |---|---|
 | `blog_final/final.md` | The post. YAML frontmatter (title, date, description, category, author) then the body. |
-| `blog_images/feature_image.png` | 1280×720 (16:9) featured image. |
+| `blog_images/feature_image.webp` | 1280×720 (16:9) featured image. |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | JSON-LD: Article + FAQPage + LocalBusiness + Service (`@graph`). |
 | `publish_instructions/publish_instructions.md` | This file. |
 
@@ -31,7 +31,7 @@ This post is published by the **`github-blog-deployment`** skill. It reads the a
 ### Manual fallback (if deployment is unavailable)
 
 1. Place `final.md` at the blog content path for slug `2026-09-29-uspap-standards-9-10-digital-asset-appraisal`. Do not alter the frontmatter — it must start with `---` as the first three characters and contain exactly five keys (`title`, `date`, `description`, `category`, `author`).
-2. Place `feature_image.png` at `https://qdav.mba/blog/2026-09-29-uspap-standards-9-10-digital-asset-appraisal/feature_image.png` (the URL referenced in the schema).
+2. Place `feature_image.webp` at `https://qdav.mba/blog/2026-09-29-uspap-standards-9-10-digital-asset-appraisal/feature_image.webp` (the URL referenced in the schema).
 3. Inject `sdira_compliance_schema.json` into the page `<head>` as a single `<script type="application/ld+json">` block (the file is one `@graph`).
 4. Confirm the post appears under the **QDAV** category filter.
 

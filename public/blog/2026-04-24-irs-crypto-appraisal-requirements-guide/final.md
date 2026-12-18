@@ -14,9 +14,9 @@ author: "QDAV"
 
 ## Executive Summary
 
-When donating cryptocurrency, NFTs, or other digital assets to charitable organizations, the IRS requires specific documentation to substantiate your charitable contribution deduction. For donations exceeding $5,000 in fair market value, this means obtaining a **qualified appraisal** from a qualified appraiser who meets Treasury Department standards under IRC Section 170 and Treasury Regulation Section 1.170A-13(c)(3).
+When donating cryptocurrency, NFTs, or other [digital assets](https://www.irs.gov/filing/digital-assets) to charitable organizations, the IRS requires specific documentation to substantiate your charitable contribution deduction. For donations exceeding $5,000 in fair market value, this means obtaining a **[qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17)** from a qualified appraiser who meets Treasury Department standards under IRC Section 170 and Treasury Regulation Section 1.170A-13(c)(3).
 
-This comprehensive guide explains when you need a crypto appraisal, what makes an appraisal IRS-compliant, how Form 8283 works, and why generic crypto price trackers cannot substitute for a USPAP-compliant qualified appraisal.
+This comprehensive guide explains when you need a crypto appraisal, what makes an appraisal IRS-compliant, how [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) works, and why generic crypto price trackers cannot substitute for a [USPAP](https://appraisalfoundation.org/)-compliant qualified appraisal.
 
 ---
 
@@ -744,11 +744,8 @@ Cryptocurrency and NFT charitable donations can generate significant tax benefit
 
 ## References
 
-1. **IRS Form 8283** – Noncash Charitable Contributions: [https://www.irs.gov/pub/irs-pdf/f8283.pdf](https://www.irs.gov/pub/irs-pdf/f8283.pdf)
-2. **Treasury Regulation Section 1.170A-13** – Valuation of Property: [https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/section-1.170A-13](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/section-1.170A-13)
-3. **IRS Publication 561** – Determining the Value of Donated Property: [https://www.irs.gov/pub/irs-pdf/p561.pdf](https://www.irs.gov/pub/irs-pdf/p561.pdf)
-4. **Uniform Standards of Professional Appraisal Practice (USPAP)**: [https://www.appraisalfoundation.org/Standards/USPAP.aspx](https://www.appraisalfoundation.org/Standards/USPAP.aspx)
-5. **IRS Notice 2024-XX** – Cryptocurrency and Digital Asset Guidance (consult current year notice)
+1. **Treasury Regulation Section 1.170A-13** - Valuation of Property: [https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/section-1.170A-13](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/section-1.170A-13)
+2. **IRS Publication 561** - Determining the Value of Donated Property: [https://www.irs.gov/pub/irs-pdf/p561.pdf](https://www.irs.gov/pub/irs-pdf/p561.pdf)
 
 ---
 

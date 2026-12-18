@@ -20,47 +20,70 @@
           "url": "https://qdav.mba/logo.png"
         }
       },
-      "description": "The IRS requires a qualified appraisal for cryptocurrency donations exceeding $5,000—even though crypto trades on exchanges with real-time prices. Here is what you need to know to protect your charitable deduction.",
+      "description": "The IRS requires a qualified appraisal for cryptocurrency donations exceeding $5,000\u2014even though crypto trades on exchanges with real-time prices. Here is what you need to know to protect your charitable deduction.",
       "mainEntityOfPage": {
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
       "articleSection": "Regulatory Compliance",
-      "keywords": ["crypto charitable donation appraisal", "qualified appraisal cryptocurrency IRS", "Section 170 crypto donation", "Form 8283 cryptocurrency", "digital asset valuation"]
+      "keywords": [
+        "crypto charitable donation appraisal",
+        "qualified appraisal cryptocurrency IRS",
+        "Section 170 crypto donation",
+        "Form 8283 cryptocurrency",
+        "digital asset valuation"
+      ]
     },
     {
       "@type": "FAQPage",
+      "@id": "https://qdav.mba/blog/2026-04-13/#faq",
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do I need an appraisal to deduct a cryptocurrency donation?",
+          "name": "Q: Can I donate cryptocurrency to any charity?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Under IRS Memo 202302012, a qualified appraisal is required for crypto donations exceeding $5,000, even though crypto trades on exchanges with readily available prices. Cryptocurrency is not classified as 'readily valued property' under IRC §170."
+            "text": "The charity must be a qualified organization under \u00a7170(c). Verify the charity's tax-exempt status using the IRS Tax Exempt Organization Search tool before donating. Additionally, confirm that the charity has the infrastructure to receive and process cryptocurrency donations."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I use the exchange price for a crypto charitable donation?",
+          "name": "Q: Does the timing of the donation matter?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The IRS has explicitly stated that cryptocurrency is not 'readily valued property' for purposes of §170. An exchange price does not substitute for a qualified appraisal."
+            "text": "Yes. The donation date for tax purposes is the date the cryptocurrency is irrevocably transferred to the charity's wallet. This is the blockchain confirmation date, not the date you initiated the transfer. The valuation date must match this date."
           }
         },
         {
           "@type": "Question",
-          "name": "What form do I file for crypto charitable donations?",
+          "name": "Q: What if I donated cryptocurrency multiple times to the same charity?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "IRS Form 8283 (Noncash Charitable Contributions) must be attached to your tax return for donations exceeding $5,000. For donations of $500,000 or more, the full appraisal report must be attached."
+            "text": "Each donation is a separate charitable contribution. If the aggregate value exceeds $5,000 in a single tax year, a qualified appraisal is required. For multiple donations of the same asset type, the IRS may treat them as \"similar items\" for aggregation purposes."
           }
         },
         {
           "@type": "Question",
-          "name": "What happens if I don't get a qualified appraisal?",
+          "name": "Q: Can I deduct the full fair market value of appreciated cryptocurrency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The IRS will likely disallow the entire deduction. Gibson v. Commissioner (2026) resulted in a $188,563 deduction being fully denied due to substantiation failures."
+            "text": "Generally, yes. For cryptocurrency held for more than one year (long-term capital gain property), you can deduct the full fair market value without recognizing the capital gain. For cryptocurrency held for one year or less, the deduction is limited to your cost basis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q: What if I cannot obtain a qualified appraisal before the filing deadline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "File an extension using IRS Form 4868. This extends the deadline for obtaining the appraisal to the extended return due date (typically October 15 for individual filers). Do not file the return claiming the deduction without the appraisal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Q: Are there penalties for claiming a deduction without a qualified appraisal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Beyond the disallowance of the deduction, the IRS may impose accuracy-related penalties under \u00a76662 (typically 20% of the underpayment attributable to the disallowed deduction). For donations exceeding $500,000 without a proper appraisal, a 40% penalty may apply under \u00a76662(h) if the valuation misstatement exceeds certain thresholds. ---"
           }
         }
       ]
@@ -95,8 +118,13 @@
         "@type": "Organization",
         "name": "Qualified Digital Asset Valuations (QDAV)"
       },
-      "areaServed": ["Metro Detroit", "Wayne County", "Oakland County", "Genesee County"],
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency charitable contributions, satisfying IRC §170(f)(11)(C) requirements."
+      "areaServed": [
+        "Metro Detroit",
+        "Wayne County",
+        "Oakland County",
+        "Genesee County"
+      ],
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency charitable contributions, satisfying IRC \u00a7170(f)(11)(C) requirements."
     }
   ]
 }

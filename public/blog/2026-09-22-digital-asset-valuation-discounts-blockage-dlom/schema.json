@@ -5,7 +5,7 @@
       "@type": "Article",
       "@id": "https://qdav.mba/#article-2026-09-22",
       "headline": "Valuation Discounts for Digital Assets: Blockage, the Discount for Lack of Marketability, and Restricted Token Positions Under USPAP and the Treasury Regulations",
-      "description": "A practitioner-level analysis of the two deductions that reduce an otherwise supportable digital asset value — the blockage discount and the discount for lack of marketability — the authorities that permit or prohibit each, the models used to quantify them for locked, vesting, and concentrated positions, and the documentation that makes the conclusion survive examination.",
+      "description": "A practitioner-level analysis of the two deductions that reduce an otherwise supportable digital asset value \u2014 the blockage discount and the discount for lack of marketability \u2014 the authorities that permit or prohibit each, the models used to quantify them for locked, vesting, and concentrated positions, and the documentation that makes the conclusion survive examination.",
       "datePublished": "2026-09-22",
       "dateModified": "2026-09-22",
       "author": {
@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-09-22-digital-asset-valuation-discounts-blockage-dlom"
       },
-      "image": "https://qdav.mba/blog/2026-09-22-digital-asset-valuation-discounts-blockage-dlom/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-09-22-digital-asset-valuation-discounts-blockage-dlom/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Valuation Discounts for Digital Assets: Blockage and Lack of Marketability",
@@ -57,7 +57,7 @@
           "name": "Can you claim a blockage discount for cryptocurrency or tokens?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not under an express rule. Treasury Regulation 20.2031-2(e) and 25.2512-2(e) authorize a blockage discount for stocks and bonds, and no digital-asset-specific provision exists. A token position can still support a size-related adjustment under the general Fair Market Value standard, but the taxpayer bears the burden of proving both the existence and the amount of the concession, and the conclusion must be built from the token's own market depth."
+            "text": "Not under an express rule. Treas. Reg. \u00a720.2031-2(e) and \u00a725.2512-2(e) authorize a blockage discount for stocks and bonds, and no digital-asset-specific provision exists. A token position can still support a size-related adjustment under the general Fair Market Value standard, but the taxpayer bears the burden of proving both the existence and the amount of the concession, and the conclusion must be built from the token's own market depth."
           }
         },
         {
@@ -65,7 +65,7 @@
           "name": "What is the difference between a blockage discount and a discount for lack of marketability?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A blockage discount measures the price concession required because a position is too large for the market to absorb at the quoted price. A discount for lack of marketability measures the value effect of a restriction that prevents or delays sale, such as a lockup, vesting schedule, or transfer covenant. They arise from different facts, use different evidence, and require an overlap test before both are applied to the same position."
+            "text": "A blockage discount measures the price concession required because a position is too large for the market to absorb at the quoted price. A discount for lack of marketability measures the value effect of a restriction that prevents or delays sale. They arise from different facts, use different evidence, and require an overlap test before both are applied to the same position."
           }
         },
         {
@@ -73,7 +73,7 @@
           "name": "Can you discount a large crypto position for estate or gift tax purposes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Possibly, if the facts support it. The analysis begins with the position as a percentage of freely tradable supply, the asset's average daily traded value and order-book depth, the participation rate a seller could represent without moving price, and the resulting liquidation horizon. Where a hypothetical buyer would demand a concession for size, it belongs in the valuation, but it must be demonstrated and, for a gift, measured with reference to each separate gift."
+            "text": "Possibly, if the facts support it. The analysis begins with the position as a percentage of freely tradable supply, the asset's average daily traded value and order-book depth, the participation rate a seller could represent without moving price, and the resulting liquidation horizon. Where a hypothetical buyer would demand a concession for size, it belongs in the valuation \u2014 but it must be demonstrated, and for a gift it must be measured with reference to each separate gift rather than in the aggregate."
           }
         },
         {
@@ -81,7 +81,7 @@
           "name": "How is a discount for lack of marketability quantified for locked or vesting tokens?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Through benchmark studies or option pricing models. Restricted stock and pre-IPO transaction studies provide a reasonableness range but transfer imperfectly to tokens that trade continuously on public venues. Option pricing models price the protection the holder lacks: Chaffe (a lower bound), Longstaff (an upper bound), Finnerty (average-strike put) and Ghaidarov (average-strike protective put, which behaves better at the high volatility typical of digital assets). Inputs must come from the token's own realized volatility and restriction terms."
+            "text": "Two families of method are used. Benchmark studies, including restricted stock and pre-IPO transaction analyses, provide a reasonableness range but transfer imperfectly to tokens that trade continuously on public venues. Option pricing models price the protection the holder lacks: Chaffe (a lower bound), Longstaff (an upper bound), Finnerty (average-strike put), and Ghaidarov (average-strike protective put, which behaves better at the high volatility typical of digital assets). Inputs must come from the token's own realized volatility and restriction terms."
           }
         },
         {
@@ -97,7 +97,7 @@
           "name": "Do claimed valuation discounts have to be disclosed on a gift tax return?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, if adequate disclosure is to be effective. Treasury Regulation 301.6501(c)-1(f)(2)(iv) requires a detailed description of the method used to determine Fair Market Value, including the financial data used, the restrictions considered, and any blockage, minority-interest, or lack-of-marketability discounts claimed. Without adequate disclosure the limitations period does not begin to run."
+            "text": "Yes, if adequate disclosure is to be effective. Treas. Reg. \u00a7301.6501(c)-1(f)(2)(iv) requires a detailed description of the method used to determine Fair Market Value, including the financial data used, the restrictions considered, and any blockage, minority-interest, or lack-of-marketability discounts claimed. Without adequate disclosure the limitations period does not begin to run, and the reported value remains open to challenge after it would otherwise have closed."
           }
         },
         {
@@ -113,7 +113,7 @@
           "name": "What happens if the IRS disallows a valuation discount on digital assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The adjustment increases the reported value, which raises the tax due and can trigger accuracy-related penalties under IRC Section 6662 where the misstatement reaches the substantial or gross thresholds. The defense is the file behind the conclusion: valuation-date market evidence, documented contemporaneously and explained in writing."
+            "text": "The adjustment increases the reported value, which raises the tax due and can trigger accuracy-related penalties under IRC \u00a76662 where the misstatement reaches the substantial or gross thresholds. The defense is not the size of the discount but the file behind it: a conclusion derived from valuation-date market evidence and documented contemporaneously is a defensible position. A percentage selected by convention is not."
           }
         }
       ]
@@ -173,7 +173,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support: concentration and liquidity analysis for positions large relative to a token's freely tradable supply, including participation-rate and liquidation-horizon modeling and the comparable effect of an off-market or block sale; restriction analysis for locked, vesting, pre-token-generation-event, and contractually restricted digital assets, with marketability discounts supported by benchmark studies or average-strike put option models and documented inputs for volatility, time to liquidity, and restriction period; entity-interest analysis where digital assets are held through an LLC, family partnership, or trust, including sequencing of any entity-level discount; and adequate-disclosure support for claimed discounts under Treasury Regulation 301.6501(c)-1(f)(2)(iv) on Form 709, gross-estate valuation support on Form 706, contribution-date appraisals supporting Form 8283 Section B under IRC Section 170, and audit support where a claimed value or discount has been questioned.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support: concentration and liquidity analysis for positions large relative to a token's freely tradable supply, including participation-rate and liquidation-horizon modeling and the comparable effect of an off-market or block sale; restriction analysis for locked, vesting, pre-token-generation-event, and contractually restricted digital assets, with marketability discounts supported by benchmark studies or average-strike put option models and documented inputs for volatility, time to liquidity, and restriction period; entity-interest analysis where digital assets are held through an LLC, family partnership, or trust, including sequencing of any entity-level discount; and adequate-disclosure support for claimed discounts under Treasury Regulation 301.6501(c)-1(f)(2)(iv) on Form 709, gross-estate valuation support on Form 706, contribution-date appraisals supporting Form 8283 Section B under IRC Section 170, and audit support where a claimed value or discount has been questioned.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

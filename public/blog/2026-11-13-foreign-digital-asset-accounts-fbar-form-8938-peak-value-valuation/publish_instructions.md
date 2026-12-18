@@ -15,7 +15,7 @@
 |---|---|---|
 | `blog_final/final.md` | Blog post body | YAML frontmatter at byte 0. Do not strip it. |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | `<head>` as JSON-LD | Single `<script type="application/ld+json">` block, whole `@graph`. |
-| `blog_images/feature_image.png` | Featured image + `og:image` | 1280x720. |
+| `blog_images/feature_image.webp` | Featured image + `og:image` | 1280x720. |
 
 ## 2. Frontmatter fields
 
@@ -44,7 +44,7 @@ author: "QDAV"
 - **Meta title** (<= 60 chars preferred): `Digital Assets Across the Border: FBAR and Form 8938` (53)
 - **Meta description:** use the frontmatter `description`.
 - **Canonical:** the target URL above. No `?utm` parameters on the canonical.
-- **OG image:** `feature_image.png`, alt text: "Cross-border digital asset reporting and valuation evidence."
+- **OG image:** `feature_image.webp`, alt text: "Cross-border digital asset reporting and valuation evidence."
 - **Schema:** paste `sdira_compliance_schema.json` verbatim. Validate at `validator.schema.org` and Google's Rich Results Test after publish — the FAQPage block must report eight questions with no errors.
 
 ## 5. Internal links to insert at publish

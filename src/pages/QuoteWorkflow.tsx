@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useMemo } from "react";
+import React, { useState, useEffect, useMemo, useRef } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { User, Mail, FileText, Coins, Calendar, CheckCircle2, ChevronLeft, ChevronRight } from "lucide-react";
 import { useForm } from '@formspree/react';
@@ -6,6 +6,7 @@ import { trackLeadSubmission } from "../utils/analytics";
 
 export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void; setView: (v: string) => void }) {
   const [state, handleSubmit] = useForm('xwvykawk');
+  const leadTracked = useRef(false);
   const [step, setStep] = useState(1);
   const [smsConsent, setSmsConsent] = useState(false);
   const [formData, setFormData] = useState({
@@ -30,7 +31,10 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
   }, [step]);
 
   useEffect(() => {
-    if (state.succeeded) {
+    // generate_lead fires ONLY when the Formspree form xwvykawk reports success,
+    // and only once per submission (a ref guards re-renders after success).
+    if (state.succeeded && !leadTracked.current) {
+      leadTracked.current = true;
       trackLeadSubmission({
         purpose: formData.purpose === "Other" ? formData.otherPurposeText : formData.purpose,
         assetType: formData.assetType === "Other" ? formData.otherAssetTypeText : formData.assetType,

@@ -13,7 +13,7 @@
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Post body, including YAML frontmatter and H1 |
-| `blog_images/feature_image.png` | Featured image, 1280×720, 16:9 |
+| `blog_images/feature_image.webp` | Featured image, 1280×720, 16:9 |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | JSON-LD, inject in `<head>` |
 | `publish_instructions/publish_instructions.md` | This document |
 
@@ -25,9 +25,9 @@ Retain the H1 and the italic byline line as written. The `---` line beneath the 
 
 ## 3. Images
 
-- Featured image: `feature_image.png`, 1280×720, 16:9.
+- Featured image: `feature_image.webp`, 1280×720, 16:9.
 - Alt text: *A foundation's grantmaking ledger beside a single token held in independent custody, with the contribution-date valuation and the annual distribution valuation shown as two separate figures.*
-- Set as the Open Graph and Twitter card image. The Article schema `image` property points to `https://qdav.mba/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/feature_image.png`, so the file must live at that exact path.
+- Set as the Open Graph and Twitter card image. The Article schema `image` property points to `https://qdav.mba/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/feature_image.webp`, so the file must live at that exact path.
 
 ## 4. Schema
 
@@ -68,5 +68,5 @@ Inject the entire `sdira_compliance_schema.json` contents inside a `<script type
 1. Frontmatter parsed: post renders with the H1 and byline, and appears under the QDAV section.
 2. Both tables render with correct column counts (five-column vehicle table, two-column arithmetic and workfile tables, four-column consumer table).
 3. Rich Results Test reports Article and FAQPage with no errors and six questions.
-4. The `feature_image.png` URL in the schema resolves.
+4. The `feature_image.webp` URL in the schema resolves.
 5. Submit the URL for indexing in Google Search Console and Bing Webmaster Tools.

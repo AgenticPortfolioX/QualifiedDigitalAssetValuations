@@ -24,11 +24,11 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
-      "image": "https://qdav.mba/assets/images/2026-08-25-qualified-digital-asset-appraiser-credentials/feature_image.png",
+      "image": "https://qdav.mba/assets/images/2026-08-25-qualified-digital-asset-appraiser-credentials/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Qualified Digital Asset Appraiser Credentials",
-        "description": "A professional guide to verifying a qualified appraiser for digital assets — the statutory definition under IRC Section 170(f)(11)(E), the Treasury regulation tests under 26 CFR 1.170A-17(b) (coursework plus two years of experience, or a recognized appraiser designation), the USPAP Competency Rule and AO-41, the credential landscape (ASA, ABV, CVA, AAA, ISA, state licensing), disqualification rules (donor, donee, transaction parties, related individuals, barred practitioners, prohibited contingent fees), IRC Section 6695A appraiser penalties, a ten-question vetting checklist for attorneys, CPAs, and HNW clients, red flags to avoid, and QDAV's professional practice standards."
+        "description": "A professional guide to verifying a qualified appraiser for digital assets \u2014 the statutory definition under IRC Section 170(f)(11)(E), the Treasury regulation tests under 26 CFR 1.170A-17(b) (coursework plus two years of experience, or a recognized appraiser designation), the USPAP Competency Rule and AO-41, the credential landscape (ASA, ABV, CVA, AAA, ISA, state licensing), disqualification rules (donor, donee, transaction parties, related individuals, barred practitioners, prohibited contingent fees), IRC Section 6695A appraiser penalties, a ten-question vetting checklist for attorneys, CPAs, and HNW clients, red flags to avoid, and QDAV's professional practice standards."
       },
       "keywords": [
         "qualified appraiser crypto",
@@ -65,7 +65,7 @@
           "name": "What is the USPAP Competency Rule and why does it matter for crypto appraisals?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The USPAP Competency Rule requires an appraiser to have the knowledge and experience to complete an assignment correctly, and to determine competency before accepting the engagement. For crypto appraisals, it means the appraiser must be competent in the specific asset class — cryptocurrencies, NFTs, DeFi positions — not merely in valuation generally. A credential in another field does not satisfy the rule."
+            "text": "The USPAP Competency Rule requires an appraiser to have the knowledge and experience to complete an assignment correctly, and to determine competency before accepting the engagement. For crypto appraisals, it means the appraiser must be competent in the specific asset class \u2014 cryptocurrencies, NFTs, DeFi positions \u2014 not merely in valuation generally. A credential in another field does not satisfy the rule."
           }
         },
         {
@@ -81,7 +81,7 @@
           "name": "How do I verify an appraiser's education and experience in valuing digital assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ask directly which statutory path the individual satisfies, request details of coursework and engagements in the digital asset category, and confirm the report will contain the required specification of education and experience plus the qualification declaration. The appraisal document itself must make these verifiable under 26 CFR 1.170A-17(b)(4)."
+            "text": "Ask directly which statutory path the individual satisfies, request details of coursework and engagements in the digital asset category, and confirm the report will contain the required specification of education and experience plus the qualification declaration. The appraisal document itself must make these verifiable."
           }
         },
         {
@@ -113,7 +113,7 @@
           "name": "What red flags indicate an appraiser is not qualified to value digital assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Refusing to identify the signing appraiser, no USPAP compliance statement, fees contingent on appraised value, valuation based on screenshots or exchange spot prices, no methodology documentation, marketing that sounds like speculation, or positioning by a charity, data vendor, or software platform as the 'appraiser.' Any of these means the appraisal will not survive scrutiny."
+            "text": "Refusing to identify the signing appraiser, no USPAP compliance statement, fees contingent on appraised value, valuation based on screenshots or exchange spot prices, no methodology documentation, marketing that sounds like speculation, or positioning by a charity, data vendor, or software platform as the \"appraiser.\" Any of these means the appraisal will not survive scrutiny."
           }
         }
       ]
@@ -172,7 +172,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving HNW individuals, estate attorneys, CPAs, SDIRA custodians, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that satisfy IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 — including appraiser qualifications, USPAP-compliant methodology, and defensible data for estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving HNW individuals, estate attorneys, CPAs, SDIRA custodians, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that satisfy IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 \u2014 including appraiser qualifications, USPAP-compliant methodology, and defensible data for estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

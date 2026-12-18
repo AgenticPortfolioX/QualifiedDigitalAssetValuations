@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-09-15-alternate-valuation-date-digital-assets-irc-2032"
       },
-      "image": "https://qdav.mba/blog/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "IRC Section 2032 Alternate Valuation Date for Digital Assets",
@@ -58,7 +58,7 @@
           "name": "What is the alternate valuation date for digital assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is the date six months after death, or the date an asset was distributed, sold, exchanged, or otherwise disposed of if that occurred earlier. Under IRC Section 2032 it applies to the entire gross estate, not to digital assets alone. Where no numerically corresponding date exists in the sixth month, the last day of that month governs under Rev. Rul. 74-260."
+            "text": "It is the date six months after death \u2014 or the date an asset was distributed, sold, exchanged, or otherwise disposed of if that occurred earlier \u2014 and under IRC \u00a72032 it applies to the entire gross estate, not to digital assets alone. Where no corresponding date exists in the sixth month, the last day of that month governs under Rev. Rul. 74-260."
           }
         },
         {
@@ -66,7 +66,7 @@
           "name": "Does electing the alternate valuation date reduce the heirs' step-up in basis?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Under Section 1014(a), elective alternate valuation makes the applicable valuation date the beneficiary's basis, so a lower alternate value produces a lower step-up and a larger gain on a later sale. Where the estate tax savings are modest relative to the basis reduction, the election can be net-negative."
+            "text": "Yes. Under \u00a71014(a), elective alternate valuation makes the applicable valuation date the beneficiary's basis, so a lower alternate value produces a lower step-up and a larger gain on a later sale. Where the estate tax savings are modest relative to the basis reduction, the election can be net-negative."
           }
         },
         {
@@ -74,7 +74,7 @@
           "name": "How are staking rewards and airdrops received during the six-month window treated?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "As excluded property under Treasury Regulation 20.2032-1(d). They are earned or accrued after death, so they are not added to the alternate-date gross estate. They are income when received, generally at fair market value on the receipt date under the principles of Rev. Rul. 2023-14 and Rev. Rul. 2019-24, and that value becomes basis."
+            "text": "As excluded property under Reg. \u00a720.2032-1(d). They are earned or accrued after death, so they are not added to the alternate-date gross estate. They are income when received, generally at fair market value on the receipt date under the principles of Rev. Rul. 2023-14 and Rev. Rul. 2019-24, and that value becomes basis."
           }
         },
         {
@@ -82,7 +82,7 @@
           "name": "What happens if the executor sells crypto within six months of death?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The disposed-of asset is valued as of the disposition date under Section 2032(a)(1), not the six-month date. A conversion, a distribution to a beneficiary, or a sale to fund administration expenses therefore fixes the valuation date for that asset and can lock in a low value."
+            "text": "The disposed-of asset is valued as of the disposition date under \u00a72032(a)(1), not the six-month date. A conversion, a distribution to a beneficiary, or a sale to fund administration expenses therefore fixes the valuation date for that asset and can lock in a low value."
           }
         },
         {
@@ -90,7 +90,7 @@
           "name": "Do you need two appraisals to support a Form 706 alternate valuation election?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You need valuation conclusions at both dates. That means date-of-death fair market value for every asset, which is required in any event to test Section 2032(c) and to preserve the fallback position described in C.C.A. 201926013, plus alternate-date value or value at the disposition date for the assets actually reported at the alternate date. A single dual-date engagement is the efficient way to produce both."
+            "text": "You need valuation conclusions at both dates. That means date-of-death fair market value for every asset \u2014 required in any event to test \u00a72032(c) and preserve the fallback position described in C.C.A. 201926013 \u2014 plus alternate-date value, or value at the disposition date, for the assets actually reported at the alternate date. A single dual-date engagement is the efficient way to produce both."
           }
         },
         {
@@ -98,12 +98,12 @@
           "name": "Can the alternate valuation election be made after Form 706 has been filed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The election must be made by the executor on the return, but Section 2032(d)(2) permits it on a return filed up to one year after the due date including extensions, and the Service has granted Section 301.9100 relief where the return was filed without the election and an amended or supplemental return followed within that period. Treasury Regulation 20.2032-1(b)(3) forecloses relief beyond that limit."
+            "text": "The election must be made by the executor on the return, but \u00a72032(d)(2) permits it on a return filed up to one year after the due date including extensions, and the Service has granted \u00a7301.9100 relief where the return was filed without the election and an amended or supplemental return followed within that period. Reg. \u00a720.2032-1(b)(3) forecloses relief beyond that limit."
           }
         },
         {
           "@type": "Question",
-          "name": "Who decides whether to make the alternate valuation election, the executor or the IRS?",
+          "name": "Who decides whether to make the election \u2014 the executor or the IRS?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The executor decides, on the return. The IRS determines on examination whether the statutory conditions were in fact met, and under C.C.A. 201926013 the date-of-death values must be used if adjustments show the election did not decrease both the gross estate and the combined estate and GST tax."
@@ -114,7 +114,7 @@
           "name": "Is a qualified appraisal required for estate tax purposes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The qualified appraisal requirement of IRS Section 170(f)(11) governs charitable contribution substantiation rather than Form 706 as such. Estate valuation is nonetheless tested against Section 6662 valuation misstatement thresholds, and appraisers face separate exposure under Section 6695A, so a USPAP-compliant appraisal supported by defensible data is the professional standard for any concentrated digital position, and is mandatory in substance where the estate also claims a charitable deduction for digital assets."
+            "text": "The qualified appraisal requirement of IRS Section 170(f)(11) governs charitable contribution substantiation rather than Form 706 as such. Estate valuation is nonetheless tested against \u00a76662 valuation misstatement thresholds, and appraisers face separate exposure under \u00a76695A, so a USPAP Compliant appraisal supported by Defensible Data is the professional standard for any concentrated digital position \u2014 and is mandatory in substance where the estate also claims a charitable deduction for digital assets."
           }
         }
       ]
@@ -174,7 +174,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV produces dual-date appraisal engagements for estate tax purposes: fair market value as of the date of death and as of the IRC Section 2032 alternate valuation date, or as of the date of distribution, sale, exchange, or other disposition where property left the estate inside the six-month window. Reports support the Section 2032(c) double-decrease analysis, the included property and excluded property reconciliation required by Treasury Regulation 20.2032-1(d) for staking rewards, DeFi yield, airdrops, and hard fork proceeds, the marital and charitable deduction adjustment under Regulation 20.2032-1(g), basis reporting under Section 1014(a) and the consistency framework of Section 1014(f) and Section 6035, Form 706 Part III line 1 election documentation and Schedule F reporting, protective elections under Regulation 20.2032-1(b)(2), Section 301.9100 relief support for a missed election, audit defense under IRC Section 6662 valuation misstatement thresholds, and appraiser documentation standards under Section 6695A.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV produces dual-date appraisal engagements for estate tax purposes: fair market value as of the date of death and as of the IRC Section 2032 alternate valuation date, or as of the date of distribution, sale, exchange, or other disposition where property left the estate inside the six-month window. Reports support the Section 2032(c) double-decrease analysis, the included property and excluded property reconciliation required by Treasury Regulation 20.2032-1(d) for staking rewards, DeFi yield, airdrops, and hard fork proceeds, the marital and charitable deduction adjustment under Regulation 20.2032-1(g), basis reporting under Section 1014(a) and the consistency framework of Section 1014(f) and Section 6035, Form 706 Part III line 1 election documentation and Schedule F reporting, protective elections under Regulation 20.2032-1(b)(2), Section 301.9100 relief support for a missed election, audit defense under IRC Section 6662 valuation misstatement thresholds, and appraiser documentation standards under Section 6695A.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

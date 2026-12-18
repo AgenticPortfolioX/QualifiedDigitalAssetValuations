@@ -13,7 +13,7 @@ author: "QDAV"
 
 ## Introduction
 
-When a client presents a portfolio of cryptocurrency, NFTs, and tokenized assets for an IRS-qualified appraisal, the appraiser must select the valuation approach that best reflects how the market would actually price those assets. Among the three USPAP-recognized approaches to value — the cost approach, the income capitalization approach, and the market (sales comparison) approach — the market approach is both the most commonly applied and the most scrutinized by IRS examiners in the context of digital asset valuations.
+When a client presents a portfolio of cryptocurrency, NFTs, and tokenized assets for an IRS-[qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17), the appraiser must select the valuation approach that best reflects how the market would actually price those assets. Among the three [USPAP](https://appraisalfoundation.org/)-recognized approaches to value — the cost approach, the income capitalization approach, and the market (sales comparison) approach — the market approach is both the most commonly applied and the most scrutinized by IRS examiners in the context of [digital asset](https://www.irs.gov/filing/digital-assets) valuations.
 
 The market approach derives value from what knowledgeable, willing buyers have actually paid for comparable assets in an open market. It is the approach that the Internal Revenue Service expects to see for most digital asset appraisals, and it is the approach that U.S. Tax Court precedent most frequently relies upon when valuation disputes reach litigation. Yet the application of the market approach to digital assets presents challenges that are materially different from those encountered in traditional personal property or real estate appraisal: 24/7 trading, extreme volatility within single trading sessions, wash trading that distorts reported volumes, and marketplace fragmentation across dozens of platforms that may report divergent prices for the same asset at the same moment.
 
@@ -36,7 +36,7 @@ USPAP Standard 7 governs the development of personal property appraisals, which 
 - Analyze the applicability of all three approaches to value
 - Reconcile the value indications derived from applicable approaches
 
-For digital asset appraisals, the scope of work determination under Standard 7 is particularly consequential. The appraiser must decide, based on the intended use of the appraisal, what level of blockchain verification, marketplace data analysis, and trading volume assessment is required. A qualified appraisal for a Form 8283 charitable deduction submission demands a materially broader scope of work than an informal valuation for internal planning purposes — and the scope of work must be disclosed in the appraisal report.
+For digital asset appraisals, the scope of work determination under Standard 7 is particularly consequential. The appraiser must decide, based on the intended use of the appraisal, what level of blockchain verification, marketplace data analysis, and trading volume assessment is required. A qualified appraisal for a [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) charitable deduction submission demands a materially broader scope of work than an informal valuation for internal planning purposes — and the scope of work must be disclosed in the appraisal report.
 
 ### 1.2 USPAP Standard 9: Business Appraisal Development
 
@@ -304,7 +304,7 @@ Self-directed IRA custodians require annual appraisals of digital asset holdings
 
 ### 7.2 Charitable Contribution Appraisals (Form 8283)
 
-For digital assets contributed to charitable organizations, the IRS requires a qualified appraisal for any contribution valued at more than $5,000 under IRC Section 170(f)(11). The market approach is the preferred methodology for:
+For digital assets contributed to charitable organizations, the IRS requires a qualified appraisal for any contribution valued at more than $5,000 under [IRC Section 170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170). The market approach is the preferred methodology for:
 
 - **Cryptocurrency contributions:** FMV determined as the highest and best use of the asset on the date of contribution, typically the VWAP on the contribution date across the primary U.S. exchanges where the asset trades
 - **NFT contributions:** FMV determined through comparable sales analysis of similar NFTs transacted near the contribution date, with adjustments for trait differences if the contributed NFT is from a collection with established pricing

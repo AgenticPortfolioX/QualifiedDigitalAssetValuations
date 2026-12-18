@@ -21,7 +21,7 @@ slug: "2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts
 | File | Source path | Destination |
 |---|---|---|
 | Post body | `blog_posts/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/blog_final/final.md` | `/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/` |
-| Feature image | `.../blog_images/feature_image.png` | `https://qdav.mba/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.png` |
+| Feature image | `.../blog_images/feature_image.webp` | `https://qdav.mba/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.webp` |
 | Schema | `.../sdira_compliance_schema/sdira_compliance_schema.json` | Injected into the post page `<head>` as JSON-LD |
 
 ---
@@ -50,9 +50,9 @@ author: "QDAV"
 
 ## Step 3 — Feature image
 
-- File: `feature_image.png`
+- File: `feature_image.webp`
 - Dimensions: **1280 x 720** (16:9 landscape)
-- Place at: `qdav.mba/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.png`
+- Place at: `qdav.mba/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.webp`
 - Confirm the asset path resolves; the `/assets/images/` path historically 404s on this site.
 
 ## Step 4 — Schema injection

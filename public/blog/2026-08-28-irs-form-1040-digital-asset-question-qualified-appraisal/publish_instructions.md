@@ -11,15 +11,15 @@
 | File | Source path |
 |------|-------------|
 | Post body | `blog_final/final.md` |
-| Featured image | `blog_images/feature_image.png` (1280x720, 16:9) |
+| Featured image | `blog_images/feature_image.webp` (1280x720, 16:9) |
 | Schema JSON-LD | `sdira_compliance_schema/sdira_compliance_schema.json` |
 
 ## Steps
 
 1. **Copy `final.md`** into the blog content system (category: QDAV). The frontmatter already contains the 5 required keys — do not modify.
 2. **Validate the frontmatter** on the deployed post: title, date (2026-08-28), description, category ("QDAV" — brand name, not pillar name), author ("QDAV").
-3. **Upload `feature_image.png`** as the post's hero image. Suggested alt text: "IRS Form 1040 digital asset question compliance guide."
-4. **Inject the JSON-LD schema** from `sdira_compliance_schema.json` into the page `<head>` (or via the site's schema field). It contains Article + FAQPage + LocalBusiness + Service in a single @graph. The `image` field references `https://qdav.mba/assets/images/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal/feature_image.png` — update if the site uses a different asset path.
+3. **Upload `feature_image.webp`** as the post's hero image. Suggested alt text: "IRS Form 1040 digital asset question compliance guide."
+4. **Inject the JSON-LD schema** from `sdira_compliance_schema.json` into the page `<head>` (or via the site's schema field). It contains Article + FAQPage + LocalBusiness + Service in a single @graph. The `image` field references `https://qdav.mba/assets/images/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal/feature_image.webp` — update if the site uses a different asset path.
 5. **Publish URL:** `https://qdav.mba/#blog` (blog section). If the site uses permalinks, use `/blog/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal`.
 6. **Meta description** (from frontmatter) is the snippet text — keep as-is for SERP consistency.
 

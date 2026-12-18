@@ -10,7 +10,7 @@
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Blog post body; frontmatter passes through to the CMS |
-| `blog_images/feature_image.png` | Featured image, 1280×720 (16:9) |
+| `blog_images/feature_image.webp` | Featured image, 1280×720 (16:9) |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | Injected into `<head>` as JSON-LD |
 
 ## Frontmatter

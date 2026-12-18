@@ -176,9 +176,9 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
   <p>Each of those is solvable with evidence. None of them is solvable with an assertion.</p>
 
   <div class="grid-3">
-    <div class="service-card"><h3>Form 706, date of death</h3><p>Fair market value as of the date of death under IRC § 2031, including historical block-level verification of what the wallet held at that moment.</p></div>
-    <div class="service-card"><h3>Form 709, gifts</h3><p>Value as of the gift date for transfers to family trusts, donors-advised funds, and direct gifts, with adequate disclosure in mind.</p></div>
-    <div class="service-card"><h3>Alternate valuation</h3><p>Six-month election under IRC § 2032, valued to the elected date with interim dispositions handled correctly.</p></div>
+    <div class="service-card"><h3><a href="https://www.irs.gov/forms-pubs/about-form-706" rel="noopener" target="_blank">Form 706</a>, date of death</h3><p>Fair market value as of the date of death under <a href="https://www.law.cornell.edu/uscode/text/26/2031" rel="noopener" target="_blank">IRC § 2031</a>, including historical block-level verification of what the wallet held at that moment.</p></div>
+    <div class="service-card"><h3><a href="https://www.irs.gov/forms-pubs/about-form-709" rel="noopener" target="_blank">Form 709</a>, gifts</h3><p>Value as of the gift date for transfers to family trusts, donors-advised funds, and direct gifts, with adequate disclosure in mind.</p></div>
+    <div class="service-card"><h3>Alternate valuation</h3><p>Six-month election under <a href="https://www.law.cornell.edu/uscode/text/26/2032" rel="noopener" target="_blank">IRC § 2032</a>, valued to the elected date with interim dispositions handled correctly.</p></div>
   </div>
 
   <h2>Illiquid positions, handled as what they are</h2>
@@ -191,7 +191,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
   </ul>
 
   <h2>USPAP Standards 7 and 8, and the workfile</h2>
-  <p>USPAP Standard 7 governs the development of a personal property appraisal; Standard 8 governs the report. Together they require identifying the client and intended users, stating the intended use and purpose, defining the property interest, selecting and supporting the approach, and disclosing the assumptions the opinion depends on. The Record Keeping Rule requires a workfile that supports the report and is retained for five years after the date of the report, or two years after final disposition of a judicial proceeding in which the appraisal was at issue.</p>
+  <p><a href="https://appraisalfoundation.org/" rel="noopener" target="_blank">USPAP Standard 7</a> governs the development of a personal property appraisal; Standard 8 governs the report. Together they require identifying the client and intended users, stating the intended use and purpose, defining the property interest, selecting and supporting the approach, and disclosing the assumptions the opinion depends on. The Record Keeping Rule requires a workfile that supports the report and is retained for five years after the date of the report, or two years after final disposition of a judicial proceeding in which the appraisal was at issue.</p>
   <p>In a fiduciary matter this matters twice: once at filing, and once when someone asks how the executor arrived at the number.</p>
 
   <h2>What the fiduciary receives</h2>
@@ -223,6 +223,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
   <p>We will confirm what can be verified from the ledger, what has to be reconstructed from records, and what the fee and delivery date are &mdash; before you commit the fiduciary.</p>
   <div class="btn-row">
     <a class="btn" href="/#quote">Request a quote</a>
+    
     <a class="btn ghost" id="mail-btn" data-subject="Appraisal question">Email the firm</a>
   </div>
   <p class="meta" style="color:#8e99a6;font-size:13.5px;margin:16px 0 0">(248) 313-8955 &middot; Auburn Hills, MI</p>
@@ -251,6 +252,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
           <li><a href="tel:+12483138955">(248) 313-8955</a></li>
           <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
           <li>Auburn Hills, MI &middot; appraisals nationwide</li>
+          
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
@@ -272,7 +274,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 </script>
 <script>
 (function(){
-  var desk = 'appraisal' + String.fromCharCode(64) + 'qdav' + '.mba';
+  var desk = 'appraisals' + String.fromCharCode(64) + 'qdav' + '.mba';
   ['mail-footer','mail-inline','mail-btn'].forEach(function(id){
     var el = document.getElementById(id); if (!el) return;
     el.href = 'mailto:' + desk + (el.getAttribute('data-subject') ? '?subject=' + encodeURIComponent(el.getAttribute('data-subject')) : '');

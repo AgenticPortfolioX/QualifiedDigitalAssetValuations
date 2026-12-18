@@ -12,13 +12,13 @@ author: "QDAV"
 
 ## The Question Behind Every Digital Asset Valuation: What Is This Asset?
 
-Ask most taxpayers whether they owe tax on a digital asset and you will get an answer about price. Ask a practitioner and the first question is different: *what kind of asset is this, and how did it arrive?*
+Ask most taxpayers whether they owe tax on a [digital asset](https://www.irs.gov/filing/digital-assets) and you will get an answer about price. Ask a practitioner and the first question is different: *what kind of asset is this, and how did it arrive?*
 
-That question determines almost everything that follows — whether the receipt is ordinary income or a capital event, which of the three appraisal approaches (market, income, or cost) can be supported with evidence, whether a discount for illiquidity is available, and whether the correct documentation is a transaction export or a USPAP Compliant Qualified Appraisal.
+That question determines almost everything that follows — whether the receipt is ordinary income or a capital event, which of the three appraisal approaches (market, income, or cost) can be supported with evidence, whether a discount for illiquidity is available, and whether the correct documentation is a transaction export or a [USPAP](https://appraisalfoundation.org/) Compliant Qualified Appraisal.
 
-In Notice 2014-21, the Service announced that convertible virtual currency is treated as **property** for federal income tax purposes, not as currency, and every later development — the hard fork ruling, the staking ruling, the NFT collectible notice, the per-wallet basis procedure, and the current Form 1099-DA regime — applies ordinary property principles to a new class of asset. The novelty is not in the tax theory; it is in the *evidence*. A taxpayer can look up a Bitcoin price, but no screen produces the Fair Market Value of a governance token that unlocked two weeks ago, trades on one thin venue, and carries a twelve-month vesting schedule, and no screen resolves whether an NFT's associated right is a collectible.
+In Notice 2014-21, the Service announced that convertible virtual currency is treated as **property** for federal income tax purposes, not as currency, and every later development — the hard fork ruling, the staking ruling, the NFT collectible notice, the per-wallet basis procedure, and the current [Form 1099-DA](https://www.irs.gov/forms-pubs/about-form-1099-da) regime — applies ordinary property principles to a new class of asset. The novelty is not in the tax theory; it is in the *evidence*. A taxpayer can look up a Bitcoin price, but no screen produces the Fair Market Value of a governance token that unlocked two weeks ago, trades on one thin venue, and carries a twelve-month vesting schedule, and no screen resolves whether an NFT's associated right is a collectible.
 
-This guide works through the asset classes one by one, explains the character and method consequences of each, and identifies the point at which asset type converts an ordinary reporting question into a qualified appraisal engagement.
+This guide works through the asset classes one by one, explains the character and method consequences of each, and identifies the point at which asset type converts an ordinary reporting question into a [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) engagement.
 
 ---
 

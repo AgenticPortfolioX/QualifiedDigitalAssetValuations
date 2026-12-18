@@ -12,7 +12,7 @@
 
 ### Files Included
 1. `blog_final/final.md` — Full post with YAML frontmatter
-2. `blog_images/feature_image.png` — Featured image (1280x720)
+2. `blog_images/feature_image.webp` — Featured image (1280x720)
 3. `sdira_compliance_schema/sdira_compliance_schema.json` — JSON-LD structured data
 
 ### Schema Implementation

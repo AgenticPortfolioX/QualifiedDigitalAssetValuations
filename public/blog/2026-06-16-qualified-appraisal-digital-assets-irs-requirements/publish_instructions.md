@@ -6,7 +6,7 @@
 
 ## Files to Publish
 1. `/blog_final/final.md` — Full blog post (5,231 words)
-2. `/blog_images/feature_image.png` — Featured 16:9 image (generated separately)
+2. `/blog_images/feature_image.webp` — Featured 16:9 image (generated separately)
 3. `/sdira_compliance_schema/sdira_compliance_schema.json` — JSON-LD structured data (Article + FAQPage + LocalBusiness + Service)
 
 ## Category Assignment

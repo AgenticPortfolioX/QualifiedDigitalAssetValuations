@@ -5,12 +5,12 @@ author: "Qualified Digital Asset Valuations (QDAV)"
 category: "Regulatory Compliance"
 tags: ["IRS crypto appraisal", "self-directed IRA", "USPAP", "digital asset valuation", "cryptocurrency", "qualified appraisal", "Form 5498", "fair market value"]
 meta_description: "Understand the IRS appraisal requirements for cryptocurrency held in self-directed IRAs. Learn why a USPAP-compliant qualified appraisal protects your retirement portfolio from audit risk in 2026."
-featured_image: "feature_image.png"
+featured_image: "feature_image.webp"
 ---
 
 # IRS Requirements for Crypto Appraisals in Self-Directed IRAs: 2026 Guide
 
-**If you hold cryptocurrency or other digital assets inside a self-directed IRA (SDIRA), the IRS expects the fair market value to be documented with the same rigor as real estate, private equity, or any other non-traditional asset. This is not optional guidance — it is a compliance requirement enforced under IRC §408 and the Uniform Standards of Professional Appraisal Practice (USPAP). Here is what you need to know for the 2026 tax year.**
+**If you hold cryptocurrency or other [digital assets](https://www.irs.gov/filing/digital-assets) inside a self-directed IRA (SDIRA), the IRS expects the fair market value to be documented with the same rigor as real estate, private equity, or any other non-traditional asset. This is not optional guidance — it is a compliance requirement enforced under IRC §408 and the Uniform Standards of Professional Appraisal Practice ([USPAP](https://appraisalfoundation.org/)). Here is what you need to know for the 2026 tax year.**
 
 ---
 
@@ -37,7 +37,7 @@ But cryptocurrency and digital assets held in a self-directed IRA do not always 
 - **Hard forks, airdrops, and staking rewards** received within the IRA structure
 - **DeFi positions and liquidity pool tokens** that have no listed exchange price
 
-In each of these scenarios, the IRS requires a documented, defensible valuation — not an estimate, not an exchange balance screenshot, but a **qualified appraisal** prepared by a **qualified appraiser** in accordance with **USPAP**.
+In each of these scenarios, the IRS requires a documented, defensible valuation — not an estimate, not an exchange balance screenshot, but a **[qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17)** prepared by a **qualified appraiser** in accordance with **USPAP**.
 
 ### The Regulatory Basis
 
@@ -87,7 +87,7 @@ The SECURE 2.0 Act of 2022 included provisions that significantly affect self-di
 
 ### New Custodian Reporting Standards
 
-Starting in the 2025–2026 reporting cycle, SDIRA custodians face enhanced scrutiny regarding how they report non-traditional asset values. The IRS has made clear that "estimate" is no longer an acceptable response for crypto holdings on Form 5498.
+Starting in the 2025–2026 reporting cycle, SDIRA custodians face enhanced scrutiny regarding how they report non-traditional asset values. The IRS has made clear that "estimate" is no longer an acceptable response for crypto holdings on [Form 5498](https://www.irs.gov/forms-pubs/about-form-5498).
 
 ### Implications for SDIRA Holders
 

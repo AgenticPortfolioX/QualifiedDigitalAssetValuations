@@ -12,7 +12,7 @@
 | File | Path |
 |------|------|
 | Blog Post (Markdown) | `blog_final/final.md` |
-| Featured Image | `blog_images/feature_image.png` |
+| Featured Image | `blog_images/feature_image.webp` |
 | JSON-LD Schema | `sdira_compliance_schema/sdira_compliance_schema.json` |
 | Publishing Instructions | `publish_instructions/publish_instructions.md` (this file) |
 
@@ -30,7 +30,7 @@
 ## Image
 - Featured image: 1280x720 16:9 landscape
 - Alt text: "Digital asset trust appraisal and estate planning concept showing cryptocurrency and trust document icons"
-- Image path on site: `assets/images/2026-06-12-crypto-trusts-digital-asset-qualified-appraisals-estate-planning/feature_image.png`
+- Image path on site: `assets/images/2026-06-12-crypto-trusts-digital-asset-qualified-appraisals-estate-planning/feature_image.webp`
 
 ## Related Internal Links (QDAV Blog)
 - "Estate Planning for Digital Assets: Qualified Appraisals, Form 706, and Protecting Your Crypto Legacy" (2026-05-19)

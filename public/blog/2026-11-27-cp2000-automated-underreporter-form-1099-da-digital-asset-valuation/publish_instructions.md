@@ -15,7 +15,7 @@
 | File | Location |
 |---|---|
 | Post body (Markdown with YAML frontmatter) | `blog_final/final.md` |
-| Featured image (1280×720 PNG) | `blog_images/feature_image.png` |
+| Featured image (1280×720 PNG) | `blog_images/feature_image.webp` |
 | JSON-LD structured data | `sdira_compliance_schema/sdira_compliance_schema.json` |
 
 ## 2. Frontmatter verification
@@ -30,7 +30,7 @@ The published file must begin with `---` as its first three characters, followed
 
 ## 4. Image handling
 
-Upload `feature_image.png` as the featured/hero image. Alt text:
+Upload `feature_image.webp` as the featured/hero image. Alt text:
 
 > A formal printed legal notice on a dark walnut desk beside a fountain pen and archival folder, lit by a warm desk lamp.
 

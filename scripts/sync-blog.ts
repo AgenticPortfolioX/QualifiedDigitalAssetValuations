@@ -60,7 +60,11 @@ async function syncBlog() {
   const posts = folders.map(folder => {
     const folderPath = path.join(blogDir, folder);
     const finalMdPath = path.join(folderPath, 'final.md');
-    const hasImage = fs.existsSync(path.join(folderPath, 'feature_image.png'));
+    const imgFile = fs.existsSync(path.join(folderPath, 'feature_image.webp'))
+      ? 'feature_image.webp'
+      : fs.existsSync(path.join(folderPath, 'feature_image.png'))
+        ? 'feature_image.png'
+        : null;
     const schemaPath = path.join(folderPath, 'sdira_compliance_schema.json');
     
     // Default metadata using the folder name as date
@@ -85,7 +89,7 @@ async function syncBlog() {
     return {
       id: folder, // ID is the date string
       ...metadata,
-      image: hasImage ? `/blog/${folder}/feature_image.png` : null,
+      image: imgFile ? `/blog/${folder}/${imgFile}` : null,
       path: `/blog/${folder}/final.md`,
       schema: fs.existsSync(schemaPath) ? `/blog/${folder}/sdira_compliance_schema.json` : null
     };

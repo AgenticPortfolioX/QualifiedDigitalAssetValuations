@@ -21,7 +21,7 @@ brand: "QDAV"
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Post body — YAML frontmatter intact, H1 included |
-| `blog_images/feature_image.png` | Featured/hero image, 16:9, set as `og:image` and card image |
+| `blog_images/feature_image.webp` | Featured/hero image, 16:9, set as `og:image` and card image |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | Injected in `<head>` as `<script type="application/ld+json">` |
 
 ## Deployment Checks

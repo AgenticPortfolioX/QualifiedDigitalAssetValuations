@@ -54,6 +54,7 @@ export function trackLeadSubmission(data: {
 }) {
   // Standard GA4 recommended event: generate_lead
   gtag("event", "generate_lead", {
+    send_to: (typeof window !== "undefined" && window.GA_MEASUREMENT_ID) || DEFAULT_GA_ID,
     event_category: "customer_funnel",
     event_label: data.purpose || "appraisal_request",
     asset_type: data.assetType,

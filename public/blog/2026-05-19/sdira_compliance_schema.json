@@ -26,52 +26,6 @@
       "keywords": "cryptocurrency estate planning, Form 706, digital assets inheritance, qualified appraisal, USPAP, step-up in basis, crypto estate tax, digital executor, NFT valuation, IRS crypto audit"
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://qdav.mba/#faq-estate-planning-digital-assets",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Does cryptocurrency get a step-up in basis upon death?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Under IRC §1014, cryptocurrency is classified as property by the IRS (IRS Notice 2014-21), making it eligible for a step-up in basis to the fair market value on the date of death. This allows beneficiaries to sell inherited crypto with little to no capital gains tax. However, a USPAP-compliant qualified appraisal is required to document the date-of-death FMV and substantiate the stepped-up basis."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When is a qualified appraisal required for Form 706?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A qualified appraisal is required for any estate that must file Form 706, the federal estate tax return, when the estate includes digital assets such as cryptocurrency or NFTs. Treasury Regulation §20.2031-6(b) requires that an appraisal by a qualified expert, executed under oath, be filed with the return for property requiring expert valuation. Digital assets fall squarely within this requirement."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens if an estate doesn't get a qualified appraisal for crypto assets?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Failing to obtain a qualified appraisal for digital assets in an estate can lead to: (1) IRS audit scrutiny and potential undervaluation penalties under IRC §6662, (2) executor personal liability for tax deficiencies, (3) beneficiary overpayment of capital gains tax due to undocumented basis, and (4) family disputes over asset valuation and distribution."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do executors value NFTs for estate tax purposes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Executors should engage a USPAP-compliant qualified appraiser with experience in digital asset valuation. NFT valuation for estate tax purposes requires: comparable sales analysis of similar tokens with comparable traits, floor price assessment, market condition adjustments, blockchain verification of ownership, and application of the market approach under USPAP Standard 7. Simple floor price or last-sale data alone does not constitute a qualified appraisal."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a qualified appraiser for digital assets in my estate plan?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, if the digital assets in your estate have a value exceeding $5,000 and will be reported on an estate tax return. The Pension Protection Act of 2006 requires that qualified appraisals be performed by qualified appraisers — individuals with recognized professional credentials, at least two years of experience in the property type, and no disqualifying conflicts of interest."
-          }
-        }
-      ]
-    },
-    {
       "@type": "LocalBusiness",
       "@id": "https://qdav.mba/#organization",
       "name": "Qualified Digital Asset Valuations (QDAV)",

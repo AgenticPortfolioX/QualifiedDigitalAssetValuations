@@ -5,7 +5,7 @@
       "@type": "Article",
       "@id": "https://qdav.mba/#article-2026-09-11",
       "headline": "Digital Asset Types and Their Tax Treatment: How Bitcoin, Stablecoins, NFTs, and DeFi Tokens Differ in Valuation, Cost Basis, and IRS Reporting",
-      "description": "Digital assets are property, but a Bitcoin, a stablecoin, an NFT, and a locked DeFi governance token are four different appraisal problems. This practitioner-level guide explains how asset type governs character, valuation method, cost basis, discount support, and documentation standards under Notice 2014-21, Rev. Rul. 2023-14, Notice 2023-27, Rev. Proc. 2024-28, and the 2026 Form 1099-DA regime — and when an exchange price screen stops being defensible data.",
+      "description": "Digital assets are property, but a Bitcoin, a stablecoin, an NFT, and a locked DeFi governance token are four different appraisal problems. This practitioner-level guide explains how asset type governs character, valuation method, cost basis, discount support, and documentation standards under Notice 2014-21, Rev. Rul. 2023-14, Notice 2023-27, Rev. Proc. 2024-28, and the 2026 Form 1099-DA regime \u2014 and when an exchange price screen stops being defensible data.",
       "datePublished": "2026-09-11",
       "dateModified": "2026-09-11",
       "author": {
@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
-      "image": "https://qdav.mba/assets/images/2026-09-11-digital-asset-types-tax-treatment-valuation-guide/feature_image.png",
+      "image": "https://qdav.mba/assets/images/2026-09-11-digital-asset-types-tax-treatment-valuation-guide/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Digital Asset Types and Tax Treatment",
@@ -83,7 +83,7 @@
           "name": "Is a stablecoin treated as cash or as property for tax purposes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Stablecoins are digital assets treated as property under Notice 2014-21, not as currency. Because regulated stablecoins are designed to trade at par, many dispositions produce little or no gain — but the classification matters where value deviated from par or the arrangement is not a straightforward redemption. Draft proposals such as the PARITY Act would change parts of this treatment; they are proposals, not law."
+            "text": "Stablecoins are digital assets treated as property under Notice 2014-21, not as currency. Because regulated stablecoins are designed to trade at par, many dispositions produce little or no gain \u2014 but the classification matters where value deviated from par or the arrangement is not a straightforward redemption. Draft proposals such as the PARITY Act would change parts of this treatment; they are proposals, not law."
           }
         },
         {
@@ -91,7 +91,7 @@
           "name": "Do I need a qualified appraisal for my crypto tax return?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not for every position. A qualified appraisal is generally required for charitable contributions of digital assets claimed above the applicable threshold — cryptocurrency is not a publicly traded security, so IRS Section 170 appraisal requirements apply — and is strongly indicated for estate and gift reporting, non-fungible or thin-market positions, claimed discounts, and reconstructed basis. A custodial position with broker-certified basis usually does not require one."
+            "text": "Not for every position. A qualified appraisal is generally required for charitable contributions of digital assets claimed above the applicable threshold \u2014 cryptocurrency is not a publicly traded security, so IRS Section 170 appraisal requirements apply \u2014 and is strongly indicated for estate and gift reporting, non-fungible or thin-market positions, claimed discounts, and reconstructed basis. A custodial position with broker-certified basis usually does not require one."
           }
         },
         {
@@ -99,7 +99,7 @@
           "name": "How do you value a digital asset that does not trade on an exchange?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Where no orderly market exists, the valuation must be developed rather than looked up. Practice applies the market approach with adjusted comparables where any exist, the income approach where the asset generates identifiable cash flows or protocol economics, and the cost approach as a reasonableness check. For locked or vested positions, a supported discount for lack of marketability is applied to the freely traded equivalent value. This is a qualified appraisal engagement, not a price lookup."
+            "text": "Where no orderly market exists, the valuation must be developed rather than looked up. Practice applies the market approach with adjusted comparables where any exist, the income approach where the asset generates identifiable cash flows or protocol economics, and the cost approach as a reasonableness check. For locked or vested positions, a supported discount for lack of marketability is applied to the freely traded equivalent value. This is a Qualified Appraisal engagement, not a price lookup."
           }
         },
         {
@@ -107,7 +107,7 @@
           "name": "Does an exchange price screenshot satisfy the IRS documentation standard?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Generally no, where documentation is tested. An exchange screenshot records a price at a moment in time; it does not establish the appraisal date, the unit count, market comparability, per-wallet basis, or a professional valuation conclusion. For charitable contributions, estate and gift reporting, and audit defense, the standard is a qualified appraisal supported by defensible data."
+            "text": "Generally no, where documentation is tested. An exchange screenshot records a price at a moment in time; it does not establish the appraisal date, the unit count, market comparability, per-wallet basis, or a professional valuation conclusion. For charitable contributions, estate and gift reporting, and audit defense, the standard is a qualified appraisal supported by Defensible Data."
           }
         },
         {
@@ -115,7 +115,7 @@
           "name": "What changed for digital asset cost basis in 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Two changes matter. Revenue Procedure 2024-28 eliminated universal-wallet basis pooling for taxable years beginning after December 31, 2024, requiring basis to be allocated and cost-flow methods applied per wallet or account. Separately, under the current Form 1099-DA regime, brokers must report gross proceeds for all digital assets from 2026 and basis for covered securities — generally assets acquired on or after January 1, 2026 through a custodial broker account — with basis reporting for noncovered securities voluntary. Undocumented basis positions are now more visible to the Service."
+            "text": "Two changes matter. Revenue Procedure 2024-28 eliminated universal-wallet basis pooling for taxable years beginning after December 31, 2024, requiring basis to be allocated and cost-flow methods applied per wallet or account. Separately, under the current Form 1099-DA regime, brokers must report gross proceeds for all digital assets from 2026 and basis for covered securities \u2014 generally assets acquired on or after January 1, 2026 through a custodial broker account \u2014 with basis reporting for noncovered securities voluntary. Undocumented basis positions are now more visible to the Service. ---"
           }
         }
       ]
@@ -175,7 +175,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation across asset classes — serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV applies asset-appropriate appraisal methodology by asset type: market approach for deep-market fungible assets such as Bitcoin and Ether, redemption and market-value analysis for stablecoins, comparables and trait-rarity adjustment for non-fungible tokens, and income and cost approach analysis with supported discounts for lack of marketability on locked, vested, or thinly traded DeFi and governance tokens. Reports support IRS audit defense under IRC Section 6662 valuation misstatement thresholds, the reasonable cause standard of Section 6664, appraiser documentation standards under Section 6695A, charitable contribution substantiation under IRC Section 170(f)(11)(E) and CCA 202302012, estate tax (Form 706) and gift tax (Form 709) date-of-death and date-of-gift valuations, NFT collectible analysis under Notice 2023-27, per-wallet basis reconstruction under Rev. Proc. 2024-28, and SDIRA annual value attestation.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation across asset classes \u2014 serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV applies asset-appropriate appraisal methodology by asset type: market approach for deep-market fungible assets such as Bitcoin and Ether, redemption and market-value analysis for stablecoins, comparables and trait-rarity adjustment for non-fungible tokens, and income and cost approach analysis with supported discounts for lack of marketability on locked, vested, or thinly traded DeFi and governance tokens. Reports support IRS audit defense under IRC Section 6662 valuation misstatement thresholds, the reasonable cause standard of Section 6664, appraiser documentation standards under Section 6695A, charitable contribution substantiation under IRC Section 170(f)(11)(E) and CCA 202302012, estate tax (Form 706) and gift tax (Form 709) date-of-death and date-of-gift valuations, NFT collectible analysis under Notice 2023-27, per-wallet basis reconstruction under Rev. Proc. 2024-28, and SDIRA annual value attestation.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

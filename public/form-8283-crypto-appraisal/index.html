@@ -172,13 +172,13 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 
 <article><div class="prose">
   <h2>When a qualified appraisal is required</h2>
-  <p>For a contribution of property with a claimed value above $5,000, no deduction is allowed unless the taxpayer obtains a qualified appraisal. Form 8283 Section B is attached to the return at that level.</p>
+  <p>For a contribution of property with a claimed value above $5,000, no deduction is allowed unless the taxpayer obtains a qualified appraisal under <a href="https://www.law.cornell.edu/uscode/text/26/170" rel="noopener" target="_blank">IRC § 170(f)(11)</a>. <a href="https://www.irs.gov/forms-pubs/about-form-8283" rel="noopener" target="_blank">Form 8283</a> Section B is attached to the return at that level, following the <a href="https://www.irs.gov/instructions/i8283" rel="noopener" target="_blank">Form 8283 instructions</a>.</p>
   <p>For a claimed value above $500,000, the complete qualified appraisal report itself must also be attached to the return, under IRC § 170(f)(11)(D).</p>
-  <p>Digital assets are treated as property for federal income tax purposes, so a donation of Bitcoin, tokens, or NFTs follows the qualified appraisal rules rather than the rules for cash.</p>
+  <p><a href="https://www.irs.gov/filing/digital-assets" rel="noopener" target="_blank">Digital assets</a> are treated as property for federal income tax purposes, so a donation of Bitcoin, tokens, or NFTs follows the qualified appraisal rules rather than the rules for cash.</p>
 
   <h2>What we deliver</h2>
   <ul>
-    <li><strong>USPAP-compliant (Standards 7 and 8) appraisal report</strong> covering every donated position.</li>
+    <li><strong><a href="https://appraisalfoundation.org/" rel="noopener" target="_blank">USPAP-compliant (Standards 7 and 8)</a> appraisal report</strong> covering every donated position.</li>
     <li><strong>Timestamped valuation methodology</strong> documenting the contribution date, the principal market selected, exchange pricing, and volume weighting.</li>
     <li><strong>Signed Form 8283 Section B Part IV declaration of appraiser</strong> as part of the report package.</li>
     <li><strong>Position-level schedule</strong> with quantities, cost or basis data where supplied, and fair market value at the contribution date.</li>
@@ -195,13 +195,14 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 <details><summary>What value is reported, and does the full value become a deduction?</summary><div class="a"><p>The appraisal reports fair market value at the contribution date. Whether any part of that value is limited by basis or gain, or by the type of recipient, is a question for your CPA. QDAV provides the value opinion and takes no position on the resulting deduction.</p></div></details>
 <details><summary>Who signs what on Form 8283?</summary><div class="a"><p>For Section B, four parts carry signatures or statements. Part I records the donated property. Part III is the donor statement. Part IV is the Declaration of Appraiser, signed by the qualified appraiser, and Part V is the Donee Acknowledgment, signed by the recipient organization. QDAV prepares the appraiser&rsquo;s portion as part of the appraisal package; the donor and the donee remain responsible for completing the rest.</p></div></details>
 <details><summary>The asset moved sharply between the donation and now. Does that matter?</summary><div class="a"><p>No. The report is anchored to the contribution date and does not use later prices. A valuation on another date is a separate engagement.</p></div></details></div>
-  <p class="meta"><strong>Scope of engagement.</strong> QDAV provides independent fair market value opinions and appraisal reports only. QDAV does not provide legal, tax, or accounting advice, and nothing on this page is a substitute for the advice of your attorney or CPA. An appraisal is not a guarantee of any tax outcome or of acceptance by the IRS. Every report is signed by Justin Gramke, MBA, CAMS, a qualified appraiser (IRC § 170(f)(11)(E); Treas. Reg. § 1.170A-17) working in all 50 states.</p>
+  <p class="meta"><strong>Scope of engagement.</strong> QDAV provides independent fair market value opinions and appraisal reports only. QDAV does not provide legal, tax, or accounting advice, and nothing on this page is a substitute for the advice of your attorney or CPA. An appraisal is not a guarantee of any tax outcome or of acceptance by the IRS. Every report is signed by Justin Gramke, MBA, CAMS, a qualified appraiser (IRC § 170(f)(11)(E); <a href="https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17" rel="noopener" target="_blank">Treas. Reg. § 1.170A-17</a>) working in all 50 states.</p>
 </div></article>
 <section class="cta-band"><div class="wrap">
   <h2>Need the Form 8283 appraisal on a deadline?</h2>
   <p>Send the position, the date of contribution, and the recipient entity. You get a scope, a fixed fee not tied to the value, and a sample report.</p>
   <div class="btn-row">
     <a class="btn" href="/#quote">Request a quote</a>
+    
     <a class="btn ghost" id="mail-btn" data-subject="Appraisal question">Email the firm</a>
   </div>
   <p class="meta" style="color:#8e99a6;font-size:13.5px;margin:16px 0 0">(248) 313-8955 &middot; Auburn Hills, MI</p>
@@ -230,6 +231,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
           <li><a href="tel:+12483138955">(248) 313-8955</a></li>
           <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
           <li>Auburn Hills, MI &middot; appraisals nationwide</li>
+          
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
@@ -251,7 +253,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 </script>
 <script>
 (function(){
-  var desk = 'appraisal' + String.fromCharCode(64) + 'qdav' + '.mba';
+  var desk = 'appraisals' + String.fromCharCode(64) + 'qdav' + '.mba';
   ['mail-footer','mail-inline','mail-btn'].forEach(function(id){
     var el = document.getElementById(id); if (!el) return;
     el.href = 'mailto:' + desk + (el.getAttribute('data-subject') ? '?subject=' + encodeURIComponent(el.getAttribute('data-subject')) : '');

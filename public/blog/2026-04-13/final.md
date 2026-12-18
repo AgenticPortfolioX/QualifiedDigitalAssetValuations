@@ -11,7 +11,7 @@ author: "QDAV"
 
 ---
 
-**Cryptocurrency is the only asset class where you can determine the fair market value down to the cent at any moment — and the IRS still requires you to get an independent appraisal before claiming a charitable deduction. This is not a contradiction. It is the law under IRC §170(f)(11), and failing to comply can cost you the entire deduction.**
+**Cryptocurrency is the only asset class where you can determine the fair market value down to the cent at any moment — and the IRS still requires you to get an independent appraisal before claiming a charitable deduction. This is not a contradiction. It is the law under [IRC §170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170), and failing to comply can cost you the entire deduction.**
 
 If you have donated or are considering donating cryptocurrency worth more than $5,000 to a qualified charitable organization, this guide will walk you through the legal requirements, recent enforcement actions, and the specific steps you must take to substantiate your deduction.
 
@@ -29,7 +29,7 @@ In January 2023, the IRS Office of Chief Counsel released Memorandum 202302012, 
 
 The answer was unequivocal: **No.**
 
-The memorandum clarified that even though cryptocurrency values can be precisely determined from exchange data, digital assets do not fall within the specific statutory categories of property exempt from the qualified appraisal requirement. Under §170(f)(11)(C), the exemption for "readily valued property" applies only to specific types enumerated in the statute and Treasury Regulations — including cash, publicly traded securities, and certain intellectual property. Cryptocurrency is not among them.
+The memorandum clarified that even though cryptocurrency values can be precisely determined from exchange data, [digital assets](https://www.irs.gov/filing/digital-assets) do not fall within the specific statutory categories of property exempt from the [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) requirement. Under §170(f)(11)(C), the exemption for "readily valued property" applies only to specific types enumerated in the statute and Treasury Regulations — including cash, publicly traded securities, and certain intellectual property. Cryptocurrency is not among them.
 
 This means that **the substantiation rules for crypto charitable contributions follow the same framework as donations of real estate, fine art, or collectible automobiles.** If the claimed deduction exceeds $5,000, a qualified appraisal is mandatory.
 
@@ -84,7 +84,7 @@ For donations of $500,000 or more, all of the above requirements apply, plus:
 
 - **The complete qualified appraisal report must be attached to the tax return** — not merely the summary.
 
-For donors contributing substantial crypto positions — say, an early Bitcoin holder donating 10 BTC at current market prices — this requirement applies directly. The full appraisal document, not just Form 8283 Section B, must accompany the filing.
+For donors contributing substantial crypto positions — say, an early Bitcoin holder donating 10 BTC at current market prices — this requirement applies directly. The full appraisal document, not just [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) Section B, must accompany the filing.
 
 ---
 
@@ -245,7 +245,7 @@ For cryptocurrency, the appraiser must also demonstrate competence in digital as
 
 ## VII. The QDAV Approach: USPAP-Compliant Digital Asset Appraisals
 
-At Qualified Digital Asset Valuations (QDAV), we provide IRS-qualified, USPAP-compliant appraisals for cryptocurrency and other digital assets. Our appraisals are designed to withstand IRS scrutiny and satisfy the requirements of §170(f)(11)(C).
+At Qualified Digital Asset Valuations (QDAV), we provide IRS-qualified, [USPAP](https://appraisalfoundation.org/)-compliant appraisals for cryptocurrency and other digital assets. Our appraisals are designed to withstand IRS scrutiny and satisfy the requirements of §170(f)(11)(C).
 
 ### What Our Appraisals Include
 

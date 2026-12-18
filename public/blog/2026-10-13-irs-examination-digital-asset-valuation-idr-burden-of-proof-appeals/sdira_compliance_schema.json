@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-10-13-irs-examination-digital-asset-valuation-idr-burden-of-proof-appeals"
       },
-      "image": "https://qdav.mba/blog/2026-10-13-irs-examination-digital-asset-valuation-idr-burden-of-proof-appeals/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-10-13-irs-examination-digital-asset-valuation-idr-burden-of-proof-appeals/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "IRS examination of a digital asset valuation",
@@ -72,7 +72,7 @@
           "name": "What does the IRS ask for in a digital asset valuation examination?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Ordinarily: the full appraisal report with exhibits; the appraiser's qualifications in that asset class; the engagement letter and scope of work; the workfile, including comparable data and on-chain evidence; wallet and exchange records establishing ownership and completeness of inventory; the valuation effective date and the reason for it; records of any restrictions or discounts applied; and the report's certifications and statements of independence. Examiners have also used an examination attachment requesting a historical list of every platform, wallet, and service the taxpayer used."
+            "text": "Ordinarily: the full appraisal report with exhibits; the appraiser's qualifications in that asset class; the engagement letter and scope of work; the appraiser's workfile, including comparable data and on-chain evidence; wallet and exchange records establishing ownership and completeness of inventory; the valuation effective date and the reason for it; records of any restrictions or discounts applied; and the report's certifications and statements of independence. Examiners have also used an examination attachment requesting a historical list of every platform, wallet, and service used by the taxpayer."
           }
         },
         {
@@ -80,20 +80,20 @@
           "name": "Who has the burden of proof in a digital asset valuation dispute?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The taxpayer ordinarily bears the burden of proving the Commissioner's determination incorrect in Tax Court. Under IRC section 7491(a) the burden shifts to the Secretary on any factual issue for which the taxpayer introduces credible evidence — but only if the taxpayer has complied with the substantiation requirements and has maintained all required records and cooperated with reasonable requests for witnesses, information, documents, meetings, and interviews. That cooperation condition is where the shift most often fails."
+            "text": "The taxpayer ordinarily bears the burden of proving the Commissioner's determination incorrect in Tax Court. Under IRC section 7491(a), the burden shifts to the Secretary on any factual issue for which the taxpayer introduces credible evidence \u2014 but only if the taxpayer has complied with the substantiation requirements and has maintained all required records and cooperated with reasonable requests for witnesses, information, documents, meetings, and interviews. That cooperation condition is where the shift most often fails."
           }
         },
         {
           "@type": "Question",
-          "name": "What is the significance of IRC section 7491(c) for digital asset penalties?",
+          "name": "What is the significance of section 7491(c)?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Section 7491(c) provides that for an individual, the Secretary bears the burden of production in any court proceeding with respect to liability for any penalty, addition to tax, or additional amount imposed by the Code. It requires the government to come forward with evidence supporting the penalty, independently of the burden on the underlying value. A taxpayer who cannot earn the 7491(a) shift may still defeat a penalty on 7491(c) grounds."
+            "text": "Section 7491(c) provides that for an individual, the Secretary bears the burden of production in any court proceeding with respect to liability for any penalty, addition to tax, or additional amount imposed by the Code. It requires the government to come forward with evidence supporting the penalty, independently of the burden on the underlying value. A taxpayer who cannot earn the section 7491(a) shift may still defeat a penalty on section 7491(c) grounds."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I obtain a qualified appraisal after the audit has already begun?",
+          "name": "Can I obtain an appraisal after the audit has already begun?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "You can, and the analysis may be sound, but the report occupies a different category. For a charitable contribution, a Qualified Appraisal must be signed and dated no earlier than sixty days before the contribution and no later than the due date, including extensions, of the return, and must be received by the donor before that date. A valuation prepared once the examination is underway is litigation support: admissible as expert opinion, perhaps, but not the contemporaneous Qualified Appraisal the substantiation regime contemplates."
@@ -101,7 +101,7 @@
         },
         {
           "@type": "Question",
-          "name": "What happens after the thirty-day letter if the taxpayer and the IRS cannot agree?",
+          "name": "What happens after the thirty-day letter if we cannot agree?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The taxpayer may request a conference with the examiner's supervisor, request review by the Independent Office of Appeals, or take no action and await a notice of deficiency. A protest must state the proposed changes, the facts, the law and authority, the argument, and the relief sought, signed under penalties of perjury. Because Appeals generally will not develop a valuation argument never presented to the examining function, the appraisal and its supporting data should be in the record before the case leaves examination."
@@ -120,7 +120,7 @@
           "name": "How long can the IRS challenge a digital asset valuation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Generally three years from the filing of the return under section 6501(a). The period extends to six years where omissions exceed twenty-five percent of the gross income, gross estate, or total gifts stated in the return, under sections 6501(e)(1) and 6501(e)(2). It is unlimited for a false or fraudulent return, a failure to file, or — under section 6501(c)(9) — a gift of property required to be shown on a gift tax return that is not shown, unless the item is adequately disclosed. Adequate disclosure requires a description of the valuation method, the data relied upon, the restrictions considered, and any discounts claimed."
+            "text": "Generally three years from the filing of the return under section 6501(a). The period extends to six years where omissions exceed twenty-five percent of the gross income, gross estate, or total gifts stated in the return, under sections 6501(e)(1) and 6501(e)(2). It is unlimited in the case of a false or fraudulent return, a failure to file, or \u2014 under section 6501(c)(9) \u2014 a gift of property required to be shown on a gift tax return that is not shown, unless the item is adequately disclosed. Adequate disclosure for this purpose requires a description of the valuation method, the data relied upon, the restrictions considered, and any discounts claimed."
           }
         }
       ]
@@ -180,7 +180,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation, developed and reported under USPAP Standards 9 and 10 — the business and intangible asset appraisal standards. Serving HNW individuals, estate attorneys, CPAs, tax controversy counsel, personal representatives, executors, trust officers, trustees, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support, delivers full Appraisal Reports under Standards Rule 10-2(a) wherever a filing obligation introduces intended users beyond the client, applies the three recognized approaches, analyzes restrictions, control, and marketability under Standards Rule 9-4, verifies holdings without custody of private keys, retains contemporaneous market and on-chain evidence in the workfile, and carries a signed certification under Standards Rule 10-3. Reporting packages are prepared for examination response and audit defense, including Form 4564 Information Document Request responses, completeness and wallet-by-wallet inventory reconciliation, valuation-method and discount disclosure support, and expert-report preparation under T.C. Rule 143(f), as well as Form 706 and Form 8971 Schedule A estate valuation, Form 709 gift tax valuation, Form 8283 Section B contribution appraisal, SDIRA annual value attestation and Form 5498 fair market value support, prohibited transaction amount-involved analysis, Form 1099-DA basis reconciliation, Form 8949 support, Form 1040, and litigation support.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation, developed and reported under USPAP Standards 9 and 10 \u2014 the business and intangible asset appraisal standards. Serving HNW individuals, estate attorneys, CPAs, tax controversy counsel, personal representatives, executors, trust officers, trustees, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support, delivers full Appraisal Reports under Standards Rule 10-2(a) wherever a filing obligation introduces intended users beyond the client, applies the three recognized approaches, analyzes restrictions, control, and marketability under Standards Rule 9-4, verifies holdings without custody of private keys, retains contemporaneous market and on-chain evidence in the workfile, and carries a signed certification under Standards Rule 10-3. Reporting packages are prepared for examination response and audit defense, including Form 4564 Information Document Request responses, completeness and wallet-by-wallet inventory reconciliation, valuation-method and discount disclosure support, and expert-report preparation under T.C. Rule 143(f), as well as Form 706 and Form 8971 Schedule A estate valuation, Form 709 gift tax valuation, Form 8283 Section B contribution appraisal, SDIRA annual value attestation and Form 5498 fair market value support, prohibited transaction amount-involved analysis, Form 1099-DA basis reconciliation, Form 8949 support, Form 1040, and litigation support.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

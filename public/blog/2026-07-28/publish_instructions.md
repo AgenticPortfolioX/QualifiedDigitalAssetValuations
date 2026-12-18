@@ -10,7 +10,7 @@
 | File | Source Path |
 |------|-------------|
 | `final.md` (blog post) | `blog_final/final.md` |
-| `feature_image.png` | `blog_images/feature_image.png` |
+| `feature_image.webp` | `blog_images/feature_image.webp` |
 | `sdira_compliance_schema.json` | `sdira_compliance_schema/sdira_compliance_schema.json` |
 | `publish_instructions.md` | `publish_instructions/publish_instructions.md` |
 
@@ -35,7 +35,7 @@
 ## Deployment Notes
 
 1. Copy `final.md` to the blog CMS as a new post
-2. Upload `feature_image.png` as the featured image (1280x720px recommended)
+2. Upload `feature_image.webp` as the featured image (1280x720px recommended)
 3. Deploy `sdira_compliance_schema.json` to the page's `<head>` as JSON-LD
 4. Set publish date to 2026-07-28
 5. **Post-publication:** Submit new URL to Google Search Console for indexing

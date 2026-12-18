@@ -28,9 +28,9 @@ Section 2702 applies when a grantor transfers property to a trust, retains an in
 
 A qualified annuity interest, under Section 2702(b)(1), is the right to receive fixed amounts payable not less frequently than annually. Treas. Reg. Section 25.2702-3 converts that sentence into conditions the document must satisfy. The annuity must be an irrevocable right to a fixed amount, payable at least annually. It may be stated as a dollar amount, or as a fixed fraction or percentage of the initial fair market value of the property transferred, "as finally determined for federal tax purposes." Each year's payment may exceed the prior year's by no more than 20 percent, and no payment may be satisfied with a note, another debt instrument, or an option. Additional contributions are prohibited outright. The interest must function exclusively as a qualified interest from creation, and no one other than the grantor may receive a distribution during the term.
 
-The zeroed-out GRAT uses these rules to their limit. The annuity is set so its present value equals the value contributed, leaving a taxable gift of approximately nothing. The Tax Court upheld the design in *Walton v. Commissioner*, 115 T.C. 589 (2000), and the Service acquiesced. Most drafters leave a small positive gift rather than an exact zero, to avoid an argument about substance, and file a Form 709 reporting it.
+The zeroed-out GRAT uses these rules to their limit. The annuity is set so its present value equals the value contributed, leaving a taxable gift of approximately nothing. The Tax Court upheld the design in *Walton v. Commissioner*, 115 T.C. 589 (2000), and the Service acquiesced. Most drafters leave a small positive gift rather than an exact zero, to avoid an argument about substance, and file a [Form 709](https://www.irs.gov/forms-pubs/about-form-709) reporting it.
 
-Three consequences matter for a digital asset holder.
+Three consequences matter for a [digital asset](https://www.irs.gov/filing/digital-assets) holder.
 
 A GRAT is a grantor trust for income tax purposes under Sections 671 through 679. The grantor pays the tax on trust income, including staking rewards and airdrops that land in the trust, and that payment is itself a further transfer to the remainder beneficiaries that consumes no exemption.
 
@@ -95,7 +95,7 @@ Two conditions attach to the funding itself. The appraiser must be independent: 
 
 ## Part Five: What a Funding-Date Digital Asset Appraisal Has to Contain
 
-A qualified appraisal of a digital asset is not a price print with a signature. Under USPAP Standards 9 and 10, the appraiser develops and reports an opinion of value with a defined subject, a defined date, a defined standard, and a stated basis for the conclusion. For a GRAT funding, the report must contain the following.
+A [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) of a digital asset is not a price print with a signature. Under [USPAP](https://appraisalfoundation.org/) Standards 9 and 10, the appraiser develops and reports an opinion of value with a defined subject, a defined date, a defined standard, and a stated basis for the conclusion. For a GRAT funding, the report must contain the following.
 
 **The identity of the property.** A digital asset is identified by its network and, for a token, its contract address, not by a ticker symbol, since two tokens can share one. The report states the network, the contract address, the units, and the custody venue holding them at transfer.
 
@@ -111,7 +111,7 @@ A qualified appraisal of a digital asset is not a price print with a signature. 
 
 **The conclusion, certification, and appraiser's qualifications.** The report states the value, the appraiser's certification and independence, and the appraiser's background, experience, education, and professional memberships, which Treas. Reg. Section 301.6501(c)-1(f)(3)(i) requires when an appraisal is submitted in lieu of the detailed method statement.
 
-One boundary matters for anyone who has handled charitable gifts: Form 8283 is a charitable substantiation form, it has no application to a transfer to a GRAT, and a client who has donated digital assets and recognizes the Section B routine should not expect the same paperwork.
+One boundary matters for anyone who has handled charitable gifts: [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) is a charitable substantiation form, it has no application to a transfer to a GRAT, and a client who has donated digital assets and recognizes the Section B routine should not expect the same paperwork.
 
 ## Part Six: Administering an Annuity Payable in Bitcoin
 

@@ -13,7 +13,7 @@
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Post body, including YAML frontmatter and H1 |
-| `blog_images/feature_image.png` | Featured image, 1280×720, 16:9 |
+| `blog_images/feature_image.webp` | Featured image, 1280×720, 16:9 |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | JSON-LD, inject in `<head>` |
 | `publish_instructions/publish_instructions.md` | This document |
 
@@ -25,9 +25,9 @@ Retain the H1 and the italic byline line as written. The `---` line beneath the 
 
 ## 3. Images
 
-- Featured image: `feature_image.png`, 1280×720, 16:9.
+- Featured image: `feature_image.webp`, 1280×720, 16:9.
 - Alt text: *An organized appraisal workfile on a dark desk beside a hardware wallet and stacked printed ledgers, representing the documentation intake behind a qualified digital asset appraisal.*
-- Set as the Open Graph and Twitter card image. The Article schema `image` property points to `https://qdav.mba/blog/2026-11-03-digital-asset-appraisal-intake-file-attorneys-cpas/feature_image.png`, so the file must live at that exact path.
+- Set as the Open Graph and Twitter card image. The Article schema `image` property points to `https://qdav.mba/blog/2026-11-03-digital-asset-appraisal-intake-file-attorneys-cpas/feature_image.webp`, so the file must live at that exact path.
 
 ## 4. Schema
 

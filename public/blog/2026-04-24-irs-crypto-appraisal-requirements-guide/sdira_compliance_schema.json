@@ -258,58 +258,18 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is a qualified appraisal for cryptocurrency?",
+          "name": "General Questions",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A qualified appraisal is a USPAP-compliant valuation performed by a qualified appraiser that meets IRS requirements under Treasury Regulation Section 1.170A-13(c)(3). For cryptocurrency and digital assets, a qualified appraisal is required when donating assets valued over $5,000 to charitable organizations and must be reported on IRS Form 8283 Section B."
+            "text": "#### Q: What is the cost of a qualified crypto appraisal? A: QDAV pricing depends on asset complexity and volume: - Simple crypto (Bitcoin/Ethereum): $300-$800 - Multiple wallets or altcoins: $500-$1,500 - NFT collections (single NFT): $500-$1,000 per NFT - NFT collections (group of 5+): $2,000-$5,000+ - Estate tax appraisals: Custom quote based on complexity - SDIRA annual appraisals: $250-$750 depending on holdings Contact QDAV at (248) 313-8955 or appraisals@qdav.mba for a specific quote tailored to your situation. --- #### Q: How long does a qualified appraisal take? A: Typical turnaround is 5-10 business days from engagement to final report. Expedited service (3-5 days) available for urgent donation deadlines. Key milestones: - Day 1-2: Data collection and verification - Day 3-7: Valuation analysis - Day 8-10: Report preparation and quality review Plan ahead! The appraisal must be received before filing your tax return, and you need time to complete Form 8283 with the charity. --- #### Q: Can I use my tax software's crypto valuation feature for Form 8283? A: No. Tax software (TurboTax, H&R Block, etc.) provides general guidance on reporting crypto donations but does not provide qualified appraisals. The IRS requires a qualified appraisal from an independent qualified appraiser with USPAP certification. Software-generated valuations will not satisfy Form 8283 requirements. --- #### Q: What if I already donated crypto without a qualified appraisal? A: If you filed Form 8283 without a qualified appraisal (when required), you may have exposed yourself to: - IRS audit selection (high probability) - Deduction disallowance if you cannot substantiate FMV - Penalties for valuation misstatement (20-40% of disallowed amount) - Interest on underpaid taxes Remedial action: Contact QDAV immediately. We can prepare a retroactive appraisal documenting the FMV at the donation date (though the IRS may still question why you didn't obtain the appraisal beforehand). Early action is critical. --- #### Q: Does QDAV work with CPAs and estate attorneys? A: Yes. QDAV regularly partners with tax professionals and estate planners. Benefits of working with QDAV through your tax professional: - Streamlined engagement process - Direct communication between appraiser and CPA about complex issues - Consistent documentation for IRS compliance - Audit defense support Referral program available for CPAs and attorneys. Contact QDAV for partnership details. ---"
           }
         },
         {
           "@type": "Question",
-          "name": "When do I need a crypto appraisal for IRS Form 8283?",
+          "name": "Technical Questions",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "You need a qualified appraisal for cryptocurrency or NFT donations when: (1) the combined fair market value of all noncash charitable contributions exceeds $5,000, (2) you are claiming a charitable deduction for digital assets, and (3) the donor organization requires Form 8283 Section B certification. This applies to Bitcoin, Ethereum, NFTs (including Bored Ape Yacht Club, CryptoPunks), and other digital assets."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What makes an appraiser qualified for digital assets?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A qualified appraiser for digital assets must meet three criteria under Treasury regulations: (1) hold appropriate USPAP certification and demonstrate specialized education in blockchain technology and digital asset valuation, (2) have regular performance of appraisals for which they receive compensation, and (3) possess knowledge of relevant market data for cryptocurrencies, NFTs, or specific digital asset classes. The appraiser must not be the donor or related to the donor."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How is fair market value determined for NFTs?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Fair market value for NFTs is determined by analyzing: (1) recent comparable sales of similar NFTs from the same collection, (2) rarity traits and rankings within the collection, (3) trading volume and liquidity metrics, (4) marketplace data from OpenSea, Blur, and other primary/secondary markets, and (5) the date and time of valuation. For illiquid NFTs with no recent sales, a discounted approach may be applied based on market conditions."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I use a crypto price tracker for my IRS appraisal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No, crypto price trackers like CoinMarketCap or CoinGecko do not provide IRS-qualified appraisals. The IRS requires a qualified appraisal performed by a qualified appraiser who meets Treasury Department standards. Price trackers provide general market information but do not meet the regulatory requirements for Form 8283, do not provide USPAP compliance documentation, and cannot withstand IRS audit scrutiny."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between Self Directed IRA crypto appraisal and charitable donation appraisal?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Self-Directed IRA crypto appraisals are required annually to report the value of crypto assets held in the IRA to the IRA custodian and IRS (Form 5498). Charitable donation appraisals are required when donating cryptocurrency to charity and claiming a tax deduction (IRS Form 8283). Both require USPAP-compliant valuations, but the reporting requirements, valuation dates, and regulatory frameworks differ significantly."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much does a cryptocurrency appraisal cost?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "QDAV charges based on the complexity and volume of assets being appraised. Simple Bitcoin/Ethereum appraisals typically range from $300-$800, while complex NFT collections with unique traits may cost $1,000-$3,000+. Estate tax appraisals involving multiple asset classes and beneficiaries command custom quotes. All appraisals include comprehensive documentation for IRS compliance. Contact QDAV at (248) 313-8955 for a specific quote."
+            "text": "#### Q: How do you verify wallet ownership for the appraisal? A: QDAV uses blockchain verification: - Bitcoin: Public key verification via block explorers (Blockchain.com, Blockchair) - Ethereum/NFTs: Contract address and token ID verification via Etherscan - Other blockchains: Corresponding block explorer verification The wallet address is public on the blockchain; we confirm that the address you control holds the assets at the valuation date. No private keys or wallet access required. --- #### Q: What if the cryptocurrency was acquired over multiple dates at different prices? A: For charitable donations, the acquisition cost basis is irrelevant. The IRS only cares about fair market value at the date of donation (for capital gain property, you avoid paying capital gains tax on the appreciation). Example: - You bought 1 Bitcoin for $10,000 in 2020 - You bought 1 Bitcoin for $30,000 in 2024 - You donate both on December 15, 2025, when BTC = $45,000 FMV for deduction: 2 BTC \u00d7 $45,000 = $90,000 (not your $40,000 cost basis) QDAV appraises the FMV at donation date, not your acquisition cost. --- #### Q: Can you appraise tokens that have no value (de-pegs, dead projects)? A: Yes. QDAV will assign a nominal or zero value to tokens with no market value, illiquidity, or defunct projects. This is important because: - You cannot claim a charitable deduction for assets with zero value - IRS may question why you donated worthless assets (potential waste of charity's resources) - Proper documentation protects you from IRS challenges QDAV appraisals document the lack of market value with supporting analysis, which is preferable to claiming an arbitrary high value and facing an IRS audit. --- #### Q: Do you provide digital signatures on appraisal reports? A: Yes. QDAV appraisal reports include: - Digital signature: Appraiser's electronic signature (legally binding) - USPAP certification: Statement of compliance with USPAP standards - QR code verification: Scan to verify appraiser credentials and report authenticity - PDF format: Professional, print-ready, and IRS-compliant For Form 8283 Section B, the appraisal summary (Part V) must be signed by the appraiser; QDAV provides this as part of the report. ---"
           }
         }
       ]

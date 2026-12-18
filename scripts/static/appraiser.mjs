@@ -1,12 +1,12 @@
 // /about-appraiser/ — the E-E-A-T authority page. Two jobs: prove the human
 // behind the signature, and hand the reader the sample deliverable.
 import { CFG, BASE } from './site.mjs';
-import { faqHtml, ctaBand } from './pages.mjs';
+import { faqHtml, ctaBand, ext } from './pages.mjs';
 
 const faq = [
   {
     q: 'What makes an appraiser &ldquo;qualified&rdquo; for a digital asset appraisal?',
-    a: `<p>Treas. Reg. § 1.170A-17 requires education and experience in valuing the property type, independence from the transaction, and a fee that does not depend on the value concluded. In practice that means USPAP personal property training, a working method for pricing blockchain assets, and no financial stake in the number.</p>`,
+    a: `<p>` + ext('https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17', 'Treas. Reg. § 1.170A-17') + ` requires education and experience in valuing the property type, independence from the transaction, and a fee that does not depend on the value concluded. In practice that means USPAP personal property training, a working method for pricing blockchain assets, and no financial stake in the number.</p>`,
   },
   {
     q: 'Do you cover all fifty states?',
@@ -49,7 +49,7 @@ export const aboutAppraiser = {
   <div class="cred-grid">
     <div class="cred"><strong>MBA, University of Michigan</strong><span>Graduate business training in finance, accounting, and valuation theory.</span></div>
     <div class="cred"><strong>CAMS &mdash; Certified Anti-Money Laundering Specialist</strong><span>ACAMS certification; source-of-funds and transaction-pattern literacy that a valuation of private holdings depends on.</span></div>
-    <div class="cred"><strong>15-Hour Personal Property USPAP</strong><span>The Appraisal Foundation&rsquo;s personal property standards course, the training behind Standards 7 and 8 compliance.</span></div>
+    <div class="cred"><strong>15-Hour Personal Property USPAP</strong><span>The ` + ext('https://appraisalfoundation.org/', 'Appraisal Foundation') + `&rsquo;s personal property standards course, the training behind Standards 7 and 8 compliance.</span></div>
     <div class="cred"><strong>Certified Cryptocurrency Auditor</strong><span>Ledger forensics: custody verification, transaction tracing, and balance reconstruction at a bounded block height.</span></div>
     <div class="cred"><strong>IRS Qualified Appraiser</strong><span>Engaged as the qualified appraiser for Form 8283 Section B and Form 706/709 matters, in all fifty states.</span></div>
     <div class="cred"><strong>Practice discipline</strong><span>Valuations only. No trading, no custody, no referral fees, no return preparation, no contingent fees.</span></div>
@@ -60,7 +60,7 @@ export const aboutAppraiser = {
   <p>The USPAP training supplies the discipline — scope of work, approach selection, disclosure of assumptions, workfile retention. The audit and AML background supplies the evidence handling: what to verify, what to distrust, and how to document a reconstruction when records are incomplete. The valuation training supplies the part that is hardest to fake, which is knowing when a number is not supported by its own evidence.</p>
 
   <h2>Coverage</h2>
-  <p>Engagements are accepted in all fifty states. Records move electronically and verification runs against public ledger data, so distance changes nothing about the evidence. Reports are delivered as signed PDFs with a register number, and the underlying workfile is retained under the USPAP Record Keeping Rule.</p>
+  <p>Engagements are accepted in all fifty states. Records move electronically and verification runs against public ledger data, so distance changes nothing about the evidence. Reports are delivered as signed PDFs with a register number, and the underlying workfile is retained under the ` + ext('https://appraisalfoundation.org/', 'USPAP Record Keeping Rule') + `.</p>
 
   <h2>The method, in brief</h2>
   <ol>

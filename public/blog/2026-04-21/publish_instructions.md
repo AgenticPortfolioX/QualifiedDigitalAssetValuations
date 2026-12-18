@@ -58,7 +58,7 @@ Inheriting crypto? Here's what the IRS requires for estate tax valuation:
 Full guide: [LINK]
 
 ## Image
-- **Feature Image:** `feature_image.png` (1280x720)
+- **Feature Image:** `feature_image.webp` (1280x720)
 - **Alt Text:** Professional digital asset estate tax valuation — Form 706, step-up basis, and IRS qualified appraisal requirements for cryptocurrency inheritance
 
 ## Internal Linking Opportunities

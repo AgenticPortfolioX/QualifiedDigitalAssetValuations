@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation"
       },
-      "image": "https://qdav.mba/blog/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Required minimum distributions from self-directed IRAs holding digital assets",
@@ -85,7 +85,7 @@
           "name": "What happens if the December 31 value was wrong?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the balance was understated, the requirement was too low, and the shortfall carries a 25 percent excise tax under IRC Section 4974, reduced to 10 percent if a corrective distribution is taken and a return filed within the correction window. If the balance was overstated, the holder took more than required, paid income tax on the excess, and receives no credit in any future year."
+            "text": "If the balance was understated, the requirement was too low, and the shortfall carries a 25 percent excise tax, reduced to 10 percent if a corrective distribution is taken and a return filed within the correction window. If the balance was overstated, the holder took more than required, paid income tax on the excess, and receives no credit in any future year."
           }
         },
         {
@@ -93,7 +93,7 @@
           "name": "Is a qualified appraisal required for an IRA's annual valuation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No statute requires an IRS Section 170 qualified appraisal for the value reported on Form 5498. Where the number becomes taxable income, as in an in-kind distribution or a Roth conversion, or where the position is restricted, illiquid, or likely to be examined, appraisal-grade support is the defensible position."
+            "text": "No statute requires an IRS Section 170 qualified appraisal for the value reported on Form 5498. Where the number becomes taxable income \u2014 an in-kind distribution or a Roth conversion \u2014 or where the position is restricted, illiquid, or likely to be examined, appraisal-grade support is the defensible position."
           }
         },
         {

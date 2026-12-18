@@ -24,11 +24,11 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
-      "image": "https://qdav.mba/assets/images/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/feature_image.png",
+      "image": "https://qdav.mba/assets/images/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Michigan Probate Inventory for Digital Assets",
-        "description": "A statutory guide to the Michigan probate inventory for estates holding digital assets: the personal representative's 91-day duty under MCL 700.3706(1) to prepare an inventory listing property with reasonable detail at fair market value as of the date of death; the requirement to serve presumptive distributees and interested persons under MCL 700.3706(2); SCAO form PC 577 mechanics for describing cryptocurrency and NFT positions; MCL 700.3707's authorization of a qualified and disinterested appraiser for property whose value is subject to reasonable doubt; the meaning of qualified (including IRC §170(f)(11)(E) and 26 CFR §1.170A-17 requirements and USPAP compliance) and disinterested (fixed-fee, no contingent interest); MCL 700.3708 supplemental inventory duties when new wallets are discovered; probate inventory fee computation under MCR 5.307(A); fiduciary surcharge exposure under MCL 700.3703(5); the Michigan Fiduciary Access to Digital Assets Act (MCL 700.1001–700.1018); the 2026 federal estate tax context (permanent $15,000,000 exemption under the One Big Beautiful Bill Act, no Michigan state estate tax, IRC §1014 step-up in basis for inherited digital assets); and a fiduciary's checklist for engaging a qualified digital asset appraiser."
+        "description": "A statutory guide to the Michigan probate inventory for estates holding digital assets: the personal representative's 91-day duty under MCL 700.3706(1) to prepare an inventory listing property with reasonable detail at fair market value as of the date of death; the requirement to serve presumptive distributees and interested persons under MCL 700.3706(2); SCAO form PC 577 mechanics for describing cryptocurrency and NFT positions; MCL 700.3707's authorization of a qualified and disinterested appraiser for property whose value is subject to reasonable doubt; the meaning of qualified (including IRC \u00a7170(f)(11)(E) and 26 CFR \u00a71.170A-17 requirements and USPAP compliance) and disinterested (fixed-fee, no contingent interest); MCL 700.3708 supplemental inventory duties when new wallets are discovered; probate inventory fee computation under MCR 5.307(A); fiduciary surcharge exposure under MCL 700.3703(5); the Michigan Fiduciary Access to Digital Assets Act (MCL 700.1001\u2013700.1018); the 2026 federal estate tax context (permanent $15,000,000 exemption under the One Big Beautiful Bill Act, no Michigan state estate tax, IRC \u00a71014 step-up in basis for inherited digital assets); and a fiduciary's checklist for engaging a qualified digital asset appraiser."
       },
       "keywords": [
         "Michigan probate inventory digital assets",
@@ -54,7 +54,7 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "What is a Michigan probate inventory, and who must file it?",
+          "name": "1. What is a Michigan probate inventory, and who must file it?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "The statutory list of all property the decedent owned at death, with fair market values as of the date of death, prepared on SCAO form PC 577 by the personal representative under MCL 700.3706, served on interested persons and supporting the probate inventory fee."
@@ -62,15 +62,15 @@
         },
         {
           "@type": "Question",
-          "name": "When is the Michigan probate inventory due?",
+          "name": "2. When is the Michigan probate inventory due?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Within 91 days of the personal representative's appointment (Letters of Authority), unless the court orders otherwise — MCL 700.3706(1); MCR 5.307(A)."
+            "text": "Within 91 days of the personal representative's appointment (Letters of Authority), unless the court orders otherwise \u2014 MCL 700.3706(1); MCR 5.307(A)."
           }
         },
         {
           "@type": "Question",
-          "name": "Do digital assets have to be listed on the Michigan probate inventory?",
+          "name": "3. Do digital assets have to be listed on the Michigan probate inventory?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. Digital assets are personal property under EPIC's broad definition of property (MCL 700.1106(x)), and the inventory must list all property owned at death with reasonable detail. Cryptocurrency, NFTs, tokenized assets, and DeFi positions held by the decedent belong on the inventory."
@@ -78,31 +78,31 @@
         },
         {
           "@type": "Question",
-          "name": "How are cryptocurrencies valued for a Michigan probate inventory?",
+          "name": "4. How are cryptocurrencies valued for a Michigan probate inventory?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At fair market value as of the date of death. For liquid assets, this means an authoritative reference rate for the specific date; for illiquid assets, NFTs, and large positions, it requires professional analysis — comparable sales, liquidity and size adjustments, and documented methodology — which is why MCL 700.3707 authorizes a qualified and disinterested appraiser."
+            "text": "At fair market value as of the date of death. For liquid assets, this means an authoritative reference rate for the specific date; for illiquid assets, NFTs, and large positions, it requires professional analysis \u2014 comparable sales, liquidity and size adjustments, and documented methodology \u2014 which is why MCL 700.3707 authorizes a qualified and disinterested appraiser."
           }
         },
         {
           "@type": "Question",
-          "name": "When does MCL 700.3707 require a qualified appraiser?",
+          "name": "5. When does MCL 700.3707 require a qualified appraiser?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The statute authorizes a qualified and disinterested appraiser for property the value of which may be subject to reasonable doubt. Digital assets — especially NFTs, thinly traded tokens, DeFi positions, and large holdings — almost always meet that test, and the fiduciary duty of care under MCL 700.3703 makes the appraisal the prudent course."
+            "text": "The statute authorizes a qualified and disinterested appraiser for property \"the value of which may be subject to reasonable doubt.\" Digital assets \u2014 especially NFTs, thinly traded tokens, DeFi positions, and large holdings \u2014 almost always meet that test, and the fiduciary duty of care under MCL 700.3703 makes the appraisal the prudent course."
           }
         },
         {
           "@type": "Question",
-          "name": "What does qualified and disinterested appraiser mean under Michigan law?",
+          "name": "6. What does \"qualified and disinterested appraiser\" mean under Michigan law?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Qualified means verifiable competence in valuing the specific property — for digital assets, demonstrated blockchain and valuation expertise, and IRS-qualified status where federal filings are involved. Disinterested means no financial or personal interest in the outcome and no contingent fee."
+            "text": "\"Qualified\" means verifiable competence in valuing the specific property \u2014 for digital assets, demonstrated blockchain and valuation expertise, and IRS-qualified status where federal filings are involved. \"Disinterested\" means no financial or personal interest in the outcome and no contingent fee."
           }
         },
         {
           "@type": "Question",
-          "name": "What happens if new crypto wallets are discovered after the inventory is filed?",
+          "name": "7. What happens if new crypto wallets are discovered after the inventory is filed?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "MCL 700.3708 requires a supplementary inventory or appraisal showing the date-of-death market value of the newly discovered item or corrected value, with the appraiser or data relied upon, served on interested persons and filed with the court."
@@ -110,10 +110,42 @@
         },
         {
           "@type": "Question",
-          "name": "Can a personal representative be personally liable for an inaccurate inventory?",
+          "name": "8. Can a personal representative be personally liable for an inaccurate inventory?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Yes. Under MCL 700.3703(5), a personal representative is liable to interested persons for damage or loss from breach of fiduciary duty to the same extent as a trustee of an express trust. Omitted digital assets, indefensible valuations, and imprudent delay can support surcharge."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "9. Does Michigan have a state estate tax?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Michigan imposes no state estate tax or inheritance tax for decedents dying after September 30, 1993; the only death tax a Michigan estate can face is federal."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "10. What is the 2026 federal estate tax exemption?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "$15,000,000 per individual, made permanent by the One Big Beautiful Bill Act (July 2025), with inflation adjustments beginning in 2027. Form 706 is required when the gross estate exceeds that amount or when portability is elected."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "11. Do beneficiaries get a step-up in basis on inherited crypto?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Under IRC \u00a71014, inherited digital assets take a basis equal to fair market value as of the date of death. The step-up is only as good as the documentation \u2014 a qualified appraisal at the date-of-death value preserves it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "12. How does the Michigan Fiduciary Access to Digital Assets Act help?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Michigan UFADAA (MCL 700.1001\u2013700.1018) gives personal representatives statutory tools to access the decedent's digital accounts and records \u2014 the discovery layer that makes a complete inventory possible. The qualified appraisal is the valuation layer."
           }
         }
       ]
@@ -172,7 +204,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that satisfy IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 — including appraiser qualifications, USPAP-compliant methodology, and defensible data for Michigan probate inventories (MCL 700.3706–700.3708), estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that satisfy IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 \u2014 including appraiser qualifications, USPAP-compliant methodology, and defensible data for Michigan probate inventories (MCL 700.3706\u2013700.3708), estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"
@@ -206,7 +238,7 @@
             "@type": "Offer",
             "itemOffered": {
               "@type": "Service",
-              "name": "Michigan Probate Inventory Digital Asset Valuation (MCL 700.3706–700.3708)"
+              "name": "Michigan Probate Inventory Digital Asset Valuation (MCL 700.3706\u2013700.3708)"
             }
           },
           {

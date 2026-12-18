@@ -5,14 +5,14 @@ author: "Qualified Digital Asset Valuations (QDAV)"
 category: "Estate & Tax Planning"
 tags: ["IRS Section 170", "crypto donation", "qualified appraisal", "charitable contribution", "digital asset", "Form 8283", "NFT donation", "USPAP", "fair market value", "CCA 202302012"]
 meta_description: "The IRS requires a qualified appraisal for all cryptocurrency and NFT charitable donations exceeding $5,000. Learn what Section 170 demands, how to file Form 8283, and why exchange prices will not protect your deduction."
-featured_image: "feature_image.png"
+featured_image: "feature_image.webp"
 ---
 
 # IRS Section 170 and Digital Asset Donations: Why Every Crypto Gift Over $5,000 Requires a Qualified Appraisal
 
-**If you have donated cryptocurrency, NFTs, or any digital asset to a qualified charity and claimed — or plan to claim — a deduction exceeding $5,000, the Internal Revenue Service requires a qualified appraisal. This is not a suggestion. It is a statutory requirement under IRC Section 170(f)(11)(C), and the IRS has confirmed through formal Chief Counsel Advice that the price listed on a cryptocurrency exchange does not satisfy this obligation. Failing to obtain a qualified appraisal will, in most cases, result in the complete denial of your charitable contribution deduction.**
+**If you have donated cryptocurrency, NFTs, or any [digital asset](https://www.irs.gov/filing/digital-assets) to a qualified charity and claimed — or plan to claim — a deduction exceeding $5,000, the Internal Revenue Service requires a [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17). This is not a suggestion. It is a statutory requirement under [IRC Section 170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170)(C), and the IRS has confirmed through formal Chief Counsel Advice that the price listed on a cryptocurrency exchange does not satisfy this obligation. Failing to obtain a qualified appraisal will, in most cases, result in the complete denial of your charitable contribution deduction.**
 
-This guide explains exactly what Section 170 requires for digital asset donations, how the IRS treats cryptocurrency compared to other property types, what constitutes a "qualified appraisal" and a "qualified appraiser," and how to navigate the Form 8283 filing process without exposing yourself to audit risk.
+This guide explains exactly what Section 170 requires for digital asset donations, how the IRS treats cryptocurrency compared to other property types, what constitutes a "qualified appraisal" and a "qualified appraiser," and how to navigate the [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) filing process without exposing yourself to audit risk.
 
 ---
 
@@ -263,7 +263,7 @@ If your total claimed deduction for all noncash charitable contributions in a ta
 
 ### What makes an appraiser "qualified" for digital assets?
 
-A qualified appraiser for digital assets must hold professional valuation credentials, demonstrate specific education and experience in valuing the type of digital asset being donated, and produce an appraisal that meets USPAP standards and IRS requirements under Regs. Sec. 1.170A-17. The appraiser cannot be the donor, the donee, or a party to the original acquisition.
+A qualified appraiser for digital assets must hold professional valuation credentials, demonstrate specific education and experience in valuing the type of digital asset being donated, and produce an appraisal that meets [USPAP](https://appraisalfoundation.org/) standards and IRS requirements under Regs. Sec. 1.170A-17. The appraiser cannot be the donor, the donee, or a party to the original acquisition.
 
 ### How long does the appraisal process take?
 

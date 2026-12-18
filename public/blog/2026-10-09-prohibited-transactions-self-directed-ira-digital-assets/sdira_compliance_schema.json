@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-10-09-prohibited-transactions-self-directed-ira-digital-assets"
       },
-      "image": "https://qdav.mba/blog/2026-10-09-prohibited-transactions-self-directed-ira-digital-assets/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-10-09-prohibited-transactions-self-directed-ira-digital-assets/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Prohibited transactions and UBTI in a digital asset self-directed IRA",
@@ -62,7 +62,7 @@
           "name": "What is a prohibited transaction in a self-directed IRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A prohibited transaction is any of the dealings between a retirement account and a disqualified person that section 4975(c)(1) forbids — a sale, exchange, or lease of property; a loan or extension of credit; the furnishing of goods, services, or facilities; a transfer to or use for the benefit of a disqualified person of the account's income or assets; a fiduciary's dealing with plan assets in his own interest; or a fiduciary's receipt of consideration from a party dealing with the account."
+            "text": "A prohibited transaction is any of the dealings between a retirement account and a disqualified person that section 4975(c)(1) forbids \u2014 a sale, exchange, or lease of property; a loan or extension of credit; the furnishing of goods, services, or facilities; a transfer to or use for the benefit of a disqualified person of the account's income or assets; a fiduciary's dealing with plan assets in his own interest; or a fiduciary's receipt of consideration from a party dealing with the account."
           }
         },
         {
@@ -86,7 +86,7 @@
           "name": "What is the penalty for a prohibited transaction in an IRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A disqualified person pays an initial excise tax of 15 percent of the amount involved for each year, or part of a year, in the taxable period, and an additional tax of 100 percent of the amount involved if the transaction is not corrected within that period. The tax is reported on Form 5330. For an IRA, the excise tax is often the smaller consequence."
+            "text": "A disqualified person pays an initial excise tax of 15 percent of the amount involved for each year (or part of a year) in the taxable period, and an additional tax of 100 percent of the amount involved if the transaction is not corrected within that period. The tax is reported on Form 5330. For an IRA, the excise tax is often the smaller consequence."
           }
         },
         {
@@ -118,7 +118,7 @@
           "name": "Do I need a qualified appraisal for a self-directed IRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For complex or non-marketable digital assets, yes. A neutral, independent valuation is expected, and a USPAP-compliant qualified appraisal is the work product that satisfies it. The owner generally may not simply assign a value to an asset the value of which affects the owner's own tax outcome, and the custodian has no independent way to price it. A defensible appraisal also supports the amount involved in any prohibited-transaction analysis, the deemed-distribution value on disqualification, and the value used for a Roth conversion or in-kind distribution."
+            "text": "For complex or non-marketable digital assets, yes \u2014 a neutral, independent valuation is expected, and a USPAP-compliant qualified appraisal is the work product that satisfies it. The owner generally may not simply assign a value to an asset the value of which affects the owner's own tax outcome, and the custodian has no independent way to price it. A defensible appraisal is also the evidence that supports the amount involved in any prohibited-transaction analysis, the deemed-distribution value on disqualification, and the value used for a Roth conversion or in-kind distribution."
           }
         }
       ]
@@ -178,7 +178,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation, developed and reported under USPAP Standards 9 and 10 — the business and intangible asset appraisal standards. Serving HNW individuals, estate attorneys, CPAs, personal representatives, executors, trust officers, trustees, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support, delivers full Appraisal Reports under Standards Rule 10-2(a) wherever a filing obligation introduces intended users beyond the client, applies the three recognized approaches, analyzes restrictions, control, and marketability under Standards Rule 9-4, verifies holdings without custody of private keys, retains contemporaneous market and on-chain evidence in the workfile, and carries a signed certification under Standards Rule 10-3. Reporting packages are prepared for SDIRA annual value attestation and Form 5498 fair market value support, prohibited transaction amount-involved analysis, deemed-distribution and disqualification documentation, Roth conversion and in-kind distribution valuation, required minimum distribution support, Form 706 estate tax filings (including the Schedule F estate tax value carried to Form 8971 Schedule A), fiduciary inventory, Form 8971 and Schedule A basis reporting under IRC section 6035, Form 1099-DA basis reconciliation, Form 8949 support, Form 8283 Section B, Form 709, Form 1040, and audit and litigation support.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation, developed and reported under USPAP Standards 9 and 10 \u2014 the business and intangible asset appraisal standards. Serving HNW individuals, estate attorneys, CPAs, personal representatives, executors, trust officers, trustees, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support, delivers full Appraisal Reports under Standards Rule 10-2(a) wherever a filing obligation introduces intended users beyond the client, applies the three recognized approaches, analyzes restrictions, control, and marketability under Standards Rule 9-4, verifies holdings without custody of private keys, retains contemporaneous market and on-chain evidence in the workfile, and carries a signed certification under Standards Rule 10-3. Reporting packages are prepared for SDIRA annual value attestation and Form 5498 fair market value support, prohibited transaction amount-involved analysis, deemed-distribution and disqualification documentation, Roth conversion and in-kind distribution valuation, required minimum distribution support, Form 706 estate tax filings (including the Schedule F estate tax value carried to Form 8971 Schedule A), fiduciary inventory, Form 8971 and Schedule A basis reporting under IRC section 6035, Form 1099-DA basis reconciliation, Form 8949 support, Form 8283 Section B, Form 709, Form 1040, and audit and litigation support.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

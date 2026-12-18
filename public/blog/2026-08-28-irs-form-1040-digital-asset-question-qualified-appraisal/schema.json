@@ -5,7 +5,7 @@
       "@type": "Article",
       "@id": "https://qdav.mba/#article-2026-08-28",
       "headline": "The IRS Digital Asset Question on Form 1040: What It Asks, Who Must Answer, and When a Qualified Appraisal Becomes Necessary",
-      "description": "A compliance guide to the mandatory digital asset question on Form 1040 — the exact IRS wording, who must answer, the Yes/No decision rules, downstream reporting on Forms 8949, 709, 8283, and 706, recordkeeping standards, and the five situations where checking 'Yes' turns a checkbox into a Fair Market Value determination that requires a USPAP-compliant qualified appraisal.",
+      "description": "A compliance guide to the mandatory digital asset question on Form 1040 \u2014 the exact IRS wording, who must answer, the Yes/No decision rules, downstream reporting on Forms 8949, 709, 8283, and 706, recordkeeping standards, and the five situations where checking 'Yes' turns a checkbox into a Fair Market Value determination that requires a USPAP-compliant qualified appraisal.",
       "datePublished": "2026-08-28",
       "dateModified": "2026-08-28",
       "author": {
@@ -24,11 +24,11 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
-      "image": "https://qdav.mba/assets/images/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal/feature_image.png",
+      "image": "https://qdav.mba/assets/images/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "IRS Digital Asset Question on Form 1040",
-        "description": "A compliance guide to the mandatory IRS digital asset question on Form 1040 (and 1040-SR, 1040-NR, 1041, 1065, 1120, 1120-S, and Form 709): the exact statutory wording, the definition of digital asset under IRC Section 6045(g)(3), the Yes/No decision rules with IRS-sourced examples, downstream reporting obligations on Forms 8949, Schedule C, 709, 8283, 706, and 1041, recordkeeping standards, the 2026 enforcement context (T.D. 10000 broker rules, Form 1099-DA, real estate closing reporting, the Digital Assets Compliance Portal scam), the penalty structure under IRC Section 6662, and the five situations — gifts above the annual exclusion, charitable contributions over $5,000, estates requiring date-of-death value, lost-basis reconstruction, and 1099-DA mismatch defense — where a Yes answer creates a Fair Market Value determination that requires a USPAP-compliant qualified appraisal."
+        "description": "A compliance guide to the mandatory IRS digital asset question on Form 1040 (and 1040-SR, 1040-NR, 1041, 1065, 1120, 1120-S, and Form 709): the exact statutory wording, the definition of digital asset under IRC Section 6045(g)(3), the Yes/No decision rules with IRS-sourced examples, downstream reporting obligations on Forms 8949, Schedule C, 709, 8283, 706, and 1041, recordkeeping standards, the 2026 enforcement context (T.D. 10000 broker rules, Form 1099-DA, real estate closing reporting, the Digital Assets Compliance Portal scam), the penalty structure under IRC Section 6662, and the five situations \u2014 gifts above the annual exclusion, charitable contributions over $5,000, estates requiring date-of-death value, lost-basis reconstruction, and 1099-DA mismatch defense \u2014 where a Yes answer creates a Fair Market Value determination that requires a USPAP-compliant qualified appraisal."
       },
       "keywords": [
         "IRS digital asset question",
@@ -57,7 +57,7 @@
           "name": "What is the digital asset question on Form 1040?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It is a mandatory question at the top of Form 1040 (and 1040-SR, 1040-NR, 1041, 1065, 1120, 1120-S, and a version on Form 709) asking whether the taxpayer received or disposed of a digital asset or a financial interest in a digital asset during the tax year. Every taxpayer must check Yes or No, under penalties of perjury."
+            "text": "It is a mandatory question at the top of Form 1040 (and 1040-SR, 1040-NR, 1041, 1065, 1120, 1120-S, and a version on Form 709) asking whether the taxpayer received or disposed of a digital asset or a financial interest in a digital asset during the tax year. Every taxpayer must check \"Yes\" or \"No,\" under penalties of perjury."
           }
         },
         {
@@ -65,23 +65,23 @@
           "name": "Who has to answer the digital asset question?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Everyone who files a covered return, whether or not they own or transacted in digital assets. A taxpayer with no digital asset activity checks No. The question is mandatory for all filers, not just those with digital asset transactions."
+            "text": "Everyone who files a covered return, whether or not they own or transacted in digital assets. A taxpayer with no digital asset activity checks \"No.\" The question is mandatory for all filers, not just those with digital asset transactions."
           }
         },
         {
           "@type": "Question",
-          "name": "When should I check Yes on the digital asset question?",
+          "name": "When should I check \"Yes\" on the digital asset question?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check Yes if you sold, exchanged, or otherwise disposed of a digital asset; received digital assets as payment, reward, award, or from mining, staking, or a hard-fork airdrop; paid for goods or services with digital assets; paid a transaction fee with digital assets; gifted or donated digital assets; disposed of a digital-asset ETF; or engaged in stablecoin transactions."
+            "text": "Check \"Yes\" if you sold, exchanged, or otherwise disposed of a digital asset; received digital assets as payment, reward, award, or from mining, staking, or a hard-fork airdrop; paid for goods or services with digital assets; paid a transaction fee with digital assets; gifted or donated digital assets; disposed of a digital-asset ETF; or engaged in stablecoin transactions."
           }
         },
         {
           "@type": "Question",
-          "name": "When can I check No on the digital asset question?",
+          "name": "When can I check \"No\" on the digital asset question?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Check No if you did not own any digital assets, only held digital assets in a wallet or account without transacting, purchased digital assets with U.S. or other real currency without selling, or transferred digital assets between wallets or accounts you own or control — provided you did not pay a transaction fee with digital assets."
+            "text": "Check \"No\" if you did not own any digital assets, only held digital assets in a wallet or account without transacting, purchased digital assets with U.S. or other real currency without selling, or transferred digital assets between wallets or accounts you own or control \u2014 provided you did not pay a transaction fee with digital assets."
           }
         },
         {
@@ -97,7 +97,7 @@
           "name": "Do I need an appraisal to answer the digital asset question?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. The checkbox itself requires no valuation. An appraisal becomes necessary when the activity behind a Yes answer creates a valuation obligation: gifts above the annual exclusion, charitable contributions over $5,000, estates requiring date-of-death value, lost-basis reconstruction, and audit defense against challenged figures."
+            "text": "No. The checkbox itself requires no valuation. An appraisal becomes necessary when the activity behind a \"Yes\" answer creates a valuation obligation: gifts above the annual exclusion, charitable contributions over $5,000, estates requiring date-of-death value, lost-basis reconstruction, and audit defense against challenged figures."
           }
         },
         {
@@ -110,10 +110,26 @@
         },
         {
           "@type": "Question",
+          "name": "What records do I need for digital asset transactions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The IRS requires records documenting purchase, receipt, sale, exchange, or other disposition of digital assets, plus the fair market value in U.S. dollars of assets received as income or payment. Retain the type of asset, date and time, number of units, fair market value, and basis for each transaction \u2014 and keep donor basis documentation for gifts and date-of-death appraisals for inherited assets."
+          }
+        },
+        {
+          "@type": "Question",
           "name": "Do gifts of crypto require a qualified appraisal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not always, but the valuation must be supportable. Gifts above the $19,000 annual exclusion require a Form 709 filing reporting the date-of-gift fair market value. For assets with thin markets, a qualified appraisal provides the defensible value and also documents the donor's basis for the recipient — important because a recipient without basis documentation is treated as having zero basis."
+            "text": "Not always, but the valuation must be supportable. Gifts above the $19,000 annual exclusion require a Form 709 filing reporting the date-of-gift fair market value. For assets with thin markets, a qualified appraisal provides the defensible value and also documents the donor's basis for the recipient \u2014 important because a recipient without basis documentation is treated as having zero basis."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the penalty for donating crypto without a qualified appraisal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A charitable contribution deduction over $5,000 generally requires a qualified appraisal under IRC Section 170(f)(11), and over $500,000 requires the appraisal to be attached to the return. Without proper substantiation, the deduction can be denied, with accuracy-related penalties potentially applying to the underpayment."
           }
         }
       ]
@@ -172,7 +188,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving HNW individuals, estate attorneys, CPAs, SDIRA custodians, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that satisfy IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 — including appraiser qualifications, USPAP-compliant methodology, and defensible data for estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving HNW individuals, estate attorneys, CPAs, SDIRA custodians, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that satisfy IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 \u2014 including appraiser qualifications, USPAP-compliant methodology, and defensible data for estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

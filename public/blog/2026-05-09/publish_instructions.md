@@ -17,7 +17,7 @@
 - `sdira_compliance_schema.json` — Article + FAQ (5 Q&A) + LocalBusiness + Service schema
 
 ## Featured Image
-- `feature_image.png` — 1280x720 (16:9 landscape)
+- `feature_image.webp` — 1280x720 (16:9 landscape)
 
 ## Image Alt Text
 "Professional appraisal document and digital assets on blockchain network representing USPAP-compliant cryptocurrency valuation for IRS tax compliance"

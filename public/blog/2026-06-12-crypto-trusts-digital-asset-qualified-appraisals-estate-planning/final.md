@@ -9,7 +9,7 @@ author: "QDAV"
 
 *Published: June 12, 2026 | By Qualified Digital Asset Valuations (QDAV)*
 
-As significant cryptocurrency wealth has accumulated over the past decade, more high-net-worth individuals are turning to trust structures to manage, protect, and transfer their digital assets across generations. Whether funding an irrevocable trust with Bitcoin, designating a spouse as beneficiary of an NFT collection through a Spousal Lifetime Access Trust (SLAT), or administering a credit shelter trust containing Ethereum, one critical requirement consistently emerges: **the need for a qualified, USPAP-compliant appraisal of digital assets.**
+As significant cryptocurrency wealth has accumulated over the past decade, more high-net-worth individuals are turning to trust structures to manage, protect, and transfer their digital assets across generations. Whether funding an irrevocable trust with Bitcoin, designating a spouse as beneficiary of an NFT collection through a Spousal Lifetime Access Trust (SLAT), or administering a credit shelter trust containing Ethereum, one critical requirement consistently emerges: **the need for a qualified, [USPAP](https://appraisalfoundation.org/)-compliant appraisal of digital assets.**
 
 This guide examines when and why qualified appraisals are required for digital assets held in trust structures, the specific IRS and USPAP standards that apply, and how proper valuation supports both compliance and fiduciary duty throughout the trust lifecycle.
 
@@ -37,7 +37,7 @@ The most common trigger for a qualified appraisal in the trust context is the **
 
 ### Gift Tax Threshold and the Qualified Appraisal Mandate
 
-Under IRC §170(f)(11)(E)(i) and Treasury Regulation §1.170A-17, any non-cash gift exceeding $5,000 in value requires a qualified appraisal by a qualified appraiser. While Section 170 literally addresses charitable contributions, the qualified appraisal requirement echoes through the gift tax framework: when a donor transfers digital assets worth more than $5,000 to an irrevocable trust for the benefit of others, the transfer constitutes a gift subject to Form 709 filing requirements, and the value must be substantiated by a qualified appraisal.
+Under [IRC §170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170)(E)(i) and Treasury Regulation §1.170A-17, any non-cash gift exceeding $5,000 in value requires a qualified appraisal by a qualified appraiser. While Section 170 literally addresses charitable contributions, the qualified appraisal requirement echoes through the gift tax framework: when a donor transfers digital assets worth more than $5,000 to an irrevocable trust for the benefit of others, the transfer constitutes a gift subject to [Form 709](https://www.irs.gov/forms-pubs/about-form-709) filing requirements, and the value must be substantiated by a qualified appraisal.
 
 The annual gift tax exclusion for 2026 is $19,000 per donee. However, funding a trust often involves gifts that exceed this threshold — sometimes substantially. When a grantor transfers $500,000 in Bitcoin to an irrevocable trust, the value in excess of the annual exclusion consumes the grantor's lifetime gift and estate tax exemption (currently approximately $13.99 million per individual, though scheduled to sunset under TCJA provisions).
 
@@ -60,7 +60,7 @@ The **valuation date** for trust funding purposes is the date the digital assets
 
 ## Gift Tax (Form 709) and Trust Funding Appraisals
 
-When a grantor funds a trust with digital assets, Form 709 (United States Gift Tax Return) must be filed in the year of the transfer if the value exceeds the annual exclusion. For gifts of property other than cash, **Section B of Form 8283** (Noncash Charitable Contributions) provides the framework for substantiating value — and while Form 8283 is technically attached to the donor's income tax return for charitable gifts, the substantiation requirements for non-charitable gifts to trusts face similar scrutiny.
+When a grantor funds a trust with digital assets, Form 709 (United States Gift Tax Return) must be filed in the year of the transfer if the value exceeds the annual exclusion. For gifts of property other than cash, **Section B of [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283)** (Noncash Charitable Contributions) provides the framework for substantiating value — and while Form 8283 is technically attached to the donor's income tax return for charitable gifts, the substantiation requirements for non-charitable gifts to trusts face similar scrutiny.
 
 ### Adequate Disclosure Requirements
 
@@ -84,7 +84,7 @@ Some estate planners use a limited liability company (LLC) structure to hold dig
 
 ## Estate Tax (Form 706) and Step-Up in Basis for Trust-Held Crypto
 
-When the grantor of a trust dies, the digital assets held in certain trust structures become subject to estate tax reporting on Form 706 (United States Estate Tax Return).
+When the grantor of a trust dies, the digital assets held in certain trust structures become subject to estate tax reporting on [Form 706](https://www.irs.gov/forms-pubs/about-form-706) (United States Estate Tax Return).
 
 ### Revocable Living Trusts
 
@@ -96,7 +96,7 @@ For digital assets held in a revocable living trust (the most common trust struc
 
 ### The Step-Up in Basis
 
-Non-IRA digital assets held in a revocable trust at death receive a **step-up in basis** to the FMV on the date of death (or alternate valuation date, if elected under IRC §2032). This means the pre-death appreciation escapes capital gains tax entirely — a powerful benefit that makes proper date-of-death valuation essential.
+Non-IRA digital assets held in a revocable trust at death receive a **step-up in basis** to the FMV on the date of death (or alternate valuation date, if elected under [IRC §2032](https://www.law.cornell.edu/uscode/text/26/2032)). This means the pre-death appreciation escapes capital gains tax entirely — a powerful benefit that makes proper date-of-death valuation essential.
 
 **Example:** A grantor purchased Bitcoin at $30,000 per coin. At death, Bitcoin trades at $120,000 per coin. With a properly dated qualified appraisal establishing $120,000 FMV as the date-of-death value, the trust beneficiaries inherit the Bitcoin with a basis of $120,000 — eliminating tax on $90,000 of appreciation per coin.
 

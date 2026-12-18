@@ -21,6 +21,7 @@
     },
     {
       "@type": "FAQPage",
+      "@id": "https://qdav.mba/blog/2026-04-03/#faq",
       "mainEntity": [
         {
           "@type": "Question",

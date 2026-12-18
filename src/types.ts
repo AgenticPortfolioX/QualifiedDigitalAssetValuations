@@ -4,6 +4,7 @@ export interface BlogPost {
   excerpt: string;
   author: string;
   date: string;
+  category?: string;
   image: string | null;
   path: string;
   schema: string | null;

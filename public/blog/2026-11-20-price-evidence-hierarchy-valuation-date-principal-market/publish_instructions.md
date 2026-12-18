@@ -11,7 +11,7 @@
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Blog post body — `qdav.mba/#blog` |
-| `blog_images/feature_image.png` | Featured image, 1280×720 |
+| `blog_images/feature_image.webp` | Featured image, 1280×720 |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | `<head>` of the post page, single `<script type="application/ld+json">` block |
 
 ## 2. Rendering notes

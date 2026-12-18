@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-11-17-trustee-digital-asset-valuation-prudent-investor-rule-power-to-adjust"
       },
-      "image": "https://qdav.mba/blog/2026-11-17-trustee-digital-asset-valuation-prudent-investor-rule-power-to-adjust/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-11-17-trustee-digital-asset-valuation-prudent-investor-rule-power-to-adjust/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Fiduciary administration and valuation of digital assets held in trusts and estates",
@@ -76,7 +76,7 @@
           "name": "Can a trustee shift value between principal and income when a digital asset produces no income?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only if the conditions of MCL 555.504(1) are met: the fiduciary invests as a prudent investor, the instrument defines distributions by reference to income, and the fiduciary determines it cannot comply with the impartiality requirement after applying Section 103(1) and (2). Even then, the eight prohibitions in MCL 555.504(4) may foreclose the adjustment, notably in marital deduction trusts."
+            "text": "Only if the conditions of MCL 555.504(1) are met: the fiduciary invests as a prudent investor, the instrument defines distributions by reference to income, and the fiduciary determines it cannot comply with the impartiality requirement after applying Section 103(1) and (2). Even then, the eight prohibitions in MCL 555.504(4) may foreclose the adjustment \u2014 notably in marital deduction trusts."
           }
         },
         {
@@ -92,7 +92,7 @@
           "name": "How is a gain on the sale of trust-held cryptocurrency taxed?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Realized capital gain is generally allocated to principal under state law and excluded from distributable net income, so the trust bears the tax at compressed rates. A complex trust or estate may elect under IRC Section 663(b) to treat distributions within 65 days after year end as made on the last day of the year, but only to the extent of the greater of DNI or taxable income."
+            "text": "Realized capital gain is generally allocated to principal under state law and excluded from distributable net income, so the trust bears the tax at compressed trust rates. A complex trust or estate may elect under IRC Section 663(b) to treat distributions within 65 days after year end as made on the last day of the year, but only to the extent of the greater of DNI or taxable income."
           }
         },
         {

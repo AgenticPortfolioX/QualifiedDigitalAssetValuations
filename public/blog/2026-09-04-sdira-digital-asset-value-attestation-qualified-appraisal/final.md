@@ -13,11 +13,11 @@ author: "QDAV"
 
 ## Introduction: The Email Every SDIRA Holder Dreads
 
-It arrives every year, usually between October and December. Your self-directed IRA custodian sends a notice that the account holds assets without a published market price, and the custodian needs a **fair market value** as of December 31 to file **Form 5498** with the IRS. The message includes a one-page attestation form, a signature block, and a deadline measured in weeks.
+It arrives every year, usually between October and December. Your self-directed IRA custodian sends a notice that the account holds assets without a published market price, and the custodian needs a **fair market value** as of December 31 to file **[Form 5498](https://www.irs.gov/forms-pubs/about-form-5498)** with the IRS. The message includes a one-page attestation form, a signature block, and a deadline measured in weeks.
 
-For the holder whose account contains Bitcoin or Ethereum, responding is usually straightforward: pull the exchange price at year-end, attach a statement, sign, and file. But for the growing number of holders whose retirement accounts contain NFTs, DeFi positions, staked tokens, private-sale allocations, or thinly traded digital assets, that form is the beginning of a harder question: *What is this actually worth — and who is legally allowed to answer?*
+For the holder whose account contains Bitcoin or Ethereum, responding is usually straightforward: pull the exchange price at year-end, attach a statement, sign, and file. But for the growing number of holders whose retirement accounts contain NFTs, DeFi positions, staked tokens, private-sale allocations, or thinly traded [digital assets](https://www.irs.gov/filing/digital-assets), that form is the beginning of a harder question: *What is this actually worth — and who is legally allowed to answer?*
 
-This guide is written for SDIRA holders, the CPAs who serve them, and the attorneys who counsel them. It explains the mechanics of the annual value attestation, the regulatory framework around it, the difference between a reasonable estimate and a **qualified appraisal**, and when a USPAP-compliant appraisal is the only defensible answer.
+This guide is written for SDIRA holders, the CPAs who serve them, and the attorneys who counsel them. It explains the mechanics of the annual value attestation, the regulatory framework around it, the difference between a reasonable estimate and a **[qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17)**, and when a [USPAP](https://appraisalfoundation.org/)-compliant appraisal is the only defensible answer.
 
 ---
 
@@ -116,7 +116,7 @@ A digital asset appraiser who meets this profile — credentials, verifiable dig
 
 The prohibited-transaction rules of **IRC Section 4975** exist to prevent the IRA owner from using the retirement account for personal benefit. The owner may not sell, exchange, or lease property between the IRA and a disqualified person; lend money or extend credit; furnish goods or services; transfer IRA income or assets for personal benefit; or self-deal as a fiduciary.
 
-The consequence is severe. If an IRA owner engages in a prohibited transaction, the account **ceases to be an IRA as of the first day of that taxable year** and the entire balance is treated as distributed to the owner — fully taxable as ordinary income, plus the 10 percent early-distribution penalty if the owner is under age 59½. Section 4975 also imposes an excise tax on the disqualified person: 15 percent of the amount involved, rising to 100 percent if the transaction is not corrected within the taxable period.
+The consequence is severe. If an IRA owner engages in a [prohibited transaction](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-prohibited-transactions), the account **ceases to be an IRA as of the first day of that taxable year** and the entire balance is treated as distributed to the owner — fully taxable as ordinary income, plus the 10 percent early-distribution penalty if the owner is under age 59½. Section 4975 also imposes an excise tax on the disqualified person: 15 percent of the amount involved, rising to 100 percent if the transaction is not corrected within the taxable period.
 
 Digital assets have no prohibited-transaction rule of their own; IRS Notice 2014-21, which treats virtual currency as **property** for federal tax purposes, applies to retirement accounts as it does everywhere else. The traps arise from applying the general Section 4975 framework to a new asset class:
 

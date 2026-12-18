@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal"
       },
-      "image": "https://qdav.mba/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Charitable contribution of digital assets to a private foundation and the resulting appraisal obligations",
@@ -110,7 +110,7 @@
           "name": "Can the foundation's crypto stay in the family's wallet?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "That is where self-dealing exposure usually begins. Foundation assets held under keys a disqualified person controls, sold back to the donor, pledged for his obligations, or used by him are transactions between the foundation and a disqualified person under Section 4941, and the prohibition applies even where the terms favor the foundation. Independent custody or a multi-signature arrangement without disqualified-person control is the practical answer."
+            "text": "That is where self-dealing exposure usually begins. Foundation assets held under keys a disqualified person controls, sold back to the donor, pledged for his obligations, or used by him are transactions between the foundation and a disqualified person under Section 4941, and the prohibition applies even where the terms favor the foundation. Independent custody or a multi-signature arrangement without disqualified-person control is the practical answer. --- Qualified Digital Asset Valuations prepares USPAP Compliant appraisals of digital assets for charitable contribution, estate, gift, and retirement account purposes. A Qualified Appraisal under IRS Section 170 is a documentary product, and Defensible Data is the standard it is held to. Engagements in Wayne, Oakland, and Genesee counties and nationwide begin with a scope conversation about which transaction is actually being executed."
           }
         }
       ]

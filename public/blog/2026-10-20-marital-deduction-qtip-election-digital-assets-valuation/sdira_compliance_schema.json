@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-10-20-marital-deduction-qtip-election-digital-assets-valuation"
       },
-      "image": "https://qdav.mba/blog/2026-10-20-marital-deduction-qtip-election-digital-assets-valuation/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-10-20-marital-deduction-qtip-election-digital-assets-valuation/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "The marital deduction and QTIP elections for digital assets under IRC Section 2056",
@@ -60,76 +60,6 @@
         "$15,000,000 estate tax exclusion 2026",
         "Michigan Uniform Principal and Income Act digital assets",
         "Metro Detroit digital asset appraiser"
-      ]
-    },
-    {
-      "@type": "FAQPage",
-      "@id": "https://qdav.mba/#faq-2026-10-20",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Can cryptocurrency be held in a QTIP trust?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, provided the trust satisfies Section 2056(b)(7)(B)(ii): the surviving spouse must be entitled to all income from the property, payable annually or at more frequent intervals, and no person may hold a power to appoint any part of the property to anyone other than the spouse during the spouse's life. The asset class is not disqualified. The instrument has to do the work, which for most digital assets means an express power allowing the spouse to compel the trustee to make the property productive."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does bitcoin produce income for QTIP purposes?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "No. Bitcoin held passively generates no dividend, interest, or distribution, so a trust funded entirely with non-income-producing property delivers a right to receive nothing each year. Because Regulation Section 20.2056(b)-7(d)(2) tests the income interest under the principles of Regulation Section 20.2056(b)-5(f), the instrument should give the spouse a power to require the trustee to convert unproductive property into income-producing property."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a qualified appraisal to make a QTIP election?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Section 2056 does not use the phrase qualified appraisal, but Section 2056(b)(4) requires the value of the interest passing to the surviving spouse to be determined, and the deduction is examined against that determination. An appraisal developed and reported under USPAP Standards 9 and 10 is the form of evidence the Service expects. An exchange statement or a portfolio screenshot is not, however accurate the arithmetic."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the difference between a pecuniary and a fractional marital bequest?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "A pecuniary bequest fixes a dollar amount and is funded by satisfying an obligation. A fractional-share bequest allocates a stated fraction of the residue. Under Kenan v. Commissioner, 114 F.2d 217 (2d Cir. 1940), satisfying a pecuniary bequest with appreciated property is a realization event measured from the property's basis, which is why fractional-share formulas are preferred where the residue holds volatile digital assets."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can the estate elect the alternate valuation date if the marital deduction eliminates the tax?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Generally no. Section 2032 permits the alternate valuation election only where it decreases both the value of the gross estate and the amount of tax imposed by Section 2001. Where a full marital deduction under Section 2056 already reduces the estate tax to zero, the dual-decrease requirement is not satisfied even if the asset fell sharply during the six-month period."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Does portability still matter with a $15,000,000 exclusion?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Sections 2010(c)(4) and 2010(c)(5)(A) allow a surviving spouse to use the deceased spouse's unused exclusion only if the executor elects portability on a timely filed estate tax return. Combined with a QTIP election, portability preserves the first spouse's own exclusion for use at the survivor's death, when the QTIP property is included in that estate under Section 2044."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What happens to QTIP property when the surviving spouse dies?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Section 2044 includes the elected property in the surviving spouse's gross estate at its value on the survivor's death, which means the digital asset position is appraised a second time. Section 2207A gives the estate a right of recovery against the persons receiving the property for the estate tax attributable to the inclusion, unless the governing instrument directs otherwise."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What must a digital asset appraisal contain to support a marital deduction?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The valuation date and time, the interest appraised, the evidence of custody and control, the unit of account, the market selected and the reason for the selection, any restrictions, vesting, or encumbrances, whether the position produces income, the methodology and the approaches considered and rejected, and a signed certification with the appraiser's qualifications and independence. Each element maps to a specific requirement of Section 2056 or of USPAP Standards 9 and 10."
-          }
-        }
       ]
     },
     {

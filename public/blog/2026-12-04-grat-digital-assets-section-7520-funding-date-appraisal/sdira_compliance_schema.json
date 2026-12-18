@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/"
       },
-      "image": "https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Valuation of digital assets contributed to a grantor retained annuity trust",
@@ -85,7 +85,7 @@
           "name": "What happens if the IRS values the funding assets higher than reported?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "If the annuity is stated as a percentage of the initial value as finally determined for federal tax purposes, with the adjustment clause the regulation requires, the annuity rises with the revaluation and the gift stays near zero. If the annuity is a fixed dollar amount, the gift increases by the difference, and the Service may also argue that the retained interest was never qualified, the position IRS counsel took in Chief Counsel Advice 202152018, where the retained interest was valued at zero and the entire transfer became a gift."
+            "text": "If the annuity is stated as a percentage of the initial value as finally determined for federal tax purposes, with the adjustment clause the regulation requires, the annuity rises with the revaluation and the gift stays near zero. If the annuity is a fixed dollar amount, the gift increases by the difference, and the Service may also argue that the retained interest was never qualified \u2014 the position IRS counsel took in Chief Counsel Advice 202152018, where the retained interest was valued at zero and the entire transfer became a gift."
           }
         },
         {

@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-10-06-form-8971-digital-assets-executor-basis-reporting"
       },
-      "image": "https://qdav.mba/blog/2026-10-06-form-8971-digital-assets-executor-basis-reporting/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-10-06-form-8971-digital-assets-executor-basis-reporting/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Form 8971 and Schedule A for digital assets",
@@ -58,7 +58,7 @@
           "name": "Does Form 8971 apply to cryptocurrency and other digital assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, provided the estate is required to file a Form 706. Cryptocurrency, NFTs, and DeFi positions are included property — part of the gross estate — and they are not among the excepted-property categories in Treasury Regulation section 1.6035-1(f)(2). If the estate distributes them in kind, they must be valued and reported on each beneficiary's Schedule A; if the executor sells them before distribution, they become excepted property."
+            "text": "Yes, provided the estate is required to file a Form 706. Cryptocurrency, NFTs, and DeFi positions are included property \u2014 part of the gross estate \u2014 and they are not among the excepted-property categories in Treasury Regulation section 1.6035-1(f)(2). If the estate distributes them in kind, they must be valued and reported on each beneficiary's Schedule A; if the executor sells them before distribution, they become excepted property."
           }
         },
         {
@@ -66,7 +66,7 @@
           "name": "What value does the executor report for digital assets on Schedule A?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The estate tax value — the value as reported on the Form 706 until the property's final value is determined, and the final value after it is determined. For digital assets that value must be a defensible fair market value determined by a qualified appraisal at the applicable valuation date, not an exchange account balance or a portfolio screenshot."
+            "text": "The estate tax value \u2014 the value as reported on the Form 706 until the property's final value is determined, and the final value after it is determined. For digital assets that value must be a defensible fair market value determined by a qualified appraisal at the applicable valuation date, not an exchange account balance or a portfolio screenshot."
           }
         },
         {
@@ -95,7 +95,7 @@
         },
         {
           "@type": "Question",
-          "name": "Is the zero basis rule for inherited property still a concern?",
+          "name": "Is the \"zero basis\" rule still a concern?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Not for estates whose returns are filed after September 17, 2024. The final regulations under T.D. 9991 eliminated the zero-basis rule that appeared in the proposed regulations and removed the subsequent-transfer reporting requirement for all beneficiaries other than trustees. The live exposures are the section 6721 and 6722 penalties and the section 1014(f) ceiling."
@@ -106,7 +106,7 @@
           "name": "Do I need Form 8971 if my estate is under the estate tax exclusion?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Form 8971 is required only when the estate must file a Form 706. An estate below the $15,000,000 basic exclusion for 2026 — or one filing only to elect portability or for protection — has no section 6035 duty and no section 1014(f) ceiling. Its heirs still receive a stepped-up basis but must substantiate it from their own records, which is why a contemporaneous qualified appraisal remains valuable."
+            "text": "No. Form 8971 is required only when the estate must file a Form 706. An estate below the $15,000,000 basic exclusion for 2026 \u2014 or one filing only to elect portability or for protection \u2014 has no section 6035 duty and no section 1014(f) ceiling. Its heirs still receive a stepped-up basis but must substantiate it from their own records, which is why a contemporaneous qualified appraisal remains valuable."
           }
         },
         {
@@ -114,7 +114,7 @@
           "name": "Is an exchange statement or price tracker enough to value inherited crypto?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. An exchange statement or price screen is not a qualified appraisal. It carries no appraiser signature, no methodology, and no reconciliation across wallets, venues, and positions. Where the standard is fair market value — on a section 6035 filing, on a Form 706, and in any audit of the heir's basis — the defensible record is a USPAP-compliant qualified appraisal."
+            "text": "No. An exchange statement or price screen is not a qualified appraisal. It carries no appraiser signature, no methodology, and no reconciliation across wallets, venues, and positions. Where the standard is fair market value \u2014 on a section 6035 filing, on a Form 706, and in any audit of the heir's basis \u2014 the defensible record is a USPAP-compliant qualified appraisal."
           }
         }
       ]
@@ -174,7 +174,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation, developed and reported under USPAP Standards 9 and 10 — the business and intangible asset appraisal standards. Serving HNW individuals, estate attorneys, CPAs, personal representatives, executors, trust officers, trustees, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support, delivers full Appraisal Reports under Standards Rule 10-2(a) wherever a filing obligation introduces intended users beyond the client, applies the three recognized approaches, analyzes restrictions, control, and marketability under Standards Rule 9-4, verifies holdings without custody of private keys, retains contemporaneous market and on-chain evidence in the workfile, and carries a signed certification under Standards Rule 10-3. Reporting packages are prepared for Form 706 estate tax filings (including the Schedule F estate tax value carried to Form 8971 Schedule A), fiduciary inventory, Form 8971 and Schedule A basis reporting under IRC section 6035, Form 1099-DA basis reconciliation, Form 8949 support, Form 8283 Section B, Form 709, Form 1040, SDIRA annual value attestation, and audit and litigation support.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation, developed and reported under USPAP Standards 9 and 10 \u2014 the business and intangible asset appraisal standards. Serving HNW individuals, estate attorneys, CPAs, personal representatives, executors, trust officers, trustees, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes engagements by the obligation the report must support, delivers full Appraisal Reports under Standards Rule 10-2(a) wherever a filing obligation introduces intended users beyond the client, applies the three recognized approaches, analyzes restrictions, control, and marketability under Standards Rule 9-4, verifies holdings without custody of private keys, retains contemporaneous market and on-chain evidence in the workfile, and carries a signed certification under Standards Rule 10-3. Reporting packages are prepared for Form 706 estate tax filings (including the Schedule F estate tax value carried to Form 8971 Schedule A), fiduciary inventory, Form 8971 and Schedule A basis reporting under IRC section 6035, Form 1099-DA basis reconciliation, Form 8949 support, Form 8283 Section B, Form 709, Form 1040, SDIRA annual value attestation, and audit and litigation support.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

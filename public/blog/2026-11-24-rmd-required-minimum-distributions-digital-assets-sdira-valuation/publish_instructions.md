@@ -11,7 +11,7 @@
 | File | Destination |
 |---|---|
 | `blog_final/final.md` | Post body with YAML frontmatter (title, date, description, category, author) |
-| `blog_images/feature_image.png` | 1280x720 16:9 featured image |
+| `blog_images/feature_image.webp` | 1280x720 16:9 featured image |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | JSON-LD `@graph`: Article, FAQPage, LocalBusiness, Service |
 
 ## 2. Site placement

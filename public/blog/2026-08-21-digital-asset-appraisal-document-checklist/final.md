@@ -13,9 +13,9 @@ author: "QDAV"
 
 ## Why the Document Package Determines the Outcome
 
-Every digital asset appraisal engagement begins the same way: with a document request. And in our experience, the single largest driver of appraisal speed, cost, and defensibility is not the complexity of the asset — it is the quality of the document package the client brings to the table.
+Every [digital asset](https://www.irs.gov/filing/digital-assets) appraisal engagement begins the same way: with a document request. And in our experience, the single largest driver of appraisal speed, cost, and defensibility is not the complexity of the asset — it is the quality of the document package the client brings to the table.
 
-A qualified appraisal is a professional opinion of Fair Market Value, supported by credible evidence and prepared in accordance with USPAP. A USPAP Compliant appraisal is defined by what it documents, not by what it claims: the methodology, the evidence, and the appraiser's certification must all be verifiable. The IRS does not require an appraiser to be clairvoyant. It requires the appraiser's conclusions to be supportable. That supportability is built, document by document, from the records a taxpayer, estate, or trust can produce.
+A [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) is a professional opinion of Fair Market Value, supported by credible evidence and prepared in accordance with [USPAP](https://appraisalfoundation.org/). A USPAP Compliant appraisal is defined by what it documents, not by what it claims: the methodology, the evidence, and the appraiser's certification must all be verifiable. The IRS does not require an appraiser to be clairvoyant. It requires the appraiser's conclusions to be supportable. That supportability is built, document by document, from the records a taxpayer, estate, or trust can produce.
 
 For attorneys and CPAs, the stakes are direct. When you refer a client for a digital asset appraisal — for an estate, a gift, a charitable contribution, an SDIRA attestation, or in response to IRS scrutiny — the quality of the intake determines whether that appraisal will protect your client or become a liability. A valuation that cannot be defended is worse than no valuation at all, because it creates a false sense of compliance.
 
@@ -210,7 +210,7 @@ Gifts of digital assets are valued at Fair Market Value on the date of the gift.
 
 ### Charitable Contributions (Form 8283 / IRS Section 170)
 
-Donations of digital assets exceeding $5,000 require a qualified appraisal by a qualified appraiser, with Form 8283 attached to the return.
+Donations of digital assets exceeding $5,000 require a qualified appraisal by a qualified appraiser, with [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) attached to the return.
 
 - [ ] Donation date and the donee organization's name
 - [ ] Transfer records documenting the contribution
@@ -307,7 +307,7 @@ A few expectations will make the engagement smooth.
 
 **Timing.** A straightforward single-asset appraisal can be completed relatively quickly. A complex estate with multiple wallets, NFT collections, and DeFi positions requires weeks. Engage early — at the planning stage, not the deadline.
 
-**Cost.** Appraisal fees reflect asset complexity, portfolio size, and report type. Custom quotes are standard. The cost of a qualified appraisal is a small fraction of the penalty exposure it prevents: accuracy-related penalties under IRC Section 6662 can reach 20 to 40 percent of the underpayment.
+**Cost.** Appraisal fees reflect asset complexity, portfolio size, and report type. Custom quotes are standard. The cost of a qualified appraisal is a small fraction of the penalty exposure it prevents: accuracy-related penalties under [IRC Section 6662](https://www.law.cornell.edu/uscode/text/26/6662) can reach 20 to 40 percent of the underpayment.
 
 **Disclosure.** A professional appraiser will ask questions the client may find uncomfortable — about lost keys, undisclosed wallets, or previous valuations. That questioning is the sign of a serious professional. The report will disclose material limitations, and those disclosures are what make the opinion defensible.
 

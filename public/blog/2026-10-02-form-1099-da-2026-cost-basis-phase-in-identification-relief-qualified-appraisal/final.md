@@ -21,7 +21,7 @@ The practical result is easy to state and easy to underestimate. Most positions 
 
 Two developments make this the right moment to examine the regime as a whole rather than instrument by instrument. The first is that the Service extended, for an additional year, the temporary relief that lets a taxpayer identify which units of a digital asset were sold on the taxpayer's own books and records rather than through the broker. That relief was first granted for 2025 by Notice 2025-7. It now runs through 2026 under Notice 2026-20, published in Internal Revenue Bulletin 2026-15. The second is what the extension notice says in passing — a sentence every preparer should read twice: for 2026 transactions, the acquisition date and basis a broker reports may not match the lot identification and basis on the taxpayer's books and records.
 
-That mismatch is the subject of this article. It is a reporting problem, and it is also, in the right fact pattern, a valuation problem — because the same regime that now reports proceeds and sometimes basis still leaves the fair market value of a non-cash asset to be established by the taxpayer, with a USPAP-compliant qualified appraisal as the defensible standard.
+That mismatch is the subject of this article. It is a reporting problem, and it is also, in the right fact pattern, a valuation problem — because the same regime that now reports proceeds and sometimes basis still leaves the fair market value of a non-cash asset to be established by the taxpayer, with a [USPAP](https://appraisalfoundation.org/)-compliant qualified appraisal as the defensible standard.
 
 ---
 
@@ -169,7 +169,7 @@ Everything to this point concerns **basis** — what the client paid. The regime
 
 Basis asks what a taxpayer paid for an asset. Fair market value asks what the asset is worth on a given date — the amount a hypothetical willing buyer would pay a willing seller, neither under compulsion, both reasonably informed. The Internal Revenue Code requires fair market value determinations in a specific set of contexts, and for non-cash property above a threshold, it requires something more than a good-faith estimate.
 
-That "something more" is the **qualified appraisal**. Under the IRS Section 170 charitable-contribution rules, IRC §170(f)(11)(C) requires a qualified appraisal for a contribution of property valued at more than $5,000, and Treas. Reg. §1.170A-17(a)(2) defines the "generally accepted appraisal standards" a qualified appraisal must follow as **the substance and principles of the Uniform Standards of Professional Appraisal Practice.** The same regulation prescribes the contents of a qualified appraisal and the appraiser's declaration. A digital asset appraisal is an intangible asset appraisal, which places it under USPAP Standards 9 and 10 — the development and reporting standards for business and intangible asset appraisals.
+That "something more" is the **qualified appraisal**. Under the IRS Section 170 charitable-contribution rules, [IRC §170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170)(C) requires a qualified appraisal for a contribution of property valued at more than $5,000, and [Treas. Reg. §1.170A-17](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17)(a)(2) defines the "generally accepted appraisal standards" a qualified appraisal must follow as **the substance and principles of the Uniform Standards of Professional Appraisal Practice.** The same regulation prescribes the contents of a qualified appraisal and the appraiser's declaration. A digital asset appraisal is an intangible asset appraisal, which places it under USPAP Standards 9 and 10 — the development and reporting standards for business and intangible asset appraisals.
 
 ### 4.2 The Filing Contexts That Require an Appraisal
 
@@ -212,7 +212,7 @@ For each client with reportable digital asset activity, the file should be built
 
 ### 5.2 The Reconciliation Workflow
 
-The mismatch that Notice 2026-20 admits should be handled explicitly, not papered over. The workflow is short: take the proceeds the broker reports; take the client's identified lots; determine whether the basis differs and why; report the client's basis on Form 8949, with an attached explanation where the form's figure differs; and retain the working papers that show the reasoning. A reconciliation done in the workfile is a defensible position. A reconciliation done in the preparer's head is not.
+The mismatch that Notice 2026-20 admits should be handled explicitly, not papered over. The workflow is short: take the proceeds the broker reports; take the client's identified lots; determine whether the basis differs and why; report the client's basis on [Form 8949](https://www.irs.gov/forms-pubs/about-form-8949), with an attached explanation where the form's figure differs; and retain the working papers that show the reasoning. A reconciliation done in the workfile is a defensible position. A reconciliation done in the preparer's head is not.
 
 ### 5.3 When to Engage a Qualified Appraiser
 
@@ -251,7 +251,7 @@ Yes. A taxpayer must report income, gain, or loss from all digital asset transac
 Generally not. The final regulations do not include reporting requirements for decentralized or non-custodial brokers that do not take possession of the digital assets, and the identification relief does not apply to units outside a broker's custody. For those dispositions, the taxpayer's own §6001 records are the record.
 
 **When do I need a qualified appraisal instead of a broker statement?**
-When the law requires fair market value rather than basis. The clearest trigger is a charitable contribution of digital assets over $5,000, which requires a qualified appraisal under IRC §170(f)(11)(C). Estate valuations on Form 706, gift valuations on Form 709, and SDIRA annual value attestations likewise turn on defensible fair market value, which an exchange price alone does not establish.
+When the law requires fair market value rather than basis. The clearest trigger is a charitable contribution of digital assets over $5,000, which requires a qualified appraisal under IRC §170(f)(11)(C). Estate valuations on [Form 706](https://www.irs.gov/forms-pubs/about-form-706), gift valuations on [Form 709](https://www.irs.gov/forms-pubs/about-form-709), and SDIRA annual value attestations likewise turn on defensible fair market value, which an exchange price alone does not establish.
 
 **Does an exchange price establish fair market value for a charitable deduction?**
 No. The Service's Chief Counsel Advice 202302012 concludes that cryptocurrency is not a publicly traded security for purposes of §170(f)(11)(C), so the exception that allows reliance on a published market quotation is unavailable, and exchange-reported values do not substitute for a qualified appraisal. The qualified appraisal, developed under the substance and principles of USPAP, is the defensible record.

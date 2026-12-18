@@ -13,7 +13,7 @@
 |---|---|
 | `blog_final/final.md` | `public/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/final.md` |
 | `sdira_compliance_schema/sdira_compliance_schema.json` | same folder, `sdira_compliance_schema.json` |
-| `blog_images/feature_image.png` | same folder, `feature_image.png` |
+| `blog_images/feature_image.webp` | same folder, `feature_image.webp` |
 | `publish_instructions/publish_instructions.md` | same folder, `publish_instructions.md` |
 
 The folder name is the URL. Do not rename it after publication.

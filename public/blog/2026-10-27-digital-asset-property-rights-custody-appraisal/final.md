@@ -12,7 +12,7 @@ Two clients hold 12.4 bitcoin on the same date. One holds the keys in cold stora
 
 The quoted price on the date of value is identical for both. The subject property is not.
 
-That gap — between the ticker and the interest — is where digital asset appraisals fail most often, and almost never for lack of market data. The market data is abundant. What goes missing is the sentence that says what, precisely, is being valued: which rights, held how, subject to what restrictions, redeemable by whom, on what terms. This article works through that identification step across the structures that appear in real engagements, and then sets out what a report has to document for each.
+That gap — between the ticker and the interest — is where [digital asset](https://www.irs.gov/filing/digital-assets) appraisals fail most often, and almost never for lack of market data. The market data is abundant. What goes missing is the sentence that says what, precisely, is being valued: which rights, held how, subject to what restrictions, redeemable by whom, on what terms. This article works through that identification step across the structures that appear in real engagements, and then sets out what a report has to document for each.
 
 ## The Token Is Not the Interest
 
@@ -37,7 +37,7 @@ A Qualified Appraisal that treats every row in that table as "the coin" is not w
 
 ## What the Standards Require the Appraiser to Identify
 
-USPAP Standards 9 and 10 govern the development and reporting of business and intangible asset appraisals, and Standards Rule 9-2 is where the identification obligation sits. Before developing an opinion, the appraiser must identify the client and any other intended users, the intended use, the type and definition of value, the effective date, and the characteristics of the subject property relevant to that value and that use — including the interest to be valued and the attributes of ownership attached to it, any agreements or restrictions that bear on value, the extent of control the interest carries, and the extent to which it is marketable. Extraordinary assumptions and hypothetical conditions must be identified as well, along with the scope of work.
+[USPAP](https://appraisalfoundation.org/) Standards 9 and 10 govern the development and reporting of business and intangible asset appraisals, and Standards Rule 9-2 is where the identification obligation sits. Before developing an opinion, the appraiser must identify the client and any other intended users, the intended use, the type and definition of value, the effective date, and the characteristics of the subject property relevant to that value and that use — including the interest to be valued and the attributes of ownership attached to it, any agreements or restrictions that bear on value, the extent of control the interest carries, and the extent to which it is marketable. Extraordinary assumptions and hypothetical conditions must be identified as well, along with the scope of work.
 
 Standards Rule 10-2 then requires the report to state those elements, which is why the problem-identification section of a competent report reads like a legal description and not like an introduction.
 
@@ -59,7 +59,7 @@ One question in the engagement letter resolves which case you are in: who holds 
 
 The clearest case in which the interest and legal title diverge is a self-directed IRA holding digital assets. The account owner does not hold title to the tokens. The custodian holds legal title, and the owner holds a beneficial interest in the account, governed by the custodial agreement and by the statutory framework of §408. The subject property is the account's interest in the asset, valued for the purpose the custodian requires it to serve, which in the ordinary course is the annual fair market value attestation the account must support.
 
-Three consequences follow. First, the valuation is for the account and not for the individual, so the report should identify the account and the custodian as part of the subject description rather than treating the asset as though it were held outright. Second, control is split: the owner directs the investment, the custodian executes, and the asset may sit at a sub-custodian. Where that chain includes an unregulated intermediary, the fact belongs in the report. Third, and most important, an appraisal cannot cure an ineligible holding. Where the interest is a collectible under §408(m), or where the acquisition was a prohibited transaction under §4975, the value of a permitted asset is not the question being answered. A defensible number attached to an ineligible asset is still a number that should not have been in the account.
+Three consequences follow. First, the valuation is for the account and not for the individual, so the report should identify the account and the custodian as part of the subject description rather than treating the asset as though it were held outright. Second, control is split: the owner directs the investment, the custodian executes, and the asset may sit at a sub-custodian. Where that chain includes an unregulated intermediary, the fact belongs in the report. Third, and most important, an appraisal cannot cure an ineligible holding. Where the interest is a collectible under §408(m), or where the acquisition was a [prohibited transaction](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-prohibited-transactions) under §4975, the value of a permitted asset is not the question being answered. A defensible number attached to an ineligible asset is still a number that should not have been in the account.
 
 ## Receipt Tokens, Wrapped Assets, and Bridges: The Claim Behind the Ticker
 
@@ -151,9 +151,9 @@ Record keeping reinforces the point. USPAP's Record Keeping Rule requires a work
 
 The failure is not abstract, and it does not stay inside the appraisal.
 
-Under IRS Section 170, a contribution of digital assets above the threshold requires a Qualified Appraisal describing the property contributed, and the deduction rests on that description. An appraisal that values the wrong interest is a substantiation defect, and because §6664(c)(3) conditions the reasonable cause defense on a qualified appraisal by a qualified appraiser, the defect reaches the penalty analysis rather than merely the number. Where the gift is an interest in an entity holding tokens, the appraisal must say so.
+Under IRS Section 170, a contribution of digital assets above the threshold requires a Qualified Appraisal describing the property contributed, and the deduction rests on that description. An appraisal that values the wrong interest is a substantiation defect, and because §6664(c)(3) conditions the reasonable cause defense on a [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) by a qualified appraiser, the defect reaches the penalty analysis rather than merely the number. Where the gift is an interest in an entity holding tokens, the appraisal must say so.
 
-On a Form 706, the includible interest is whatever the decedent actually held. A custodial balance, a claim against a platform, and a self-custodied position are three different inclusions with three different valuations, and the executor's identification of the asset governs the return.
+On a [Form 706](https://www.irs.gov/forms-pubs/about-form-706), the includible interest is whatever the decedent actually held. A custodial balance, a claim against a platform, and a self-custodied position are three different inclusions with three different valuations, and the executor's identification of the asset governs the return.
 
 In a self-directed IRA, classification can be dispositive. A digital asset that is a collectible under §408(m) is a prohibited holding, and no appraisal of its value cures that. The look-through approach announced in Notice 2023-27 makes the underlying asset's character the operative fact.
 
@@ -165,7 +165,7 @@ Some rights cannot be verified. Keys are lost, custodians are unresponsive, a br
 
 That mechanism is honest, and it is expensive. An opinion developed under a hypothetical condition is conditional, and a conditional opinion is a weaker exhibit when an examiner asks what the number would have been had the assumption failed. The alternative — an unstated assumption — is worse in every respect, because it conceals the gap rather than disclosing it.
 
-The practical discipline is to resolve verification before the report is written wherever possible, and to price and disclose the hypothetical condition where it is not. An IRS-qualified appraiser who will sign a declaration on Form 8283 has to be able to explain what was assumed and why.
+The practical discipline is to resolve verification before the report is written wherever possible, and to price and disclose the hypothetical condition where it is not. An IRS-qualified appraiser who will sign a declaration on [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) has to be able to explain what was assumed and why.
 
 ## Frequently Asked Questions
 

@@ -1,6 +1,6 @@
 // The four B2B conversion and authority pages. Each export is a pure data
 // object: metadata, body HTML, and the FAQ pairs that also feed FAQPage JSON-LD.
-import { CFG, BASE } from './site.mjs';
+import { CFG, BASE, bookingUrl } from './site.mjs';
 
 export function faqHtml(items) {
   return `<div class="faq">${items
@@ -19,12 +19,17 @@ export function faqSchema(items) {
   };
 }
 
+export function ext(url, label) {
+  return `<a href="${url}" rel="noopener" target="_blank">${label}</a>`;
+}
+
 export function ctaBand(headline, copy, primary = '/#quote') {
   return `<section class="cta-band"><div class="wrap">
   <h2>${headline}</h2>
   <p>${copy}</p>
   <div class="btn-row">
     <a class="btn" href="${primary}">Request a quote</a>
+    ${bookingUrl() ? `<a class="btn ghost" href="${bookingUrl()}" rel="noopener" target="_blank">Book a 15-minute consult</a>` : ''}
     <a class="btn ghost" id="mail-btn" data-subject="Appraisal question">Email the firm</a>
   </div>
   <p class="meta" style="color:#8e99a6;font-size:13.5px;margin:16px 0 0">${CFG.phoneDisplay} &middot; ${CFG.address.city}, ${CFG.address.region}</p>
@@ -82,14 +87,14 @@ export const forCpas = {
   <p>Digital assets do not create many new tax problems. They create three specific ones, and each of them ends in the same place: a number that has to be defensible on a date.</p>
 
   <div class="grid-3">
-    <div class="service-card"><h3>Donation over $5,000</h3><p>The client donated bitcoin or tokens to a charity and wants the deduction. The return needs a qualified appraisal and a Form 8283 Section B that an examiner will accept.</p></div>
-    <div class="service-card"><h3>Basis that does not reconstruct</h3><p>Years of transfers between wallets and exchanges, partial records, and a Form 1099-DA that reports proceeds without basis. The return needs a reconstruction that reconciles.</p></div>
+    <div class="service-card"><h3>Donation over $5,000</h3><p>The client donated bitcoin or tokens to a charity and wants the deduction. The return needs a qualified appraisal and a ` + ext('https://www.irs.gov/forms-pubs/about-form-8283', 'Form 8283') + ` Section B that an examiner will accept.</p></div>
+    <div class="service-card"><h3>Basis that does not reconstruct</h3><p>Years of transfers between wallets and exchanges, partial records, and a ` + ext('https://www.irs.gov/forms-pubs/about-form-1099-da', 'Form 1099-DA') + ` that reports proceeds without basis. The return needs a reconstruction that reconciles.</p></div>
     <div class="service-card"><h3>CP2000 or an examination</h3><p>An automated underreporter match or an Information Document Request asks for value and basis. The response needs a record, not an explanation.</p></div>
   </div>
 
   <h2>Why the preparer should not sign as the appraiser</h2>
-  <p>Treas. Reg. § 1.170A-17 sets out who may prepare a qualified appraisal. The appraiser must be qualified by education and experience in the property type, must not be the donor, the donee, or a party to the transaction, must not be related to any of them, and must not be compensated in a way that depends on the value concluded. The Form 8283 Part IV declaration makes the appraiser attest to exactly those facts.</p>
-  <p>Those requirements exist because a valuation signed by someone with a stake in the number is not a valuation. A preparer engaged by the donor to prepare the return, whose engagement renews on the client&rsquo;s satisfaction, is the relationship the independence test is designed to exclude. And the signature is not a formality: IRC § 6695A imposes a penalty on an appraiser who prepares an appraisal that results in a substantial or gross valuation misstatement. Whoever signs Part IV carries that exposure personally and professionally.</p>
+  <p>` + ext('https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17', 'Treas. Reg. § 1.170A-17') + ` sets out who may prepare a qualified appraisal. The appraiser must be qualified by education and experience in the property type, must not be the donor, the donee, or a party to the transaction, must not be related to any of them, and must not be compensated in a way that depends on the value concluded. The Form 8283 Part IV declaration makes the appraiser attest to exactly those facts.</p>
+  <p>Those requirements exist because a valuation signed by someone with a stake in the number is not a valuation. A preparer engaged by the donor to prepare the return, whose engagement renews on the client&rsquo;s satisfaction, is the relationship the independence test is designed to exclude. And the signature is not a formality: ` + ext('https://www.law.cornell.edu/uscode/text/26/6695A', 'IRC § 6695A') + ` imposes a penalty on an appraiser who prepares an appraisal that results in a substantial or gross valuation misstatement. Whoever signs Part IV carries that exposure personally and professionally.</p>
 
   <div class="callout">
     <p><strong>What that means in practice.</strong> Your firm stays the preparer. QDAV is the independent appraiser, signs Part IV, and stands behind the opinion. The return is stronger because two independent parties touched it, and your file has an appraisal that was not written by the person being paid to reach a number.</p>
@@ -119,7 +124,7 @@ export const forCpas = {
   </ol>
 
   <h2>Where the risk actually sits</h2>
-  <p>A charitable deduction of digital assets is examined on two facts: whether the property was valued on the right date by a qualified appraiser, and whether the value claimed is supportable. The first is procedural and binary. The second is where penalties live: IRC § 6662 treats a claimed value of 150 percent or more of the correct value as a substantial valuation misstatement, and 200 percent or more as gross. A report that documents its evidence is what separates a defensible position from an argument.</p>
+  <p>A charitable deduction of digital assets is examined on two facts: whether the property was valued on the right date by a qualified appraiser, and whether the value claimed is supportable. The first is procedural and binary. The second is where penalties live: ` + ext('https://www.law.cornell.edu/uscode/text/26/6662', 'IRC § 6662') + ` treats a claimed value of 150 percent or more of the correct value as a substantial valuation misstatement, and 200 percent or more as gross. A report that documents its evidence is what separates a defensible position from an argument.</p>
 
   <p class="meta">Related pages: <a href="/form-8283-crypto-appraisal/">Crypto appraisal for IRS Form 8283</a> &middot; <a href="/date-of-death-bitcoin-valuation/">Date-of-death Bitcoin valuation</a></p>
 
@@ -184,9 +189,9 @@ export const forAttorneys = {
   <p>Each of those is solvable with evidence. None of them is solvable with an assertion.</p>
 
   <div class="grid-3">
-    <div class="service-card"><h3>Form 706, date of death</h3><p>Fair market value as of the date of death under IRC § 2031, including historical block-level verification of what the wallet held at that moment.</p></div>
-    <div class="service-card"><h3>Form 709, gifts</h3><p>Value as of the gift date for transfers to family trusts, donors-advised funds, and direct gifts, with adequate disclosure in mind.</p></div>
-    <div class="service-card"><h3>Alternate valuation</h3><p>Six-month election under IRC § 2032, valued to the elected date with interim dispositions handled correctly.</p></div>
+    <div class="service-card"><h3>` + ext('https://www.irs.gov/forms-pubs/about-form-706', 'Form 706') + `, date of death</h3><p>Fair market value as of the date of death under ` + ext('https://www.law.cornell.edu/uscode/text/26/2031', 'IRC § 2031') + `, including historical block-level verification of what the wallet held at that moment.</p></div>
+    <div class="service-card"><h3>` + ext('https://www.irs.gov/forms-pubs/about-form-709', 'Form 709') + `, gifts</h3><p>Value as of the gift date for transfers to family trusts, donors-advised funds, and direct gifts, with adequate disclosure in mind.</p></div>
+    <div class="service-card"><h3>Alternate valuation</h3><p>Six-month election under ` + ext('https://www.law.cornell.edu/uscode/text/26/2032', 'IRC § 2032') + `, valued to the elected date with interim dispositions handled correctly.</p></div>
   </div>
 
   <h2>Illiquid positions, handled as what they are</h2>
@@ -199,7 +204,7 @@ export const forAttorneys = {
   </ul>
 
   <h2>USPAP Standards 7 and 8, and the workfile</h2>
-  <p>USPAP Standard 7 governs the development of a personal property appraisal; Standard 8 governs the report. Together they require identifying the client and intended users, stating the intended use and purpose, defining the property interest, selecting and supporting the approach, and disclosing the assumptions the opinion depends on. The Record Keeping Rule requires a workfile that supports the report and is retained for five years after the date of the report, or two years after final disposition of a judicial proceeding in which the appraisal was at issue.</p>
+  <p>` + ext('https://appraisalfoundation.org/', 'USPAP Standard 7') + ` governs the development of a personal property appraisal; Standard 8 governs the report. Together they require identifying the client and intended users, stating the intended use and purpose, defining the property interest, selecting and supporting the approach, and disclosing the assumptions the opinion depends on. The Record Keeping Rule requires a workfile that supports the report and is retained for five years after the date of the report, or two years after final disposition of a judicial proceeding in which the appraisal was at issue.</p>
   <p>In a fiduciary matter this matters twice: once at filing, and once when someone asks how the executor arrived at the number.</p>
 
   <h2>What the fiduciary receives</h2>
@@ -276,14 +281,14 @@ export const sdiraValuations = {
 
 <article><div class="prose">
   <h2>What the account actually owes the custodian</h2>
-  <p>A self-directed IRA custodian reports the account&rsquo;s fair market value on Form 5498 each year. For liquid assets that is a data feed. For a private placement, a pre-launch token, a lockup, a staking position, or an NFT with no comparable sale, it is a valuation problem the custodian cannot solve and the account holder cannot ignore.</p>
-  <p>The valuation also cascades. It sets the base for required minimum distributions from the following year, it establishes what moved in a Roth conversion, and it is the number that appears in an examination of the account.</p>
+  <p>A self-directed IRA custodian reports the account&rsquo;s fair market value on ` + ext('https://www.irs.gov/forms-pubs/about-form-5498', 'Form 5498') + ` each year. For liquid assets that is a data feed. For a private placement, a pre-launch token, a lockup, a staking position, or an NFT with no comparable sale, it is a valuation problem the custodian cannot solve and the account holder cannot ignore.</p>
+  <p>The valuation also cascades. It sets the base for ` + ext('https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs', 'required minimum distributions') + ` from the following year, it establishes what moved in a Roth conversion, and it is the number that appears in an examination of the account.</p>
 
   <h2>Three engagements, distinguished</h2>
   <div class="grid-3">
     <div class="service-card"><h3>Annual FMV</h3><p>December 31 value of each position for Form 5498 reporting. The recurring annual engagement.</p></div>
     <div class="service-card"><h3>Roth conversion</h3><p>Fair market value on the conversion date, per position, for converting in-kind from a traditional to a Roth self-directed account.</p></div>
-    <div class="service-card"><h3>Distribution or event</h3><p>Value on the date of an in-kind distribution, a prohibited-transaction review, or a plan event that requires a stated value.</p></div>
+    <div class="service-card"><h3>Distribution or event</h3><p>Value on the date of an in-kind distribution, a ` + ext('https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-prohibited-transactions', 'prohibited-transaction') + ` review, or a plan event that requires a stated value.</p></div>
   </div>
 
   <h2>What makes a position hard to value</h2>

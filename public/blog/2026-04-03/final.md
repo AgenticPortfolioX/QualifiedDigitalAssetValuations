@@ -7,14 +7,14 @@ author: "Sage Financial Team"
 
 # Navigating SDIRA Crypto Compliance: A Sage's Guide to Secure Retirement Investing
 
-**TL;DR:** Investing in cryptocurrency within a Self-Directed IRA (SDIRA) offers immense diversification potential, but it demands strict adherence to IRS regulations. This guide outlines the essential compliance steps—from selecting a qualified custodian to managing unrelated business taxable income (UBTI)—ensuring your digital asset portfolio grows within the boundaries of tax-advantaged status.
+**TL;DR:** Investing in cryptocurrency within a Self-Directed IRA (SDIRA) offers immense diversification potential, but it demands strict adherence to IRS regulations. This guide outlines the essential compliance steps—from selecting a qualified custodian to managing [unrelated business taxable income](https://www.irs.gov/charities-non-profits/unrelated-business-income-defined) (UBTI)—ensuring your [digital asset](https://www.irs.gov/filing/digital-assets) portfolio grows within the boundaries of tax-advantaged status.
 
 ## Mastering SDIRA Crypto Compliance for Long-Term Growth
 
 The allure of cryptocurrency within a retirement portfolio is clear: potential for high growth and true asset diversification. However, for the prudent investor, the technical brilliance of blockchain must be balanced by the disciplined framework of the tax code. Navigating SDIRA crypto compliance is not merely about avoiding penalties; it is about building a foundation of integrity for your long-term wealth strategy.
 
 ### 1. The Role of the Qualified Custodian
-At the heart of a compliant SDIRA lies the qualified custodian. Unlike standard brokerage accounts, an SDIRA allows for alternative assets, but IRS rules dictate that these assets must be held by a neutral third party. Attempting to hold private keys to your retirement crypto in a personal wallet is a recipe for prohibited transaction flags.
+At the heart of a compliant SDIRA lies the qualified custodian. Unlike standard brokerage accounts, an SDIRA allows for alternative assets, but IRS rules dictate that these assets must be held by a neutral third party. Attempting to hold private keys to your retirement crypto in a personal wallet is a recipe for [prohibited transaction](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-prohibited-transactions) flags.
 
 Your custodian acts as the essential bridge between your investment strategy and regulatory compliance, ensuring that all trades are recorded, valuations are transparent, and reporting requirements are met.
 

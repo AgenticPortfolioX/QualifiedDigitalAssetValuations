@@ -11,11 +11,11 @@ author: "QDAV"
 
 ---
 
-The Internal Revenue Service is conducting the most aggressive enforcement campaign against digital asset noncompliance in the agency's history. In 2025 alone, the IRS issued over 320,000 automated underreporter notices — primarily CP2000 letters — to taxpayers with cryptocurrency and digital asset transactions, identifying an estimated $120 billion in unreported gains and assessing approximately $30 billion in penalties. With the mandatory implementation of Form 1099-DA for the 2025 tax year (filed in 2026), every digital asset transaction routed through a centralized exchange now generates a third-party information return that the IRS's Automated Underreporter (AUR) system cross-references against filed tax returns.
+The Internal Revenue Service is conducting the most aggressive enforcement campaign against digital asset noncompliance in the agency's history. In 2025 alone, the IRS issued over 320,000 automated underreporter notices — primarily [CP2000](https://www.irs.gov/individuals/understanding-your-cp2000-series-notice) letters — to taxpayers with cryptocurrency and digital asset transactions, identifying an estimated $120 billion in unreported gains and assessing approximately $30 billion in penalties. With the mandatory implementation of Form 1099-DA for the 2025 tax year (filed in 2026), every digital asset transaction routed through a centralized exchange now generates a third-party information return that the IRS's Automated Underreporter (AUR) system cross-references against filed tax returns.
 
 For taxpayers holding cryptocurrency, NFTs, and other digital assets, the question is no longer *whether* the IRS will scrutinize their valuations — it is *when* and *how intensively*. The intersection of sophisticated blockchain analytics, mandatory broker reporting, and an IRS armed with Inflation Reduction Act funding has created an enforcement environment in which proper documentation is the single most important line of defense.
 
-This guide provides a clinical examination of the IRS audit landscape for digital asset valuations, the statutory penalty framework, and the critical role that USPAP-compliant qualified appraisals play in protecting taxpayers from accuracy-related penalties, valuation misstatement sanctions, and prolonged examination procedures.
+This guide provides a clinical examination of the IRS audit landscape for digital asset valuations, the statutory penalty framework, and the critical role that [USPAP](https://appraisalfoundation.org/)-compliant qualified appraisals play in protecting taxpayers from accuracy-related penalties, valuation misstatement sanctions, and prolonged examination procedures.
 
 ---
 
@@ -25,7 +25,7 @@ This guide provides a clinical examination of the IRS audit landscape for digita
 
 The Infrastructure Investment and Jobs Act, enacted in November 2021, directed the IRS to promulgate regulations requiring brokers of digital assets to file information returns reporting gross proceeds from digital asset sales. After extended rulemaking and stakeholder comment periods, the IRS issued final regulations in 2024, and the first Forms 1099-DA were required for the 2025 tax year, filed in 2026.
 
-This represents a fundamental structural change in IRS enforcement capacity. Before the 1099-DA regime, the IRS relied primarily on voluntarily disclosed transaction data from Form 8949, Schedule D, and the digital asset question on Form 1040. The 1099-DA creates an independent, third-party verified data stream that the IRS's AUR system can compare against taxpayer-reported amounts automatically. Discrepancies that previously required manual examination are now identified and flagged at machine speed.
+This represents a fundamental structural change in IRS enforcement capacity. Before the 1099-DA regime, the IRS relied primarily on voluntarily disclosed transaction data from [Form 8949](https://www.irs.gov/forms-pubs/about-form-8949), Schedule D, and the digital asset question on Form 1040. The 1099-DA creates an independent, third-party verified data stream that the IRS's AUR system can compare against taxpayer-reported amounts automatically. Discrepancies that previously required manual examination are now identified and flagged at machine speed.
 
 The practical consequence is straightforward: a taxpayer who reports $50,000 in gross proceeds from crypto sales on their Form 8949 but whose exchange issued a 1099-DA showing $75,000 will receive a CP2000 notice proposing a $25,000 adjustment almost automatically. The burden then shifts to the taxpayer to demonstrate the correct amount — a process that requires substantiated cost basis, transaction records, and, critically for valuation-related disputes, a documented methodology for determining fair market value.
 
@@ -58,7 +58,7 @@ For example, a taxpayer who received cryptocurrency as payment for services and 
 
 ### Disproportionate Charitable Deductions
 
-Charitable contributions of appreciated digital assets are a frequent source of IRS scrutiny. Under IRC Section 170(f)(11), a taxpayer claiming a charitable contribution deduction of more than $5,000 for property — including digital assets — must obtain a qualified appraisal prepared by a qualified appraiser. For contributions exceeding $500,000, the qualified appraisal must be attached to the taxpayer's return.
+Charitable contributions of appreciated digital assets are a frequent source of IRS scrutiny. Under [IRC Section 170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170), a taxpayer claiming a charitable contribution deduction of more than $5,000 for property — including digital assets — must obtain a qualified appraisal prepared by a qualified appraiser. For contributions exceeding $500,000, the qualified appraisal must be attached to the taxpayer's return.
 
 The IRS examines charitable deductions of digital assets with particular care because:
 
@@ -231,11 +231,11 @@ The cost of Tax Court litigation — both financial and temporal — is substant
 
 ### Annual Valuation for Self-Directed IRAs
 
-Self-Directed IRA (SDIRA) custodians increasingly require annual fair market value attestations for digital assets held in retirement accounts. This requirement is driven by the custodians' own compliance obligations under Internal Revenue Code Section 408 and related regulations. A qualified appraisal prepared annually provides both the custodian with the documentation they require and the IRA holder with audit defense for the values reported on Form 5498.
+Self-Directed IRA (SDIRA) custodians increasingly require annual fair market value attestations for digital assets held in retirement accounts. This requirement is driven by the custodians' own compliance obligations under Internal Revenue Code Section 408 and related regulations. A qualified appraisal prepared annually provides both the custodian with the documentation they require and the IRA holder with audit defense for the values reported on [Form 5498](https://www.irs.gov/forms-pubs/about-form-5498).
 
 ### Estate Planning and Form 706
 
-For estates holding digital assets, Form 706 (United States Estate [and Generation-Skipping Transfer] Tax Return) requires a fair market value determination as of the date of death (or the alternate valuation date under Section 2032). The estate tax return is subject to audit by the IRS Estate and Gift Tax Examination division, which has dedicated personnel with digital asset expertise.
+For estates holding digital assets, [Form 706](https://www.irs.gov/forms-pubs/about-form-706) (United States Estate [and Generation-Skipping Transfer] Tax Return) requires a fair market value determination as of the date of death (or the alternate valuation date under Section 2032). The estate tax return is subject to audit by the IRS Estate and Gift Tax Examination division, which has dedicated personnel with digital asset expertise.
 
 A qualified appraisal prepared as of the date of death provides the executor with a defensible valuation for Form 706 purposes and protects the estate from valuation misstatement penalties. Given the graduated rate structure of the estate tax, valuation errors can have disproportionate tax consequences.
 

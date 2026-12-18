@@ -7,13 +7,13 @@
 
 ## Files (flat in blogged/)
 - `final.md` — the post (4,443 words, YAML frontmatter with 5 keys; category="QDAV")
-- `feature_image.png` — 16:9 (1280x720) featured image
+- `feature_image.webp` — 16:9 (1280x720) featured image
 - `sdira_compliance_schema.json` — JSON-LD @graph (Article + FAQPage + LocalBusiness + Service)
 - `publish_instructions.md` — this file
 
 ## Steps
 1. **Validate** `final.md` starts with `---` (head -c 3). Frontmatter keys: title, date, description, category, author. Do not add or remove keys.
-2. **Image:** use `feature_image.png` as the og:image / card image. Alt text: "Digital asset appraisal document checklist for attorneys, CPAs, and their clients".
+2. **Image:** use `feature_image.webp` as the og:image / card image. Alt text: "Digital asset appraisal document checklist for attorneys, CPAs, and their clients".
 3. **Schema:** embed `sdira_compliance_schema.json` as a `<script type="application/ld+json">` block in the post head. Update the `image` URL to match the deployed asset path if the site uses a different route.
 4. **Meta description:** use the frontmatter description verbatim (1–2 sentences).
 5. **Internal links:** the post references qdav.mba services (estate, gift, donation, SDIRA, audit defense). Add internal links to those service pages where the site supports them.

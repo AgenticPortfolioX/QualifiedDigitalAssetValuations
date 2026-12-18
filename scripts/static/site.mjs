@@ -182,6 +182,17 @@ export function scrubPrivateAddress(text) {
     .replace(new RegExp(String.raw`\s*${KEY}`, 'g'), ''); //     only key in its object
 }
 
+/** Booking URL from site-config.json. Empty string until a real https URL is set. */
+export function bookingUrl() {
+  const u = String(CFG.bookingUrl || '').trim();
+  return /^https:\/\//.test(u) ? u : '';
+}
+
+export function bookingAnchor(label = 'Book a 15-minute consult') {
+  const u = bookingUrl();
+  return u ? `<a href="${u}" rel="noopener" target="_blank">${label}</a>` : '';
+}
+
 export function gaLoader(ga4Id) {
   return `<script>
 (function(){
@@ -204,7 +215,7 @@ export function header(activePath) {
   ).join('');
   return `<header class="site-header"><div class="wrap">
   <a class="brand" href="/"><span class="mark">QDAV</span><span class="name">${esc(CFG.brand)}</span></a>
-  <nav class="site-nav" aria-label="Primary">${links}<a class="cta" href="/#quote">Request a quote</a></nav>
+  <nav class="site-nav" aria-label="Primary">${links}${bookingAnchor('Book a call')}<a class="cta" href="/#quote">Request a quote</a></nav>
 </div></header>`;
 }
 
@@ -232,6 +243,7 @@ export function footer() {
           <li><a href="tel:${CFG.phoneE164}">${esc(CFG.phoneDisplay)}</a></li>
           <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
           <li>${esc(CFG.address.city)}, ${CFG.address.region} &middot; appraisals nationwide</li>
+          ${bookingAnchor('Book a 15-minute consult') ? `<li>${bookingAnchor('Book a 15-minute consult')}</li>` : ''}
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
@@ -244,7 +256,7 @@ export function footer() {
 export function mailScript() {
   return `<script>
 (function(){
-  var desk = 'appraisal' + String.fromCharCode(64) + 'qdav' + '.mba';
+  var desk = 'appraisals' + String.fromCharCode(64) + 'qdav' + '.mba';
   ['mail-footer','mail-inline','mail-btn'].forEach(function(id){
     var el = document.getElementById(id); if (!el) return;
     el.href = 'mailto:' + desk + (el.getAttribute('data-subject') ? '?subject=' + encodeURIComponent(el.getAttribute('data-subject')) : '');

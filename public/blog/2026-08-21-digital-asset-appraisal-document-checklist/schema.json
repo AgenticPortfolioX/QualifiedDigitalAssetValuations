@@ -5,7 +5,7 @@
       "@type": "Article",
       "@id": "https://qdav.mba/#article-2026-08-21",
       "headline": "How to Gather the Right Documents for a Digital Asset Appraisal: A Checklist for Attorneys, CPAs, and Their Clients",
-      "description": "A practical checklist of the documents, wallet data, and records attorneys, CPAs, and their clients need to prepare a USPAP-compliant, IRS-qualified digital asset appraisal — with asset-type-specific guidance, evidence standards, and common mistakes to avoid.",
+      "description": "A practical checklist of the documents, wallet data, and records attorneys, CPAs, and their clients need to prepare a USPAP-compliant, IRS-qualified digital asset appraisal \u2014 with asset-type-specific guidance, evidence standards, and common mistakes to avoid.",
       "datePublished": "2026-08-21",
       "dateModified": "2026-08-21",
       "author": {
@@ -24,11 +24,11 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
-      "image": "https://qdav.mba/assets/images/2026-08-21-digital-asset-appraisal-document-checklist/feature_image.png",
+      "image": "https://qdav.mba/assets/images/2026-08-21-digital-asset-appraisal-document-checklist/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Digital Asset Appraisal Document Checklist",
-        "description": "A professional guide for attorneys, CPAs, and their clients on gathering the documents required for a USPAP-compliant qualified appraisal of digital assets — the complete document inventory, asset-type-specific evidence (Bitcoin, Ethereum, NFTs, DeFi positions, stablecoins, wrapped assets, airdrops, mining, pre-market tokens), the primary-versus-secondary evidence hierarchy, the USPAP Record Keeping Rule workfile requirements, checklists by engagement type (Form 706 estate, Form 709 gift, IRS Section 170 charitable contributions and Form 8283, SDIRA annual attestation, IRS audit defense), common mistakes that delay or invalidate appraisals, and a practical intake workflow for estate attorneys and CPAs."
+        "description": "A professional guide for attorneys, CPAs, and their clients on gathering the documents required for a USPAP-compliant qualified appraisal of digital assets \u2014 the complete document inventory, asset-type-specific evidence (Bitcoin, Ethereum, NFTs, DeFi positions, stablecoins, wrapped assets, airdrops, mining, pre-market tokens), the primary-versus-secondary evidence hierarchy, the USPAP Record Keeping Rule workfile requirements, checklists by engagement type (Form 706 estate, Form 709 gift, IRS Section 170 charitable contributions and Form 8283, SDIRA annual attestation, IRS audit defense), common mistakes that delay or invalidate appraisals, and a practical intake workflow for estate attorneys and CPAs."
       },
       "keywords": [
         "digital asset appraisal documents",
@@ -57,7 +57,7 @@
           "name": "What documents do I need for a digital asset appraisal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At minimum: wallet addresses and ownership attestation, exchange and custodial account statements, acquisition records and cost basis documentation, complete transaction logs, and transfer records. The precise list depends on the asset types and the engagement purpose — estates, gifts, donations, and SDIRA attestations each have additional requirements."
+            "text": "At minimum: wallet addresses and ownership attestation, exchange and custodial account statements, acquisition records and cost basis documentation, complete transaction logs, and transfer records. The precise list depends on the asset types and the engagement purpose \u2014 estates, gifts, donations, and SDIRA attestations each have additional requirements."
           }
         },
         {
@@ -65,7 +65,7 @@
           "name": "What is the difference between a qualified appraisal and an exchange statement?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "An exchange statement is a record of transactions and balances at one platform. A qualified appraisal is a professional opinion of fair market value, prepared by a qualified appraiser in accordance with USPAP, supported by documented methodology and evidence, and signed with professional certification. The IRS requires the latter for substantiation in charitable contributions over $5,000, estates, gifts, and other contexts where a defensible valuation is required."
+            "text": "An exchange statement is a record of transactions and balances at one platform. A qualified appraisal is a professional opinion of Fair Market Value, prepared by a qualified appraiser in accordance with USPAP, supported by documented methodology and evidence, and signed with professional certification. The IRS requires the latter for substantiation in charitable contributions over $5,000, estates, gifts, and other contexts where a defensible valuation is required."
           }
         },
         {
@@ -81,7 +81,7 @@
           "name": "Does the IRS require a qualified appraisal for crypto donations over $5,000?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Under IRS Section 170(f)(11), a charitable contribution deduction exceeding $5,000 for property — including cryptocurrency — requires a qualified appraisal by a qualified appraiser, with Form 8283 attached to the return. The IRS confirmed in CCA 202302012 that exchange-reported value does not substitute for a qualified appraisal."
+            "text": "Yes. Under IRS Section 170(f)(11), a charitable contribution deduction exceeding $5,000 for property \u2014 including cryptocurrency \u2014 requires a qualified appraisal by a qualified appraiser, with Form 8283 attached to the return. The IRS confirmed in CCA 202302012 that exchange-reported value does not substitute for a qualified appraisal."
           }
         },
         {
@@ -113,7 +113,7 @@
           "name": "What should an attorney or CPA gather before referring a client for a digital asset appraisal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Confirm the engagement purpose and valuation date, inventory all wallets and accounts, request the full document package with primary evidence, verify completeness, and engage the qualified appraiser early — before filing deadlines. Preserve all records and reconcile the appraisal with the appropriate tax return."
+            "text": "Confirm the engagement purpose and valuation date, inventory all wallets and accounts, request the full document package with primary evidence, verify completeness, and engage the qualified appraiser early \u2014 before filing deadlines. Preserve all records and reconcile the appraisal with the appropriate tax return. ---"
           }
         }
       ]
@@ -172,7 +172,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving HNW individuals, estate attorneys, CPAs, SDIRA custodians, and tax professionals requiring IRS-defensible valuations. QDAV provides document-package guidance, evidence verification, and qualified appraisal reports built on defensible data for estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving HNW individuals, estate attorneys, CPAs, SDIRA custodians, and tax professionals requiring IRS-defensible valuations. QDAV provides document-package guidance, evidence verification, and qualified appraisal reports built on defensible data for estates, gifts, charitable contributions, SDIRA annual attestations, and IRS audit defense.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

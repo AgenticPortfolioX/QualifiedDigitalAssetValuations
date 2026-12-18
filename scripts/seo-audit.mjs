@@ -130,7 +130,7 @@ async function main() {
   for (const { route, html } of posts) {
     const main = html.split(/<main[^>]*>/i)[1] || '';
     const body = main.split(/<\/main>/i)[0] || '';
-    const img = (body.match(/<img[^>]*feature_image\.png[^>]*>/i) || [])[0];
+    const img = (body.match(/<img[^>]*feature_image\.(?:webp|png)[^>]*>/i) || [])[0];
     if (!img) {
       badImg.push(`${route}: no inline feature image`);
       continue;
@@ -262,6 +262,142 @@ async function main() {
     } else if (!fs.existsSync(path.join(PUB, rel))) badImgs.push(`${url} -> not in public/`);
   }
   record('9 og:image files exist', badImgs.length === 0, badImgs.length ? badImgs.join('\n') : `${imgs.size} images OK`);
+
+
+  // ---------------------------------------------------------- Dec 17 gates
+
+  const visibleText = (html) =>
+    unescape(
+      html
+        .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+        .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+        .replace(/<[^>]+>/g, ' ')
+    )
+      .replace(/\s+/g, ' ')
+      .trim()
+      .toLowerCase();
+
+  // 10. Every FAQPage question must exist in the visible page text (no hidden schema).
+  const badFaq = [];
+  for (const { route, html } of pages) {
+    const vis = visibleText(html);
+    for (const node of ldNodes(html)) {
+      if (!types(node).includes('FAQPage')) continue;
+      for (const q of node.mainEntity || []) {
+        const name = String(q.name || '').replace(/\s+/g, ' ').trim().toLowerCase();
+        const probe = name.slice(0, 60).replace(/[§]/g, '');
+        if (probe && !vis.replace(/[§]/g, '').includes(probe)) badFaq.push(`${route || '/'}: "${name.slice(0, 70)}"`);
+      }
+    }
+  }
+  record('10 no hidden FAQPage schema (every Q visible)', badFaq.length === 0, badFaq.length ? badFaq.join('\n') : `${pages.length} pages: all FAQ questions visible`);
+
+  // 11. Outbound primary-source citations: 3-6 per post and >=3 per buyer/service page,
+  //     every external link rel=noopener + target=_blank.
+  const outboundOf = (html) => {
+    const m = html.match(/<(?:article|main)[^>]*>([\s\S]*)<\/(?:article|main)>/i);
+    const body = m ? m[1] : html;
+    return [...body.matchAll(/<a\s([^>]*href="https?:\/\/(?!qdav\.mba)[^"]+"[^>]*)>/gi)].map((m2) => ({ attrs: m2[1], tag: m2[0] }));
+  };
+  const badOut = [];
+  const outUrls = new Set();
+  for (const { route, html } of pages) {
+    if (route === '' || route === 'blog/' || /\.(pdf|xml|txt)$/i.test(route)) continue;
+    const links = outboundOf(html);
+    for (const l of links) {
+      const href = (l.attrs.match(/href="([^"]+)"/i) || [])[1] || '';
+      outUrls.add(href);
+      if (!/rel="[^"]*noopener/i.test(l.attrs)) badOut.push(`${route || '/'}: no rel=noopener on ${href}`);
+      if (!/target="_blank"/i.test(l.attrs)) badOut.push(`${route || '/'}: no target=_blank on ${href}`);
+    }
+    const isPost = /^blog\/[^/]+\/$/.test(route);
+    const isBuyer = ['form-8283-crypto-appraisal/', 'date-of-death-bitcoin-valuation/', 'self-directed-ira-crypto-valuation/', 'divorce-crypto-valuation/', 'estate-crypto-appraisal/', 'cp2000-crypto-valuation/', 'amended-return-crypto-valuation/'].includes(route);
+    const isService = ['for-cpas/', 'for-attorneys/', 'sdira-valuations/', 'about-appraiser/'].includes(route);
+    if (isPost && (links.length < 3 || links.length > 6)) badOut.push(`${route}: ${links.length} outbound links (want 3-6)`);
+    if ((isBuyer || isService) && links.length < 3) badOut.push(`${route}: ${links.length} outbound links (want >=3)`);
+  }
+  record('11 outbound citations 3-6/page, noopener + _blank', badOut.length === 0, badOut.length ? badOut.join('\n') : `${outUrls.size} unique primary sources, all pages in range`);
+
+  // 12. Homepage: >700 visible words, all service + buyer-query + blog links, hero free of "IRS-qualified".
+  const home = pages.find((p) => p.route === '');
+  const homeChecks = [];
+  if (!home) homeChecks.push('homepage missing');
+  else {
+    const words = visibleText(home.html).split(' ').filter(Boolean).length;
+    if (words <= 700) homeChecks.push(`homepage visible words ${words} (want >700)`);
+    const required = ['/for-cpas/', '/for-attorneys/', '/sdira-valuations/', '/about-appraiser/', '/blog/',
+      '/form-8283-crypto-appraisal/', '/date-of-death-bitcoin-valuation/', '/self-directed-ira-crypto-valuation/',
+      '/divorce-crypto-valuation/', '/estate-crypto-appraisal/'];
+    for (const href of required) if (!home.html.includes(`href="${href}"`)) homeChecks.push(`homepage missing link ${href}`);
+    const hero = (home.html.match(/<div class="ph-hero">[\s\S]*?<\/div>/) || [''])[0];
+    if (/IRS[- ]qualified/i.test(hero)) homeChecks.push('hero still says IRS-qualified');
+    const h1 = (home.html.match(/<h1>([\s\S]*?)<\/h1>/i) || [])[1] || '';
+    if (!/QDAV/.test(h1)) homeChecks.push('H1 lacks QDAV');
+    const firstP = (home.html.match(/<p class="ph-lede">([\s\S]*?)<\/p>/i) || [])[1] || '';
+    if (!/Qualified Digital Asset Valuations \(QDAV\)/.test(firstP)) homeChecks.push('first paragraph lacks Qualified Digital Asset Valuations (QDAV)');
+    const title = (home.html.match(/<title>([\s\S]*?)<\/title>/i) || [])[1] || '';
+    if (!/QDAV/.test(title)) homeChecks.push('title lacks QDAV');
+    const orgHasAlt = ldNodes(home.html).some((n) => types(n).includes('Organization') && /QDAV/i.test(String(n.alternateName || '')));
+    if (!orgHasAlt) homeChecks.push('Organization schema alternateName lacks QDAV');
+  }
+  record('12 homepage >700 words, all links, hero terminology, QDAV brand signals', homeChecks.length === 0, homeChecks.length ? homeChecks.join('\n') : 'homepage OK (words, links, hero, QDAV title/H1/lede/schema)');
+
+  // 13. Feature images are WebP and under 150 KB.
+  const badWebp = [];
+  if (!LIVE) {
+    for (const slug of fs.readdirSync(path.join(PUB, 'blog'))) {
+      const dir = path.join(PUB, 'blog', slug);
+      if (!fs.statSync(dir).isDirectory() || !fs.existsSync(path.join(dir, 'final.md'))) continue;
+      const wp = path.join(dir, 'feature_image.webp');
+      if (!fs.existsSync(wp)) { badWebp.push(`${slug}: feature_image.webp missing`); continue; }
+      const size = fs.statSync(wp).size;
+      if (size > 150 * 1024) badWebp.push(`${slug}: ${size} bytes (over 150 KB)`);
+      if (fs.existsSync(path.join(dir, 'feature_image.png'))) badWebp.push(`${slug}: stale feature_image.png present`);
+    }
+  }
+  record('13 feature images WebP and <=150 KB', badWebp.length === 0, badWebp.length ? badWebp.join('\n') : 'all posts WebP under 150 KB');
+
+  // 14. In-prose internal linking rule for posts dated >= 2026-12-18:
+  //     2 links to /blog/... posts + 1 CTA link to a service/buyer page, inside the markdown prose.
+  const badProse = [];
+  const postsInScope = [];
+  for (const { route, html } of posts) {
+    const slug = route.replace(/^blog\/|\/$/g, '');
+    const date = slug.slice(0, 10);
+    if (date < '2026-12-18') continue;
+    postsInScope.push(slug);
+    let md = '';
+    try {
+      if (LIVE) md = await loadPage(`blog/${slug}/final.md`);
+      else md = fs.readFileSync(path.join(PUB, 'blog', slug, 'final.md'), 'utf8');
+    } catch { badProse.push(`${slug}: final.md not readable`); continue; }
+    const blogLinks = [...md.matchAll(/\]\((\/blog\/[a-z0-9-]+\/)\)/g)].map((m) => m[1]);
+    const ctaLinks = [...md.matchAll(/\]\((\/(?:for-cpas|for-attorneys|sdira-valuations|about-appraiser|form-8283-crypto-appraisal|date-of-death-bitcoin-valuation|self-directed-ira-crypto-valuation|divorce-crypto-valuation|estate-crypto-appraisal|cp2000-crypto-valuation|amended-return-crypto-valuation)\/)\)/g)];
+    if (blogLinks.length < 2) badProse.push(`${slug}: ${blogLinks.length} in-prose /blog/ links (want >=2)`);
+    if (ctaLinks.length < 1) badProse.push(`${slug}: no in-prose service/buyer CTA link`);
+  }
+  record('14 in-prose internal links (posts from 2026-12-18)', badProse.length === 0,
+    badProse.length ? badProse.join('\n') : `${postsInScope.length} post(s) from 2026-12-18 checked; gate armed`);
+
+  // 15. Outbound link HTTP status (live only).
+  if (LIVE) {
+    const bad = [];
+    for (const url of outUrls) {
+      let ok = false;
+      for (let i = 0; i < 2 && !ok; i++) {
+        try {
+          const res = await fetch(url, { method: 'HEAD', redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0 qdav-seo-audit' } });
+          ok = res.status === 200 || res.status === 206;
+          if (!ok && res.status === 405) {
+            const g = await fetch(url, { method: 'GET', redirect: 'follow', headers: { 'user-agent': 'Mozilla/5.0 qdav-seo-audit' } });
+            ok = g.status === 200;
+          }
+        } catch { /* retry */ }
+      }
+      if (!ok) bad.push(url);
+    }
+    record('15 outbound citation URLs return HTTP 200', bad.length === 0, bad.length ? bad.join('\n') : `${outUrls.size} unique outbound URLs OK`);
+  }
 
   /* --------------------------------------------------------------- report */
   let failed = 0;

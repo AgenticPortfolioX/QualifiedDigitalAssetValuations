@@ -12,7 +12,7 @@ author: "QDAV"
 
 ---
 
-The era of ambiguous cryptocurrency tax reporting has officially ended. With the issuance of the first Form 1099-DA for the 2025 tax year, the Internal Revenue Service has established a reporting framework that brings digital asset transactions into parity with traditional securities. For taxpayers, tax preparers, estate attorneys, and wealth managers alike, understanding the intersection of these new reporting requirements with existing qualified appraisal obligations is no longer optional — it is essential to maintaining compliance and avoiding costly penalties.
+The era of ambiguous cryptocurrency tax reporting has officially ended. With the issuance of the first [Form 1099-DA](https://www.irs.gov/forms-pubs/about-form-1099-da) for the 2025 tax year, the Internal Revenue Service has established a reporting framework that brings digital asset transactions into parity with traditional securities. For taxpayers, tax preparers, estate attorneys, and wealth managers alike, understanding the intersection of these new reporting requirements with existing [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) obligations is no longer optional — it is essential to maintaining compliance and avoiding costly penalties.
 
 This guide provides a comprehensive examination of the digital asset tax landscape in 2026, with particular emphasis on the qualified appraisal requirements under Internal Revenue Code Section 170(f)(11)(C), the mechanics of the new Form 1099-DA reporting regime, and the practical steps taxpayers must take to ensure their reporting withstands IRS scrutiny.
 
@@ -65,9 +65,9 @@ A common misconception among digital asset holders is that the price displayed o
 
 **First**, cryptocurrency is legally classified as **property**, not a security, for federal tax purposes. Notice 2014-21 established this classification, and subsequent guidance has reaffirmed it. Because cryptocurrency is not a "security" within the meaning of Section 165(g)(2) — which is limited to corporate stock, rights, bonds, and debentures — it does not qualify for the publicly traded securities exemption from the qualified appraisal requirement.
 
-**Second**, the Tax Court has made clear that reliance on exchange-reported values does not satisfy the requirements of Section 170(f)(11). In *Pankratz*, T.C. Memo. 2021-26, the court observed that "four mentions of 'appraisal,' 'appraiser,' or 'appraised' on one page of one form is pretty good notice that substantial noncash donations need to be backed up by an appraisal." The court was referring to Form 8283, Noncash Charitable Contributions, which Tax Court has held provides clear notice of the appraisal requirement.
+**Second**, the Tax Court has made clear that reliance on exchange-reported values does not satisfy the requirements of Section 170(f)(11). In *Pankratz*, T.C. Memo. 2021-26, the court observed that "four mentions of 'appraisal,' 'appraiser,' or 'appraised' on one page of one form is pretty good notice that substantial noncash donations need to be backed up by an appraisal." The court was referring to [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283), Noncash Charitable Contributions, which Tax Court has held provides clear notice of the appraisal requirement.
 
-**Third**, exchange prices reflect marginal transaction values at a point in time — they are not comprehensive fair market value determinations that account for the particular characteristics of the donated asset, market conditions affecting liquidity, or the specific valuation date. A qualified appraisal, by contrast, applies established USPAP (Uniform Standards of Professional Appraisal Practice) methodology to arrive at a supported, documented, and defensible fair market value opinion.
+**Third**, exchange prices reflect marginal transaction values at a point in time — they are not comprehensive fair market value determinations that account for the particular characteristics of the donated asset, market conditions affecting liquidity, or the specific valuation date. A qualified appraisal, by contrast, applies established [USPAP](https://appraisalfoundation.org/) (Uniform Standards of Professional Appraisal Practice) methodology to arrive at a supported, documented, and defensible fair market value opinion.
 
 ### The Tax Court Precedents
 
@@ -92,7 +92,7 @@ For taxpayers considering charitable contributions of digital assets, the compli
 
 ### Estate Tax Planning (Form 706)
 
-The qualified appraisal requirement extends well beyond charitable contributions. Estate tax returns (Form 706) require the fair market value of all assets owned by the decedent at the date of death, including digital assets. For estates with significant cryptocurrency, NFT, or other digital asset holdings, a qualified appraisal is essential to establishing the value reported on the estate tax return.
+The qualified appraisal requirement extends well beyond charitable contributions. Estate tax returns ([Form 706](https://www.irs.gov/forms-pubs/about-form-706)) require the fair market value of all assets owned by the decedent at the date of death, including digital assets. For estates with significant cryptocurrency, NFT, or other digital asset holdings, a qualified appraisal is essential to establishing the value reported on the estate tax return.
 
 The stakes are particularly high in this context because estate tax valuations are subject to IRS scrutiny, and undervaluation can result in substantial penalties. The IRS has established valuation examination programs that specifically target high-value estates, and digital assets are increasingly a focus of these examinations.
 
@@ -102,7 +102,7 @@ Self-directed IRA custodians are required to obtain annual valuations of the ass
 
 ### Gift Tax Returns (Form 709)
 
-Transfers of digital assets by gift — whether to family members, trusts, or other beneficiaries — trigger gift tax reporting requirements when the value exceeds the annual exclusion amount. For 2026, the annual gift tax exclusion is $18,000 per donee. Gifts of digital assets exceeding this threshold require a qualified appraisal to support the value reported on Form 709.
+Transfers of digital assets by gift — whether to family members, trusts, or other beneficiaries — trigger gift tax reporting requirements when the value exceeds the annual exclusion amount. For 2026, the annual gift tax exclusion is $18,000 per donee. Gifts of digital assets exceeding this threshold require a qualified appraisal to support the value reported on [Form 709](https://www.irs.gov/forms-pubs/about-form-709).
 
 ### Divorce and Marital Dissolution
 

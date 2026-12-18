@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
-      "image": "https://qdav.mba/assets/images/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/feature_image.png",
+      "image": "https://qdav.mba/assets/images/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "SDIRA Digital Asset Value Attestation",
@@ -54,15 +54,15 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Do I need a qualified appraisal every year for crypto in my SDIRA?",
+          "name": "1. Do I need a qualified appraisal every year for crypto in my SDIRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not necessarily. For deeply liquid assets such as Bitcoin and Ethereum, custodians and the IRS generally accept a documented, reasonable valuation — a date-stamped price record from a reputable source as of the December 31 valuation date. A qualified appraisal becomes the standard when the account holds illiquid or complex digital assets (NFTs, DeFi positions, locked or thinly traded tokens), when a taxable event like a Roth conversion or in-kind distribution is involved, when custodian policy requires it, or when the position is material to your financial picture."
+            "text": "Not necessarily. For deeply liquid assets such as Bitcoin and Ethereum, custodians and the IRS generally accept a documented, reasonable valuation \u2014 a date-stamped price record from a reputable source as of the December 31 valuation date. A qualified appraisal becomes the standard when the account holds illiquid or complex digital assets (NFTs, DeFi positions, locked or thinly traded tokens), when a taxable event like a Roth conversion or in-kind distribution is involved, when custodian policy requires it, or when the position is material to your financial picture."
           }
         },
         {
           "@type": "Question",
-          "name": "Can I use an exchange screenshot for the year-end value of my SDIRA crypto?",
+          "name": "2. Can I use an exchange screenshot for the year-end value of my SDIRA crypto?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "For Tier 1 assets, a date-stamped price record from a reputable, named venue is reasonable support. For NFTs, DeFi positions, and other illiquid assets, a screenshot is not a defensible valuation: it is self-selected, unverified, potentially wash-trade-inflated, and carries no professional accountability. An NFT's floor price, in particular, is not its fair market value under the standard adopted in United States v. Cartwright."
@@ -70,39 +70,39 @@
         },
         {
           "@type": "Question",
-          "name": "Who is allowed to perform the annual valuation of SDIRA digital assets?",
+          "name": "3. Who is allowed to perform the annual valuation of SDIRA digital assets?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The valuation must come from a competent, independent third party. The IRA owner, the owner's family, entities the owner controls, and other disqualified persons under IRC Section 4975 cannot perform the valuation. Custodians do not value alternative assets — they report the documentation the owner supplies. A USPAP-compliant qualified appraiser with verifiable digital asset experience satisfies the independence and competence requirements."
+            "text": "The valuation must come from a competent, independent third party. The IRA owner, the owner's family, entities the owner controls, and other disqualified persons under IRC Section 4975 cannot perform the valuation. Custodians do not value alternative assets \u2014 they report the documentation the owner supplies. A USPAP-compliant qualified appraiser with verifiable digital asset experience satisfies the independence and competence requirements."
           }
         },
         {
           "@type": "Question",
-          "name": "What happens if my SDIRA custodian does not receive a year-end value?",
+          "name": "4. What happens if my SDIRA custodian does not receive a year-end value?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The custodian must still file Form 5498, and it cannot report a value it does not have. Consequences vary by custodian and account agreement but commonly include compliance holds, accelerated deadlines, and in some cases forced liquidation provisions. Inaccurate or missing valuations are among the most commonly cited Form 5498 errors — and the exposure belongs to the account owner."
+            "text": "The custodian must still file Form 5498, and it cannot report a value it does not have. Consequences vary by custodian and account agreement but commonly include compliance holds, accelerated deadlines, and in some cases forced liquidation provisions. Inaccurate or missing valuations are among the most commonly cited Form 5498 errors \u2014 and the exposure belongs to the account owner."
           }
         },
         {
           "@type": "Question",
-          "name": "Can an IRA owner hold the private keys to crypto inside a self-directed IRA?",
+          "name": "5. Can an IRA owner hold the private keys to crypto inside a self-directed IRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Generally, no — not without serious risk. Personal control of the keys can support a deemed-distribution theory (the assets were available to the owner) and a prohibited-transaction theory (use of plan assets for personal benefit) under Section 4975. Legitimate arrangements hold keys in a custodian-controlled wallet or as an asset of an IRA-LLC managed under plan rules. If a platform gave you the keys and called the account self-directed, obtain immediate professional review."
+            "text": "Generally, no \u2014 not without serious risk. Personal control of the keys can support a deemed-distribution theory (the assets were available to the owner) and a prohibited-transaction theory (use of plan assets for personal benefit) under Section 4975. Legitimate arrangements hold keys in a custodian-controlled wallet or as an asset of an IRA-LLC managed under plan rules. If a platform gave you the keys and called the account self-directed, obtain immediate professional review."
           }
         },
         {
           "@type": "Question",
-          "name": "What value does the IRS use to calculate RMDs from a crypto IRA?",
+          "name": "6. What value does the IRS use to calculate RMDs from a crypto IRA?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "RMDs are calculated using the prior year-end (December 31) fair market value of the account divided by the life-expectancy factor from the IRS Uniform Lifetime Table — the same value reported on Form 5498. An understated year-end attestation therefore mechanically produces an understated RMD and, under SECURE 2.0, exposure to the 25 percent excise tax (reduced to 10 percent if corrected timely)."
+            "text": "RMDs are calculated using the prior year-end (December 31) fair market value of the account divided by the life-expectancy factor from the IRS Uniform Lifetime Table \u2014 the same value reported on Form 5498. An understated year-end attestation therefore mechanically produces an understated RMD and, under SECURE 2.0, exposure to the 25 percent excise tax (reduced to 10 percent if corrected timely)."
           }
         },
         {
           "@type": "Question",
-          "name": "Is staking or lending digital assets inside my SDIRA a prohibited transaction?",
+          "name": "7. Is staking or lending digital assets inside my SDIRA a prohibited transaction?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "There is no prohibited-transaction rule unique to digital assets, and staking or lending is not prohibited in itself. The analysis turns on who controls the asset and who receives the rewards. Rewards that accrue to the account are plan income; rewards that flow to the owner personally, or to a wallet the owner controls outside the plan, can constitute use of plan assets for personal benefit under Section 4975."
@@ -110,10 +110,10 @@
         },
         {
           "@type": "Question",
-          "name": "What documentation should I keep for my SDIRA's digital asset valuation?",
+          "name": "8. What documentation should I keep for my SDIRA's digital asset valuation?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Maintain the account inventory, wallet and contract addresses, purchase and transfer records, staking or lending agreements, the custodian's valuation form and documentation policy, date-stamped price evidence for liquid positions, and the full appraisal report for any professionally valued position. Retain the complete file permanently — the IRS can examine a valuation years after the custodian's portal purges the data."
+            "text": "Maintain the account inventory, wallet and contract addresses, purchase and transfer records, staking or lending agreements, the custodian's valuation form and documentation policy, date-stamped price evidence for liquid positions, and the full appraisal report for any professionally valued position. Retain the complete file permanently \u2014 the IRS can examine a valuation years after the custodian's portal purges the data. --- This article is provided for informational purposes and does not constitute legal, tax, or accounting advice. Valuation requirements vary by custodian and by individual circumstance. Consult your tax or legal advisor regarding your specific situation."
           }
         }
       ]
@@ -172,7 +172,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving SDIRA holders and custodians, HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that support SDIRA annual value attestations (Form 5498 reporting, Roth conversions, in-kind distributions, RMD calculations), IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 compliance where applicable, USPAP-compliant methodology, and defensible data for estates, gifts, charitable contributions, and IRS audit defense.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving SDIRA holders and custodians, HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, and tax professionals requiring IRS-defensible valuations. QDAV provides qualified appraiser services built on verifiable education and experience in the digital asset category, with reports that support SDIRA annual value attestations (Form 5498 reporting, Roth conversions, in-kind distributions, RMD calculations), IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17 compliance where applicable, USPAP-compliant methodology, and defensible data for estates, gifts, charitable contributions, and IRS audit defense.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

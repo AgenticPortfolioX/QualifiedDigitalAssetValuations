@@ -11,7 +11,7 @@ author: "QDAV"
 
 The Internal Revenue Code draws a sharp and consequential distinction between an **exchange-reported price** and a **qualified appraisal** — a distinction that many cryptocurrency investors, estate attorneys, tax professionals, and even some CPA firms do not fully appreciate. When a taxpayer holds $500,000 in Bitcoin, an NFT collection valued at $250,000, or a portfolio of staked Ether across multiple DeFi protocols, the question of what constitutes a qualified appraisal has direct implications for audit defense, penalty exposure, and the validity of the underlying tax position being reported.
 
-This guide provides a comprehensive examination of the qualified appraisal requirement as it applies to digital assets under federal tax law. We analyze the statutory framework of IRC §170(f)(11), the definitional requirements for both a qualified appraisal and a qualified appraiser, the role of USPAP (Uniform Standards of Professional Appraisal Practice) in digital asset valuation, and — critically — why the output of crypto tax software platforms does not satisfy the legal standard for a qualified appraisal.
+This guide provides a comprehensive examination of the qualified appraisal requirement as it applies to digital assets under federal tax law. We analyze the statutory framework of [IRC §170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170), the definitional requirements for both a qualified appraisal and a qualified appraiser, the role of [USPAP](https://appraisalfoundation.org/) (Uniform Standards of Professional Appraisal Practice) in digital asset valuation, and — critically — why the output of crypto tax software platforms does not satisfy the legal standard for a qualified appraisal.
 
 ---
 
@@ -246,7 +246,7 @@ The two serve complementary but distinct functions. Using crypto tax software in
 
 ### Completing Section B of Form 8283
 
-When a qualified appraisal is obtained in the charitable donation context, the taxpayer must attach Form 8283 (Noncash Charitable Contributions) to their tax return. Section B of the form requires:
+When a qualified appraisal is obtained in the charitable donation context, the taxpayer must attach [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) (Noncash Charitable Contributions) to their tax return. Section B of the form requires:
 
 1. **Donee information:** Name, address, and taxpayer identification number of the charitable organization.
 2. **Donor declaration:** Signature attesting to the accuracy of the information provided.
@@ -332,7 +332,7 @@ Each asset class receives methodology appropriate to its characteristics:
 
 ### Step 5: Report Preparation and Certification
 
-The final qualified appraisal report is prepared in compliance with USPAP Standard 8, containing the appraiser's certification, qualifications statement, detailed methodology, property descriptions, FMV conclusions, and all supporting documentation. The report is signed and dated by the qualified appraiser and is compatible with Form 8283, Form 709, and Form 706 filing requirements.
+The final qualified appraisal report is prepared in compliance with USPAP Standard 8, containing the appraiser's certification, qualifications statement, detailed methodology, property descriptions, FMV conclusions, and all supporting documentation. The report is signed and dated by the qualified appraiser and is compatible with Form 8283, [Form 709](https://www.irs.gov/forms-pubs/about-form-709), and [Form 706](https://www.irs.gov/forms-pubs/about-form-706) filing requirements.
 
 ---
 
@@ -360,7 +360,7 @@ A: Without a qualified appraisal, the taxpayer risks: (1) denial of the charitab
 
 **Q: Can I use an exchange price as my crypto valuation for IRS purposes?**
 
-A: For routine cost basis and gain/loss reporting on Form 1099-DA, exchange transaction prices are generally acceptable. However, for any purpose requiring substantiation of FMV — charitable donations, gift tax reporting, estate tax filings, trust funding, IRA valuations — an exchange price alone does not constitute a qualified appraisal. The IRS has explicitly stated in CCA 202302012 that exchange-reported values do not substitute for qualified appraisals.
+A: For routine cost basis and gain/loss reporting on [Form 1099-DA](https://www.irs.gov/forms-pubs/about-form-1099-da), exchange transaction prices are generally acceptable. However, for any purpose requiring substantiation of FMV — charitable donations, gift tax reporting, estate tax filings, trust funding, IRA valuations — an exchange price alone does not constitute a qualified appraisal. The IRS has explicitly stated in CCA 202302012 that exchange-reported values do not substitute for qualified appraisals.
 
 **Q: What is USPAP and why does it matter for crypto appraisals?**
 

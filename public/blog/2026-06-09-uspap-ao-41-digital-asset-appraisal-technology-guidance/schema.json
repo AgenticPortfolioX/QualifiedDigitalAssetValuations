@@ -5,7 +5,7 @@
       "@type": "Article",
       "@id": "https://qdav.mba/#article-2026-06-09",
       "headline": "USPAP Advisory Opinion 41 and Digital Asset Appraisals: What the New Technology Guidance Means for Crypto and NFT Valuation Professionals",
-      "description": "The Appraisal Standards Board adopted Advisory Opinion 41 on April 23, 2026, replacing AO-18 and AO-37 with modernized guidance on technology use in appraisals. This guide examines AO-41's implications for digital asset and cryptocurrency valuation — covering appraiser responsibility, AI and blockchain tool competency, confidentiality in cloud-based systems, and workfile documentation requirements.",
+      "description": "The Appraisal Standards Board adopted Advisory Opinion 41 on April 23, 2026, replacing AO-18 and AO-37 with modernized guidance on technology use in appraisals. This guide examines AO-41's implications for digital asset and cryptocurrency valuation \u2014 covering appraiser responsibility, AI and blockchain tool competency, confidentiality in cloud-based systems, and workfile documentation requirements.",
       "datePublished": "2026-06-09",
       "dateModified": "2026-06-09",
       "author": {
@@ -24,13 +24,24 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog"
       },
-      "image": "https://qdav.mba/assets/images/2026-06-09-uspap-ao-41-digital-asset-appraisal-technology-guidance/feature_image.png",
+      "image": "https://qdav.mba/assets/images/2026-06-09-uspap-ao-41-digital-asset-appraisal-technology-guidance/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "USPAP Advisory Opinion 41",
         "description": "Guidance on the use of technology, including AI, in appraisal and appraisal review assignments, adopted April 23, 2026 by the Appraisal Standards Board."
       },
-      "keywords": ["USPAP Advisory Opinion 41", "AO-41", "digital asset appraisal", "cryptocurrency valuation", "NFT appraisal", "qualified appraisal", "USPAP technology guidance", "blockchain valuation", "appraisal standards", "technology in appraisal"]
+      "keywords": [
+        "USPAP Advisory Opinion 41",
+        "AO-41",
+        "digital asset appraisal",
+        "cryptocurrency valuation",
+        "NFT appraisal",
+        "qualified appraisal",
+        "USPAP technology guidance",
+        "blockchain valuation",
+        "appraisal standards",
+        "technology in appraisal"
+      ]
     },
     {
       "@type": "FAQPage",
@@ -38,15 +49,15 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does AO-41 create new USPAP requirements?",
+          "name": "1. Does AO-41 create new USPAP requirements?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. AO-41 does not create new standards or reinterpret existing ones. It illustrates how existing USPAP obligations — including the ETHICS RULE, COMPETENCY RULE, SCOPE OF WORK RULE, and RECORD KEEPING RULE — apply when appraisers use technology in their practice."
+            "text": "No. AO-41 does not create new standards or reinterpret existing ones. It illustrates how existing USPAP obligations \u2014 including the ETHICS RULE, COMPETENCY RULE, SCOPE OF WORK RULE, and RECORD KEEPING RULE \u2014 apply when appraisers use technology in their practice."
           }
         },
         {
           "@type": "Question",
-          "name": "Does AO-41 apply to digital asset appraisals specifically?",
+          "name": "2. Does AO-41 apply to digital asset appraisals specifically?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "While AO-41 is written generically to apply across all appraisal disciplines, its provisions are directly relevant to digital asset appraisals given the inherently technological nature of blockchain-based valuation. The advisory's guidance on confidentiality, documentation, and competency has particular force in this context."
@@ -54,23 +65,23 @@
         },
         {
           "@type": "Question",
-          "name": "Do I need to disclose every tool used in my digital asset appraisal?",
+          "name": "3. Do I need to disclose every tool used in my digital asset appraisal?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Under AO-41, disclosure is required only when omission would make the report misleading. Tools used for formatting, grammar, or non-analytical purposes do not require disclosure. Tools that materially contribute to the analysis or conclusions — such as AI models or proprietary algorithms — may warrant disclosure."
+            "text": "No. Under AO-41, disclosure is required only when omission would make the report misleading. Tools used for formatting, grammar, or non-analytical purposes do not require disclosure. Tools that materially contribute to the analysis or conclusions \u2014 such as AI models or proprietary algorithms \u2014 may warrant disclosure."
           }
         },
         {
           "@type": "Question",
-          "name": "Can the IRS challenge a digital asset appraisal because of technology use?",
+          "name": "4. Can the IRS challenge a digital asset appraisal because of technology use?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Not on the basis of technology use alone. AO-41 explicitly affirms that appraisers may use technology tools. The question for IRS purposes is whether the appraisal is a qualified appraisal under Section 170 of the Internal Revenue Code, performed by a qualified appraiser, and supported by competent evidence — regardless of which tools were used in its preparation."
+            "text": "Not on the basis of technology use alone. AO-41 explicitly affirms that appraisers may use technology tools. The question for IRS purposes is whether the appraisal is a qualified appraisal under Section 170 of the Internal Revenue Code, performed by a qualified appraiser, and supported by competent evidence \u2014 regardless of which tools were used in its preparation."
           }
         },
         {
           "@type": "Question",
-          "name": "What happens if a client restricts my use of certain valuation tools?",
+          "name": "5. What happens if a client restricts my use of certain valuation tools?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Under AO-41, clients may prohibit or require specific tools, but they cannot restrict the scope of work to a degree that prevents credible assignment results. If a restriction would prevent the appraiser from forming a reliable opinion of value, the appraiser must decline or modify the assignment."
@@ -78,7 +89,7 @@
         },
         {
           "@type": "Question",
-          "name": "How should digital asset appraisers document their use of AI tools?",
+          "name": "6. How should digital asset appraisers document their use of AI tools?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Under AO-41, if AI output is relied upon, the workfile should include the tool's output, the prompts or instructions provided, and the appraiser's analysis explaining how the output was incorporated into the assignment results. If AI is reviewed but not relied upon, documentation requirements depend on the scope of work."
@@ -86,7 +97,7 @@
         },
         {
           "@type": "Question",
-          "name": "When did AO-41 take effect?",
+          "name": "7. When did AO-41 take effect?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "AO-41 was adopted by the Appraisal Standards Board on April 23, 2026, and is effective immediately. It replaces Advisory Opinion 18 (Automated Valuation Models) and Advisory Opinion 37 (Computer-Assisted Valuation Tools)."
@@ -94,10 +105,10 @@
         },
         {
           "@type": "Question",
-          "name": "How does AO-41 protect client confidentiality in cloud-based systems?",
+          "name": "8. How does AO-41 protect client confidentiality in cloud-based systems?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "AO-41 requires appraisers to take reasonable steps to ensure that entering confidential information into any tool — especially AI or cloud-based platforms — does not improperly disclose confidential information or violate client confidentiality requirements. This includes reviewing the tool's privacy policy and data handling practices."
+            "text": "AO-41 requires appraisers to take reasonable steps to ensure that entering confidential information into any tool \u2014 especially AI or cloud-based platforms \u2014 does not improperly disclose confidential information or violate client confidentiality requirements. This includes reviewing the tool's privacy policy and data handling practices. ---"
           }
         }
       ]
@@ -137,7 +148,13 @@
       "priceRange": "$$",
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
         "opens": "09:00",
         "closes": "17:00"
       },
@@ -158,9 +175,19 @@
       "serviceType": "Qualified Appraisal",
       "audience": {
         "@type": "Audience",
-        "audienceType": ["Estate Attorneys", "CPAs", "Tax Professionals", "HNW Individuals", "SDIRA Holders"]
+        "audienceType": [
+          "Estate Attorneys",
+          "CPAs",
+          "Tax Professionals",
+          "HNW Individuals",
+          "SDIRA Holders"
+        ]
       },
-      "areaServed": ["Metro Detroit", "Michigan", "United States"],
+      "areaServed": [
+        "Metro Detroit",
+        "Michigan",
+        "United States"
+      ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Appraisal Services",

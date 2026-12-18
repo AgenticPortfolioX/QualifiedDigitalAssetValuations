@@ -19,12 +19,12 @@
 
 1. **final.md** — Blog post content (blog_final/final.md)
 2. **sdira_compliance_schema.json** — JSON-LD structured data (sdira_compliance_schema/)
-3. **feature_image.png** — Featured image 1280x720 (blog_images/)
+3. **feature_image.webp** — Featured image 1280x720 (blog_images/)
 4. **publish_instructions.md** — This file
 
 ## Publication Steps
 
-1. **Upload feature_image.png** to the website's assets/images/2026-07-17-irs-audit-defense-digital-asset-qualified-appraisal/ directory
+1. **Upload feature_image.webp** to the website's assets/images/2026-07-17-irs-audit-defense-digital-asset-qualified-appraisal/ directory
 2. **Publish final.md** content to the blog CMS
 3. **Inject sdira_compliance_schema.json** into the page `<head>` as `<script type="application/ld+json">`
 4. **Set canonical URL** to: https://qdav.mba/#blog/2026-07-17-irs-audit-defense-digital-asset-qualified-appraisal

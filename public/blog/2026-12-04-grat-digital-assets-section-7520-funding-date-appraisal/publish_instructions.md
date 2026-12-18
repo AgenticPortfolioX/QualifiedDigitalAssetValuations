@@ -10,7 +10,7 @@
 | File | Purpose |
 |---|---|
 | `final.md` | Post source. YAML frontmatter (title, date, description, category "QDAV", author "QDAV") supplies the page title, meta description, canonical and Article JSON-LD. |
-| `feature_image.png` | 1280x720 feature image, 248 KB. |
+| `feature_image.webp` | 1280x720 feature image, 248 KB. |
 | `schema.json` | JSON-LD graph: Article + FAQPage + LocalBusiness + Service. Injected into `<head>` at build time. |
 | `sdira_compliance_schema.json` | Identical alias. The QDAV registry reads this filename; the site builder reads `schema.json`. Ship both. |
 | `publish_instructions.md` | This file. |

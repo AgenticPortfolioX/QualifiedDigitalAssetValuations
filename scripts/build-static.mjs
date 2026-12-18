@@ -91,7 +91,13 @@ function fixLinks(html) {
     .replace(/href="(?:https:\/\/qdav\.mba)?#blog-post\/([a-z0-9-]+)"/gi, 'href="/blog/$1/"')
     .replace(/href="(?:https:\/\/qdav\.mba)?\/#(scope|quote|compliance|about|blog|confirmation|privacy|terms)"/gi, 'href="/#$1"')
     .replace(/href="#(scope|quote|compliance|about|blog|privacy|terms)"/gi, 'href="/#$1"')
-    .replace(/<a (?![^>]*rel=)([^>]*href="https?:\/\/(?!qdav\.mba)[^"]+"[^>]*)>/gi, '<a rel="noopener" $1>');
+    .replace(/<a\s([^>]*href="https?:\/\/(?!qdav\.mba)[^"]+"[^>]*)>/gi, (m, attrs) => {
+      let a = attrs;
+      if (!/\brel=/i.test(a)) a += ' rel="noopener"';
+      else if (!/noopener/i.test(a)) a = a.replace(/rel="([^"]*)"/i, 'rel="noopener $1"');
+      if (!/\btarget=/i.test(a)) a += ' target="_blank"';
+      return `<a ${a}>`;
+    });
 }
 
 const PILLARS = [
@@ -139,21 +145,15 @@ function loadPosts() {
     const description = data.description || data.meta_description || '';
     const pillar = classify(`${displayTitle} ${data.title || ''} ${description}`);
 
-    // Real pixel dimensions, so the inline <img> reserves the correct box
-    // (CLS) instead of assuming every feature image is 1280x720.
-    let imgW = 1280;
-    let imgH = 720;
-    const imgPath = path.join(folder, 'feature_image.png');
-    if (fs.existsSync(imgPath)) {
-      const head = Buffer.alloc(26);
-      const fd = fs.openSync(imgPath, 'r');
-      fs.readSync(fd, head, 0, 26, 0);
-      fs.closeSync(fd);
-      if (head.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]))) {
-        imgW = head.readUInt32BE(16);
-        imgH = head.readUInt32BE(20);
-      }
-    }
+    // Feature images ship as compressed WebP at a fixed 1280x720, so the inline
+    // <img> reserves the exact box (CLS) without a header parse.
+    const imgW = 1280;
+    const imgH = 720;
+    const imgFile = fs.existsSync(path.join(folder, 'feature_image.webp'))
+      ? 'feature_image.webp'
+      : fs.existsSync(path.join(folder, 'feature_image.png'))
+        ? 'feature_image.png'
+        : null;
 
     posts.push({
       slug: dir,
@@ -171,7 +171,8 @@ function loadPosts() {
       pillar,
       html,
       schema,
-      hasImage: fs.existsSync(path.join(folder, 'feature_image.png')),
+      hasImage: !!imgFile,
+      imgFile: imgFile || 'feature_image.webp',
     });
   }
   posts.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : a.slug < b.slug ? 1 : -1));
@@ -228,7 +229,7 @@ function articleGraph(post, related) {
       author: { '@id': `${BASE}/about-appraiser/#person` },
       publisher: orgRef(),
       mainEntityOfPage: { '@type': 'WebPage', '@id': post.absUrl },
-      image: post.hasImage ? `${BASE}/blog/${post.slug}/feature_image.png` : `${BASE}/banner.png`,
+      image: post.hasImage ? `${BASE}/blog/${post.slug}/${post.imgFile}` : `${BASE}/banner.png`,
     });
   }
 
@@ -272,7 +273,7 @@ function articleGraph(post, related) {
       // E-E-A-T: the named appraiser authors the analysis, the firm publishes it.
       node.author = personRef();
       node.publisher = orgRef();
-      if (!node.image) node.image = post.hasImage ? `${BASE}/blog/${post.slug}/feature_image.png` : `${BASE}/banner.png`;
+      if (!node.image) node.image = post.hasImage ? `${BASE}/blog/${post.slug}/${post.imgFile}` : `${BASE}/banner.png`;
       if (!node.inLanguage) node.inLanguage = 'en-US';
     }
   }
@@ -349,7 +350,7 @@ function postPage(post, related) {
   const alt = esc(`Illustration for the QDAV analysis "${post.displayTitle.replace(/\s+/g, ' ').slice(0, 110)}"`);
   const figure = post.hasImage
     ? `<figure class="post-figure">
-      <img src="/blog/${post.slug}/feature_image.png" alt="${alt}" width="${post.imgW}" height="${post.imgH}" loading="eager" decoding="async">
+      <img src="/blog/${post.slug}/${post.imgFile}" alt="${alt}" width="${post.imgW}" height="${post.imgH}" loading="eager" decoding="async">
       <figcaption>${esc(post.pillar.label)} &middot; ${post.date}</figcaption>
     </figure>`
     : '';
@@ -378,7 +379,7 @@ function postPage(post, related) {
     body,
     jsonLd: articleGraph(post, related),
     ogType: 'article',
-    image: post.hasImage ? `${BASE}/blog/${post.slug}/feature_image.png` : `${BASE}/banner.png`,
+    image: post.hasImage ? `${BASE}/blog/${post.slug}/${post.imgFile}` : `${BASE}/banner.png`,
     published: post.date,
     modified: post.date,
     activePath: '/blog/',
@@ -490,7 +491,8 @@ function sitemap(posts) {
     { loc: `${BASE}/sdira-valuations/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
     { loc: `${BASE}/about-appraiser/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
     ...['/form-8283-crypto-appraisal/', '/date-of-death-bitcoin-valuation/', '/self-directed-ira-crypto-valuation/',
-        '/divorce-crypto-valuation/', '/estate-crypto-appraisal/'].map((p) => (
+        '/divorce-crypto-valuation/', '/estate-crypto-appraisal/', '/cp2000-crypto-valuation/',
+        '/amended-return-crypto-valuation/'].map((p) => (
       { loc: `${BASE}${p}`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' }
     )),
     { loc: `${BASE}/blog/`, lastmod: posts[0]?.date || PAGE_LASTMOD, pri: '0.8', freq: 'weekly' },
@@ -542,7 +544,7 @@ ${items
       <pubDate>${rfc822(p.date)}</pubDate>
       <category>${xmlEsc(p.pillar.label)}</category>
       <description>${xmlEsc(firstSentence(p.description, 400))}</description>
-${p.hasImage ? `      <enclosure url="${BASE}/blog/${p.slug}/feature_image.png" type="image/png" length="0" />\n` : ''}    </item>`
+${p.hasImage ? `      <enclosure url="${BASE}/blog/${p.slug}/${p.imgFile}" type="image/webp" length="0" />\n` : ''}    </item>`
   )
   .join('\n')}
   </channel>
@@ -580,18 +582,64 @@ ${guides}
 const HOME_MARKUP = `
 <div id="prerender-home">
   <div class="ph-hero">
-    <p class="ph-kicker">USPAP-compliant &middot; IRS-qualified</p>
-    <h1>Digital asset appraisals an examiner cannot argue with</h1>
-    <p class="ph-lede">Qualified appraisals of cryptocurrency, tokens, and NFTs for charitable contributions, estate and gift returns, self-directed IRAs, and litigation. One appraiser signs the report, certifies the number, and keeps the workfile.</p>
-    <p class="ph-cta"><a class="ph-btn" href="/#quote">Request a quote</a> <a class="ph-link" href="/about-appraiser/">See the credentials and a sample report</a></p>
+    <p class="ph-kicker">Qualified appraiser under Treas. Reg. &sect; 1.170A-17 &middot; USPAP Standards 7 and 8</p>
+    <h1>QDAV: digital asset appraisals an examiner cannot argue with</h1>
+    <p class="ph-lede">Qualified Digital Asset Valuations (QDAV) prepares independent, USPAP-compliant appraisals of Bitcoin, cryptocurrency, tokens, and NFTs for charitable contributions, estate and gift returns, self-directed IRAs, and litigation. One appraiser signs the report, certifies the number, and keeps the workfile, in all fifty states.</p>
+    <p class="ph-cta"><a class="ph-btn" href="/#quote">Request a quote</a> <a class="ph-link" href="/about-appraiser/">See the credentials and a sample report</a>${CFG.bookingUrl ? ` <a class="ph-link" href="${esc(CFG.bookingUrl)}" rel="noopener" target="_blank">Book a 15-minute consult</a>` : ''}</p>
   </div>
-  <div class="ph-grid">
-    <div class="ph-card"><h2><a href="/for-cpas/">For CPAs and tax preparers</a></h2><p>Form 8283 Section B donations over $5,000, cost basis reconstruction, and CP2000 responses. QDAV signs Part IV and carries the IRC 6695A exposure.</p></div>
-    <div class="ph-card"><h2><a href="/for-attorneys/">For estate and tax attorneys</a></h2><p>Form 706 date-of-death and Form 709 gift valuations, alternate valuation elections, illiquid tokens and DeFi positions, USPAP Standards 7 and 8 workfile.</p></div>
-    <div class="ph-card"><h2><a href="/sdira-valuations/">For self-directed IRAs</a></h2><p>Annual fair market value for Form 5498, Roth conversion values, and custodian-ready schedules for positions no market feed can price.</p></div>
-    <div class="ph-card"><h2><a href="/blog/">Published analysis</a></h2><p>The statutes, forms, and valuation questions that decide an appraisal, written for the adviser who has to defend the number.</p></div>
-  </div>
-  <p class="ph-foot">${esc(CFG.phoneDisplay)} &middot; ${esc(CFG.address.city)}, ${esc(CFG.address.region)} &middot; <a href="/about-appraiser/">Justin Gramke, MBA, CAMS — IRS Qualified Appraiser</a>, all fifty states</p>
+
+  <section class="ph-sec">
+    <h2>What QDAV does</h2>
+    <p>QDAV is an independent appraisal practice for digital assets as personal property. Reports are prepared under USPAP Standards 7 and 8, signed by Justin Gramke, MBA, CAMS, a qualified appraiser under Treas. Reg. &sect; 1.170A-17 (IRC &sect; 170(f)(11)(E)). Engagements are fixed-fee, never contingent on the value concluded, and typically delivered in 48 to 72 hours. The firm does not prepare tax returns, does not provide legal or tax advice, and does not opine on tax treatment.</p>
+  </section>
+
+  <section class="ph-sec">
+    <h2>Who QDAV works with</h2>
+    <div class="ph-grid">
+      <div class="ph-card"><h2><a href="/for-cpas/">For CPAs and tax preparers</a></h2><p>Form 8283 Section B donations over $5,000, cost basis reconstruction, and CP2000 responses. QDAV signs Part IV and carries the IRC 6695A exposure.</p></div>
+      <div class="ph-card"><h2><a href="/for-attorneys/">For estate and tax attorneys</a></h2><p>Form 706 date-of-death and Form 709 gift valuations, alternate valuation elections, illiquid tokens and DeFi positions, USPAP Standards 7 and 8 workfile.</p></div>
+      <div class="ph-card"><h2><a href="/sdira-valuations/">For self-directed IRAs</a></h2><p>Annual fair market value for Form 5498, Roth conversion values, and custodian-ready schedules for positions no market feed can price.</p></div>
+      <div class="ph-card"><h2><a href="/about-appraiser/">The appraiser and the method</a></h2><p>Credentials, the price evidence hierarchy, the record-keeping rule, and a redacted fifteen-page sample qualified appraisal you can read before engaging the firm.</p></div>
+    </div>
+  </section>
+
+  <section class="ph-sec">
+    <h2>Guides by filing question</h2>
+    <div class="ph-grid">
+      <div class="ph-card"><h2><a href="/form-8283-crypto-appraisal/">Crypto appraisal for IRS Form 8283</a></h2><p>A qualified appraisal is required for a charitable donation of digital assets claimed above $5,000. QDAV signs the Section B Part IV declaration.</p></div>
+      <div class="ph-card"><h2><a href="/date-of-death-bitcoin-valuation/">Date-of-death Bitcoin valuation</a></h2><p>Fair market value at the date of death for Form 706 and the stepped-up basis under IRC &sect; 1014, or the alternate valuation date under IRC &sect; 2032.</p></div>
+      <div class="ph-card"><h2><a href="/self-directed-ira-crypto-valuation/">Self-directed IRA year-end valuation</a></h2><p>December 31 fair market value for Form 5498, plus a separate value at any Roth conversion or in-kind distribution date.</p></div>
+      <div class="ph-card"><h2><a href="/divorce-crypto-valuation/">Divorce crypto valuation</a></h2><p>Date-specific, litigation-ready USPAP valuations for family law counsel, with wallet and exchange analysis documented for the record.</p></div>
+      <div class="ph-card"><h2><a href="/estate-crypto-appraisal/">Estate and trust crypto appraisal</a></h2><p>Probate, trust administration, and fiduciary accounting values at the date of death, of distribution, or of the alternate valuation election.</p></div>
+      <div class="ph-card"><h2><a href="/cp2000-crypto-valuation/">CP2000 crypto valuation</a></h2><p>Where an IRS notice turns on value: an independent value opinion for illiquid tokens, historical pricing, or charitable substantiation.</p></div>
+      <div class="ph-card"><h2><a href="/amended-return-crypto-valuation/">Amended return crypto valuation</a></h2><p>When a Form 1040-X changes a digital asset value, a defensible fair market value as of the original date.</p></div>
+      <div class="ph-card"><h2><a href="/blog/">Published analysis</a></h2><p>Statutes, forms, and valuation questions that decide an appraisal, written for the adviser who has to defend the number.</p></div>
+    </div>
+  </section>
+
+  <section class="ph-sec">
+    <h2>How a QDAV valuation is built</h2>
+    <p>Every report rests on the same four steps. First, the property is identified by network and contract address, not by ticker. Second, custody and quantity are verified from public ledger data at a bounded block height using two independent sources. Third, the unit value is developed from the primary active marketplace with volume-weighted closes, then tested against the cross-venue range for dispersion. Fourth, any discount for size, lockup, or transfer restriction is documented as a decision, supported by evidence rather than assumed as a percentage.</p>
+    <ul>
+      <li>The valuation date, standard of value, and intended users are stated once, in writing, in the engagement letter and the report.</li>
+      <li>Price evidence is ranked: executed trades, then binding quotes, then third-party venue data, each with a timestamp.</li>
+      <li>The workfile, including market snapshots and the evidence relied on, is retained for five years under the USPAP Record Keeping Rule.</li>
+    </ul>
+  </section>
+
+  <section class="ph-sec ph-faq">
+    <h2>Frequently asked questions</h2>
+    <h3>When is an IRS Form 8283 qualified appraisal required for cryptocurrency donations?</h3>
+    <p>Under Internal Revenue Code Section 170(f)(11) and Treas. Reg. &sect; 1.170A-17, any charitable deduction for cryptocurrency, NFTs, or digital assets exceeding $5,000 requires a formal Qualified Appraisal prepared and signed by an independent Qualified Appraiser, along with Form 8283 Section B.</p>
+    <h3>Can exchange prices or crypto tax software replace an IRS qualified appraisal?</h3>
+    <p>No. In IRS Chief Counsel Advice (CCA 202302012), the IRS ruled that exchange price tickers (such as Coinbase or CoinMarketCap) or automated tax software reports do not satisfy the statutory qualified appraisal requirement for non-cash donations over $5,000.</p>
+    <h3>Who qualifies as an IRS Qualified Appraiser for digital assets?</h3>
+    <p>An IRS Qualified Appraiser must meet statutory education and experience requirements under Treas. Reg. &sect; 1.170A-17, hold verifiable credentials in appraisal practice, strictly adhere to USPAP (Uniform Standards of Professional Appraisal Practice), and maintain complete independence from the donor and recipient charity.</p>
+    <h3>Why is an appraisal necessary for cryptocurrency in a Self-Directed IRA (SDIRA)?</h3>
+    <p>SDIRA custodians require an independent annual Fair Market Value (FMV) appraisal to report asset values to the IRS on Form 5498, verify account solvency, and calculate Required Minimum Distributions (RMDs).</p>
+  </section>
+
+  <p class="ph-foot">${esc(CFG.phoneDisplay)} &middot; ${esc(CFG.address.city)}, ${esc(CFG.address.region)} &middot; <a href="/about-appraiser/">Justin Gramke, MBA, CAMS</a>, qualified appraiser under Treas. Reg. &sect; 1.170A-17, all fifty states</p>
 </div>`.trim();
 
 const HOME_CSS = `
@@ -603,12 +651,19 @@ const HOME_CSS = `
 #prerender-home .ph-lede{font-size:18.5px;line-height:1.6;color:#3c4043;max-width:42em;margin:0 0 20px}
 #prerender-home .ph-btn{display:inline-block;background:#1a73e8;color:#fff;font-weight:700;padding:12px 20px;border-radius:8px;text-decoration:none}
 #prerender-home .ph-link{margin-left:16px;color:#1a73e8;font-weight:600;text-decoration:none}
-#prerender-home .ph-grid{max-width:980px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:18px}
+#prerender-home .ph-grid{max-width:980px;margin:0 auto 18px;display:grid;grid-template-columns:1fr 1fr;gap:18px}
 #prerender-home .ph-card{border:1px solid #e3e6ea;border-radius:12px;padding:18px 20px}
 #prerender-home .ph-card h2{font-size:18px;margin:0 0 8px;font-weight:800}
 #prerender-home .ph-card h2 a{color:#202124;text-decoration:none}
 #prerender-home .ph-card p{margin:0;font-size:15px;line-height:1.55;color:#3c4043}
 #prerender-home .ph-foot{max-width:980px;margin:26px auto 0;font-size:13.5px;color:#5f6368}
+#prerender-home .ph-sec{max-width:980px;margin:0 auto 30px}
+#prerender-home .ph-sec>h2{font-size:22px;font-weight:850;margin:0 0 10px;letter-spacing:-.01em}
+#prerender-home .ph-sec>p{font-size:15.5px;line-height:1.6;color:#3c4043;margin:0 0 12px}
+#prerender-home .ph-sec ul{margin:0;padding-left:20px;color:#3c4043;font-size:15px;line-height:1.55}
+#prerender-home .ph-sec li{margin-bottom:6px}
+#prerender-home .ph-faq h3{font-size:16px;font-weight:800;margin:18px 0 4px}
+#prerender-home .ph-faq p{font-size:15px;line-height:1.55;color:#3c4043;margin:0}
 #prerender-home a{color:#1a73e8}
 @media(max-width:800px){#prerender-home h1{font-size:30px}#prerender-home .ph-grid{grid-template-columns:1fr}}
 </style>`;
@@ -716,7 +771,7 @@ function main() {
   injectHome();
 
   log(`${posts.length} post pages`);
-  log('indexes: /blog/ + 4 service pages + 5 buyer-query pages');
+  log('indexes: /blog/ + 4 service pages + 7 buyer-query pages');
   log('sitemap.xml, feed.xml, llms.txt, robots.txt, index.html updated');
   const pillars = {};
   for (const p of posts) pillars[p.pillar.label] = (pillars[p.pillar.label] || 0) + 1;

@@ -7,7 +7,7 @@
     "date": "2026-12-04",
     "description": "A GRAT funded with bitcoin or another digital asset is a valuation problem before it is an estate planning technique. This analysis sets out the Section 7520 rate that fixes the annuity, the funding-date appraisal that fixes the gift, the in-kind payment mechanics that keep the annuity qualified, and the disclosure rule that decides whether the IRS can reopen the return.",
     "category": "QDAV",
-    "image": "/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/feature_image.png",
+    "image": "/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/feature_image.webp",
     "path": "/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/final.md",
     "schema": "/blog/2026-12-04-grat-digital-assets-section-7520-funding-date-appraisal/sdira_compliance_schema.json"
   },
@@ -19,7 +19,7 @@
     "date": "2026-12-01",
     "description": "A stablecoin is the one digital asset that invites a practitioner to skip the valuation question, because the symbol says a dollar and the issuer says par. This analysis separates the contractual claim from the market price, reads the primary-versus-secondary market split through the March 2023 USDC weekend, the May 2022 UST collapse and the forty-minute USDe print of October 2025, and sets out what a defensible fair market value determination has to contain under Treas. Reg. Section 20.2031-1(b), Form 8283 Section B box k, and the alternate valuation election that cannot rescue a depeg.",
     "category": "QDAV",
-    "image": "/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/feature_image.png",
+    "image": "/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/feature_image.webp",
     "path": "/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/final.md",
     "schema": "/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/sdira_compliance_schema.json"
   },
@@ -31,7 +31,7 @@
     "date": "2026-11-27",
     "description": "The first filing season in which the IRS holds mass proceeds-only Forms 1099-DA is producing Automated Underreporter matches at scale. This analysis reads the CP2000 from the inside, separates the basis-matching notice a ledger can answer from the valuation-matching notice only fair market value evidence can answer, and traces the Section 6201(d) burden of production through the ninety-day letter.",
     "category": "QDAV",
-    "image": "/blog/2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation/feature_image.png",
+    "image": "/blog/2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation/feature_image.webp",
     "path": "/blog/2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation/final.md",
     "schema": "/blog/2026-11-27-cp2000-automated-underreporter-form-1099-da-digital-asset-valuation/sdira_compliance_schema.json"
   },
@@ -43,7 +43,7 @@
     "date": "2026-11-24",
     "description": "A self-directed IRA holding digital assets produces two numbers every year and taxes both of them. This analysis fixes the December 31 account balance under Treas. Reg. Section 1.401(a)(9)-5, works the Uniform Lifetime Table, follows an in-kind token distribution through Form 1099-R code K, and computes the Section 4974 excise tax that a stale quote creates.",
     "category": "QDAV",
-    "image": "/blog/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation/feature_image.png",
+    "image": "/blog/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation/feature_image.webp",
     "path": "/blog/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation/final.md",
     "schema": "/blog/2026-11-24-rmd-required-minimum-distributions-digital-assets-sdira-valuation/sdira_compliance_schema.json"
   },
@@ -55,7 +55,7 @@
     "date": "2026-11-20",
     "description": "A digital asset position carries dozens of simultaneous prices and no closing auction. Treasury Regulation Section 20.2031-2 already sets a five-tier ladder of price evidence and names the exchange that counts; this analysis applies that ladder tier by tier, fixes the timestamp convention, separates price from executable liquidity, and specifies the file a qualified appraisal has to hold.",
     "category": "QDAV",
-    "image": "/blog/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market/feature_image.png",
+    "image": "/blog/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market/feature_image.webp",
     "path": "/blog/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market/final.md",
     "schema": "/blog/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market/sdira_compliance_schema.json"
   },
@@ -67,7 +67,7 @@
     "date": "2026-11-17",
     "description": "A trustee inherits an asset with no custodian, no statement, and a price that answers only one of three statutory questions. This analysis works through MCL 700.1502 through 700.1509, the diversification default of MCL 700.1504, the impartiality requirement of MCL 555.503, the four conditions and eight prohibitions of the adjustment power at MCL 555.504, the parallel allocations of fiduciary accounting income and distributable net income under IRC Sections 643, 661, 662, and 663(b), and the market-value demand of MCL 700.7814(3).",
     "category": "QDAV",
-    "image": "/blog/2026-11-17-trustee-digital-asset-valuation-prudent-investor-rule-power-to-adjust/feature_image.png",
+    "image": "/blog/2026-11-17-trustee-digital-asset-valuation-prudent-investor-rule-power-to-adjust/feature_image.webp",
     "path": "/blog/2026-11-17-trustee-digital-asset-valuation-prudent-investor-rule-power-to-adjust/final.md",
     "schema": "/blog/2026-11-17-trustee-digital-asset-valuation-prudent-investor-rule-power-to-adjust/sdira_compliance_schema.json"
   },
@@ -79,7 +79,7 @@
     "date": "2026-11-13",
     "description": "Two reporting regimes reach the same offshore digital asset position and disagree about almost everything: threshold, valuation date, penalty architecture, and whether cryptocurrency counts at all. This analysis works through FinCEN Notice 2020-2, the FBAR maximum-value rule, Form 8938's four threshold tiers, the penalty stack under 31 U.S.C. Section 5321(a)(5) and IRC Sections 6038D and 6662(j), the Form 3520 gift and trust perimeter, and the evidence file a peak value requires.",
     "category": "QDAV",
-    "image": "/blog/2026-11-13-foreign-digital-asset-accounts-fbar-form-8938-peak-value-valuation/feature_image.png",
+    "image": "/blog/2026-11-13-foreign-digital-asset-accounts-fbar-form-8938-peak-value-valuation/feature_image.webp",
     "path": "/blog/2026-11-13-foreign-digital-asset-accounts-fbar-form-8938-peak-value-valuation/final.md",
     "schema": "/blog/2026-11-13-foreign-digital-asset-accounts-fbar-form-8938-peak-value-valuation/sdira_compliance_schema.json"
   },
@@ -91,7 +91,7 @@
     "date": "2026-11-10",
     "description": "A qualified appraiser is a defined term under IRC Section 170(f)(11)(E), not a description of someone with relevant experience. This analysis works through Treasury Regulation Section 1.170A-17(b)'s two credentialing pathways, the type-of-property test as applied to bitcoin, NFTs, and DeFi positions, the six statutory exclusions, and the Section 6695A penalty the appraiser personally answers for.",
     "category": "QDAV",
-    "image": "/blog/2026-11-10-qualified-appraiser-seven-tests-section-6695a-appraiser-penalty/feature_image.png",
+    "image": "/blog/2026-11-10-qualified-appraiser-seven-tests-section-6695a-appraiser-penalty/feature_image.webp",
     "path": "/blog/2026-11-10-qualified-appraiser-seven-tests-section-6695a-appraiser-penalty/final.md",
     "schema": "/blog/2026-11-10-qualified-appraiser-seven-tests-section-6695a-appraiser-penalty/sdira_compliance_schema.json"
   },
@@ -103,7 +103,7 @@
     "date": "2026-11-03",
     "description": "A qualified appraisal of cryptocurrency or an NFT is only as defensible as the record set it was built from, and Treasury Regulation Section 1.170A-17(a)(6) makes the client's own disclosure a component of that validity. This is the intake file organized by valuation date — contribution date, date of death, and December 31 — with the documents required for Form 8283 Section B, Form 706, Form 709, and the annual IRA attestation, and the ten gaps that force a second appraisal.",
     "category": "QDAV",
-    "image": "/blog/2026-11-03-digital-asset-appraisal-intake-file-attorneys-cpas/feature_image.png",
+    "image": "/blog/2026-11-03-digital-asset-appraisal-intake-file-attorneys-cpas/feature_image.webp",
     "path": "/blog/2026-11-03-digital-asset-appraisal-intake-file-attorneys-cpas/final.md",
     "schema": "/blog/2026-11-03-digital-asset-appraisal-intake-file-attorneys-cpas/sdira_compliance_schema.json"
   },
@@ -115,7 +115,7 @@
     "date": "2026-10-30",
     "description": "A digital asset gift to a private foundation generally produces a deduction equal to cost basis rather than fair market value, because cryptocurrency cannot be qualified appreciated stock under Section 170(e)(5). This analysis works the arithmetic through the 2026 floor and the 2/37 limitation, then explains the three separate valuations a foundation gift requires and how Sections 4940, 4941, 4942, 4943, and 4944 constrain each one.",
     "category": "QDAV",
-    "image": "/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/feature_image.png",
+    "image": "/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/feature_image.webp",
     "path": "/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/final.md",
     "schema": "/blog/2026-10-30-private-foundation-crypto-donation-basis-reduction-4942-4943-appraisal/sdira_compliance_schema.json"
   },
@@ -127,7 +127,7 @@
     "date": "2026-10-27",
     "description": "Two identical balances of bitcoin can be two different assets: an interest in property, a receipt token, an unsecured claim, or an NFT carrying a license that is not a copyright assignment. The number is downstream of the noun, and the noun is the appraiser's first obligation.",
     "category": "QDAV",
-    "image": "/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/feature_image.png",
+    "image": "/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/feature_image.webp",
     "path": "/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/final.md",
     "schema": "/blog/2026-10-27-digital-asset-property-rights-custody-appraisal/sdira_compliance_schema.json"
   },
@@ -139,7 +139,7 @@
     "date": "2026-10-23",
     "description": "The short-term basis cap in Section 170(e)(1)(A) governs an outright crypto gift and does not govern a charitable lead trust, because Treasury excludes an interest allowed under Section 170(f)(2)(B) from ordinary income property. What sets the number instead is the Section 7520 rate applied to a fair market value someone has to establish and defend.",
     "category": "QDAV",
-    "image": "/blog/2026-10-23-charitable-lead-trust-digital-assets-170e1a-holding-period-7520-rate/feature_image.png",
+    "image": "/blog/2026-10-23-charitable-lead-trust-digital-assets-170e1a-holding-period-7520-rate/feature_image.webp",
     "path": "/blog/2026-10-23-charitable-lead-trust-digital-assets-170e1a-holding-period-7520-rate/final.md",
     "schema": "/blog/2026-10-23-charitable-lead-trust-digital-assets-170e1a-holding-period-7520-rate/sdira_compliance_schema.json"
   },
@@ -151,7 +151,7 @@
     "date": "2026-10-20",
     "description": "How IRC Section 2056, the QTIP election under Section 2056(b)(7), and partial and protective elections work when the marital share is funded with bitcoin, NFTs, and staking positions — and why the deduction survives or fails on the strength of one appraisal.",
     "category": "QDAV",
-    "image": "/blog/2026-10-20-marital-deduction-qtip-election-digital-assets-valuation/feature_image.png",
+    "image": "/blog/2026-10-20-marital-deduction-qtip-election-digital-assets-valuation/feature_image.webp",
     "path": "/blog/2026-10-20-marital-deduction-qtip-election-digital-assets-valuation/final.md",
     "schema": "/blog/2026-10-20-marital-deduction-qtip-election-digital-assets-valuation/sdira_compliance_schema.json"
   },
@@ -163,7 +163,7 @@
     "date": "2026-10-16",
     "description": "A practitioner's analysis of the digital asset receipt event: how IRC section 61 and the dominion-and-control test fix the date and the dollar amount, what Notice 2014-21, Rev. Rul. 2019-24, and Rev. Rul. 2023-14 require of cost basis, how four Chief Counsel memoranda resolve the hard cases, and when a USPAP-compliant appraisal becomes the only defensible record of fair market value.",
     "category": "QDAV",
-    "image": "/blog/2026-10-16-airdrop-staking-rewards-hard-fork-mining-income-valuation/feature_image.png",
+    "image": "/blog/2026-10-16-airdrop-staking-rewards-hard-fork-mining-income-valuation/feature_image.webp",
     "path": "/blog/2026-10-16-airdrop-staking-rewards-hard-fork-mining-income-valuation/final.md",
     "schema": "/blog/2026-10-16-airdrop-staking-rewards-hard-fork-mining-income-valuation/sdira_compliance_schema.json"
   },
@@ -175,7 +175,7 @@
     "date": "2026-10-13",
     "description": "A procedural and statutory analysis of what happens when the Service examines a digital asset valuation: how the case is selected, what a Form 4564 information document request demands and the SB/SE historical platform form now reaches, when the burden of proof shifts under IRC section 7491 and why section 7491(c) puts the burden of production on the government for penalties, the regulatory window that makes an appraisal timely, the thirty-day letter and protest to the Independent Office of Appeals, the Tax Court expert-report standard of Rule 143(f), and the section 6501 periods that govern how long the valuation stays exposed.",
     "category": "QDAV",
-    "image": "/blog/2026-10-13-irs-examination-digital-asset-valuation-idr-burden-of-proof-appeals/feature_image.png",
+    "image": "/blog/2026-10-13-irs-examination-digital-asset-valuation-idr-burden-of-proof-appeals/feature_image.webp",
     "path": "/blog/2026-10-13-irs-examination-digital-asset-valuation-idr-burden-of-proof-appeals/final.md",
     "schema": "/blog/2026-10-13-irs-examination-digital-asset-valuation-idr-burden-of-proof-appeals/sdira_compliance_schema.json"
   },
@@ -187,7 +187,7 @@
     "date": "2026-10-09",
     "description": "A compliance analysis of the two regimes that most often catch a digital asset self-directed IRA: the prohibited transaction rules of IRC section 4975, with their 15 percent and 100 percent excise taxes, and the section 408(e)(2) rule that can disqualify the entire account, plus the unrelated business taxable income rules that reach staking and lending. It explains disqualified persons, the crypto-specific traps, Form 5498 fair market value reporting, Form 990-T, RMD calculation, and where a USPAP-compliant qualified appraisal becomes the defensible value.",
     "category": "QDAV",
-    "image": "/blog/2026-10-09-prohibited-transactions-self-directed-ira-digital-assets/feature_image.png",
+    "image": "/blog/2026-10-09-prohibited-transactions-self-directed-ira-digital-assets/feature_image.webp",
     "path": "/blog/2026-10-09-prohibited-transactions-self-directed-ira-digital-assets/final.md",
     "schema": "/blog/2026-10-09-prohibited-transactions-self-directed-ira-digital-assets/sdira_compliance_schema.json"
   },
@@ -199,7 +199,7 @@
     "date": "2026-10-06",
     "description": "A fiduciary compliance analysis of Form 8971 and Schedule A for digital assets: who must report inherited cryptocurrency, NFTs, and DeFi positions to the IRS and to each beneficiary, how the IRC section 1014(f) consistent-basis rule caps the heir's step-up at the reported estate tax value, the section 6721, 6722, and 6662 penalty exposures, and why only a USPAP-compliant qualified appraisal establishes a defensible fair market value.",
     "category": "QDAV",
-    "image": "/blog/2026-10-06-form-8971-digital-assets-executor-basis-reporting/feature_image.png",
+    "image": "/blog/2026-10-06-form-8971-digital-assets-executor-basis-reporting/feature_image.webp",
     "path": "/blog/2026-10-06-form-8971-digital-assets-executor-basis-reporting/final.md",
     "schema": "/blog/2026-10-06-form-8971-digital-assets-executor-basis-reporting/sdira_compliance_schema.json"
   },
@@ -211,7 +211,7 @@
     "date": "2026-10-02",
     "description": "For the 2026 tax year, brokers must report cost basis on Form 1099-DA for covered securities, and Notice 2026-20 extends the digital asset identification relief an additional year. A practitioner's analysis of what the form now shows, why the broker's basis may not match the taxpayer's books, the transactions the IRS has deferred from reporting, the non-custodial gap, and the filing contexts where a USPAP-compliant qualified appraisal — not a broker statement — establishes fair market value.",
     "category": "QDAV",
-    "image": "/blog/2026-10-02-form-1099-da-2026-cost-basis-phase-in-identification-relief-qualified-appraisal/feature_image.png",
+    "image": "/blog/2026-10-02-form-1099-da-2026-cost-basis-phase-in-identification-relief-qualified-appraisal/feature_image.webp",
     "path": "/blog/2026-10-02-form-1099-da-2026-cost-basis-phase-in-identification-relief-qualified-appraisal/final.md",
     "schema": "/blog/2026-10-02-form-1099-da-2026-cost-basis-phase-in-identification-relief-qualified-appraisal/sdira_compliance_schema.json"
   },
@@ -223,7 +223,7 @@
     "date": "2026-09-29",
     "description": "Most appraisers first meet USPAP in real estate. Digital assets are intangible assets, which places every qualified digital asset appraisal under Standards 9 and 10 — the development and reporting standards for business and intangible asset appraisals. A practitioner-level analysis of what Standards Rules 9-1 through 10-3 require, how they map onto the Treasury Regulation that makes an appraisal qualified, and why the Restricted Appraisal Report is a trap in tax work.",
     "category": "QDAV",
-    "image": "/blog/2026-09-29-uspap-standards-9-10-digital-asset-appraisal/feature_image.png",
+    "image": "/blog/2026-09-29-uspap-standards-9-10-digital-asset-appraisal/feature_image.webp",
     "path": "/blog/2026-09-29-uspap-standards-9-10-digital-asset-appraisal/final.md",
     "schema": "/blog/2026-09-29-uspap-standards-9-10-digital-asset-appraisal/sdira_compliance_schema.json"
   },
@@ -235,7 +235,7 @@
     "date": "2026-09-25",
     "description": "A practitioner's guide to the retention decision that determines whether a digital asset appraisal survives examination — how to structure the engagement, who the client and intended users are under USPAP, the prohibited-fee rule that disqualifies an appraiser, the independence screen, and what is and is not protected by privilege.",
     "category": "QDAV",
-    "image": "/blog/2026-09-25-retaining-digital-asset-appraiser-engagement-letters-privilege/feature_image.png",
+    "image": "/blog/2026-09-25-retaining-digital-asset-appraiser-engagement-letters-privilege/feature_image.webp",
     "path": "/blog/2026-09-25-retaining-digital-asset-appraiser-engagement-letters-privilege/final.md",
     "schema": null
   },
@@ -247,7 +247,7 @@
     "date": "2026-09-22",
     "description": "A practitioner-level analysis of the two deductions that reduce an otherwise supportable digital asset value — the blockage discount and the discount for lack of marketability — the authorities that permit or prohibit each, the models used to quantify them for locked, vesting, and concentrated positions, and the documentation that makes the conclusion survive examination.",
     "category": "QDAV",
-    "image": "/blog/2026-09-22-digital-asset-valuation-discounts-blockage-dlom/feature_image.png",
+    "image": "/blog/2026-09-22-digital-asset-valuation-discounts-blockage-dlom/feature_image.webp",
     "path": "/blog/2026-09-22-digital-asset-valuation-discounts-blockage-dlom/final.md",
     "schema": null
   },
@@ -259,7 +259,7 @@
     "date": "2026-09-18",
     "description": "A practitioner-level analysis of how the charitable vehicle — direct gift, donor-advised fund, or charitable remainder trust — changes the donee, the AGI ceiling, the annual valuation burden, and the disposition-reporting chain, and why none of it changes the qualified appraisal requirement under IRS Section 170.",
     "category": "QDAV",
-    "image": "/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.png",
+    "image": "/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.webp",
     "path": "/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/final.md",
     "schema": null
   },
@@ -271,7 +271,7 @@
     "date": "2026-09-15",
     "description": "The Section 2032 alternate valuation date election is the only federal lever an executor has when a digital asset portfolio falls after death. This practitioner-level analysis covers the statute, the included-versus-excluded property distinction for staking rewards and airdrops, the marital and charitable deduction adjustment that quietly erodes the benefit, dual-date appraisal scope, and the procedural deadlines that govern a missed election.",
     "category": "QDAV",
-    "image": "/blog/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/feature_image.png",
+    "image": "/blog/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/feature_image.webp",
     "path": "/blog/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/final.md",
     "schema": null
   },
@@ -283,7 +283,7 @@
     "date": "2026-09-11",
     "description": "Digital assets are property, but a Bitcoin, a stablecoin, an NFT, and a locked DeFi governance token are four different appraisal problems. This practitioner-level guide explains how asset type governs character, valuation method, cost basis, discount support, and documentation standards under Notice 2014-21, Rev. Rul. 2023-14, Notice 2023-27, Rev. Proc. 2024-28, and the 2026 Form 1099-DA regime — and when an exchange price screen stops being defensible data.",
     "category": "QDAV",
-    "image": "/blog/2026-09-11-digital-asset-types-tax-treatment-valuation-guide/feature_image.png",
+    "image": "/blog/2026-09-11-digital-asset-types-tax-treatment-valuation-guide/feature_image.webp",
     "path": "/blog/2026-09-11-digital-asset-types-tax-treatment-valuation-guide/final.md",
     "schema": null
   },
@@ -295,7 +295,7 @@
     "date": "2026-09-08",
     "description": "When the IRS rejects a digital asset valuation, the Section 6662 valuation misstatement penalty follows arithmetic, not intent: 20 percent once the claimed value hits 150 percent of the correct value, 40 percent at 200 percent. This practitioner-level guide explains the statutory thresholds, the Section 6664 reasonable cause standard — including the charitable-property trap most taxpayers misunderstand — and how a USPAP-compliant qualified appraisal built on defensible data is the pre-emptive defense.",
     "category": "QDAV",
-    "image": "/blog/2026-09-08-irs-6662-valuation-misstatement-digital-assets-defense/feature_image.png",
+    "image": "/blog/2026-09-08-irs-6662-valuation-misstatement-digital-assets-defense/feature_image.webp",
     "path": "/blog/2026-09-08-irs-6662-valuation-misstatement-digital-assets-defense/final.md",
     "schema": null
   },
@@ -307,7 +307,7 @@
     "date": "2026-09-04",
     "description": "Every self-directed IRA holding digital assets must report a fair market value each year. This practitioner-level guide explains the Form 5498 attestation cycle, who is legally permitted to value IRA digital assets, the prohibited-transaction traps, and when a USPAP-compliant qualified appraisal is the only defensible standard.",
     "category": "QDAV",
-    "image": "/blog/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/feature_image.png",
+    "image": "/blog/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/feature_image.webp",
     "path": "/blog/2026-09-04-sdira-digital-asset-value-attestation-qualified-appraisal/final.md",
     "schema": null
   },
@@ -319,7 +319,7 @@
     "date": "2026-09-01",
     "description": "A statutory guide for Michigan estate attorneys and personal representatives: what the probate inventory requires under MCL 700.3706, how cryptocurrency and NFTs are valued at fair market value as of the date of death, when MCL 700.3707 obligates the appointment of a qualified and disinterested appraiser, supplemental inventory duties, fiduciary surcharge exposure, and the 2026 federal estate tax context.",
     "category": "QDAV",
-    "image": "/blog/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/feature_image.png",
+    "image": "/blog/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/feature_image.webp",
     "path": "/blog/2026-09-01-michigan-probate-inventory-digital-assets-qualified-appraisal/final.md",
     "schema": null
   },
@@ -331,7 +331,7 @@
     "date": "2026-08-28",
     "description": "A compliance guide to the mandatory digital asset question on Form 1040 — the exact IRS wording, who must answer, the Yes/No decision rules, downstream reporting on Forms 8949, 709, 8283, and 706, recordkeeping standards, and the five situations where checking 'Yes' turns a checkbox into a Fair Market Value determination that requires a USPAP-compliant qualified appraisal.",
     "category": "QDAV",
-    "image": "/blog/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal/feature_image.png",
+    "image": "/blog/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal/feature_image.webp",
     "path": "/blog/2026-08-28-irs-form-1040-digital-asset-question-qualified-appraisal/final.md",
     "schema": null
   },
@@ -343,7 +343,7 @@
     "date": "2026-08-25",
     "description": "A professional guide to what makes an appraiser 'qualified' for digital assets under IRC Section 170(f)(11)(E) and 26 CFR 1.170A-17: credential requirements, USPAP Competency Rule, the designation-versus-experience tests, who is disqualified, and a vetting checklist for attorneys, CPAs, and HNW clients.",
     "category": "QDAV",
-    "image": "/blog/2026-08-25-qualified-digital-asset-appraiser-credentials/feature_image.png",
+    "image": "/blog/2026-08-25-qualified-digital-asset-appraiser-credentials/feature_image.webp",
     "path": "/blog/2026-08-25-qualified-digital-asset-appraiser-credentials/final.md",
     "schema": null
   },
@@ -355,7 +355,7 @@
     "date": "2026-08-21",
     "description": "A practical checklist of the documents, wallet data, and records attorneys, CPAs, and their clients need to prepare a USPAP-compliant, IRS-qualified digital asset appraisal — with asset-type-specific guidance, evidence standards, and common mistakes to avoid.",
     "category": "QDAV",
-    "image": "/blog/2026-08-21-digital-asset-appraisal-document-checklist/feature_image.png",
+    "image": "/blog/2026-08-21-digital-asset-appraisal-document-checklist/feature_image.webp",
     "path": "/blog/2026-08-21-digital-asset-appraisal-document-checklist/final.md",
     "schema": null
   },
@@ -367,7 +367,7 @@
     "date": "2026-07-31",
     "description": "A practitioner-level analysis of the cost approach to digital asset valuation — when reproduction cost, replacement cost, and development expenditures provide credible evidence of fair market value, how USPAP Standards Rules 7 and 9 govern its use, and why it completes the three-approach framework alongside the market and income approaches for IRS-compliant appraisals.",
     "category": "QDAV",
-    "image": "/blog/2026-07-31-cost-approach-digital-asset-valuation-uspap/feature_image.png",
+    "image": "/blog/2026-07-31-cost-approach-digital-asset-valuation-uspap/feature_image.webp",
     "path": "/blog/2026-07-31-cost-approach-digital-asset-valuation-uspap/final.md",
     "schema": null
   },
@@ -379,7 +379,7 @@
     "date": "2026-07-28",
     "description": "An authoritative guide for estate attorneys, CPAs, and high-net-worth digital asset holders on the new IRS cost basis reporting rules effective January 1, 2026 — covering wallet-by-wallet tracking, specific identification methodology, Form 1099-DA reconciliation, Revenue Procedure 2024-28 transition rules, and when USPAP-compliant qualified appraisals remain critical for audit defense.",
     "category": "QDAV",
-    "image": "/blog/2026-07-28/feature_image.png",
+    "image": "/blog/2026-07-28/feature_image.webp",
     "path": "/blog/2026-07-28/final.md",
     "schema": null
   },
@@ -391,7 +391,7 @@
     "date": "2026-07-24",
     "description": "A comprehensive guide for estate attorneys, CPAs, and high-net-worth individuals on IRS Form 709 gift tax reporting for cryptocurrency and NFT transfers — covering fair market value determination, annual exclusion limits, qualified appraisal requirements, and audit defense strategies for digital asset gifts.",
     "category": "QDAV",
-    "image": "/blog/2026-07-24-irs-form-709-gift-tax-digital-assets-crypto-valuation/feature_image.png",
+    "image": "/blog/2026-07-24-irs-form-709-gift-tax-digital-assets-crypto-valuation/feature_image.webp",
     "path": "/blog/2026-07-24-irs-form-709-gift-tax-digital-assets-crypto-valuation/final.md",
     "schema": null
   },
@@ -403,7 +403,7 @@
     "date": "2026-07-21",
     "description": "A comprehensive guide to applying the market approach for digital asset valuation under USPAP Standards 7 & 9 — covering comparable sales identification, trading volume adjustments, DLOM methodology, NFT trait analysis, and the critical distinction between exchange spot prices and IRS-qualified fair market value for cryptocurrency and digital asset appraisals.",
     "category": "QDAV",
-    "image": "/blog/2026-07-21-market-approach-digital-asset-valuation-uspap/feature_image.png",
+    "image": "/blog/2026-07-21-market-approach-digital-asset-valuation-uspap/feature_image.webp",
     "path": "/blog/2026-07-21-market-approach-digital-asset-valuation-uspap/final.md",
     "schema": null
   },
@@ -415,7 +415,7 @@
     "date": "2026-07-17",
     "description": "A comprehensive guide to IRS audit defense for digital asset valuations — covering common audit triggers, the penalty framework under IRC Sections 6662 and 6695A, the reasonable cause exception under Section 6664(c), and how a USPAP-compliant qualified appraisal provides essential protection against IRS scrutiny and valuation penalties.",
     "category": "Regulatory Compliance",
-    "image": "/blog/2026-07-17-irs-audit-defense-digital-asset-qualified-appraisal/feature_image.png",
+    "image": "/blog/2026-07-17-irs-audit-defense-digital-asset-qualified-appraisal/feature_image.webp",
     "path": "/blog/2026-07-17-irs-audit-defense-digital-asset-qualified-appraisal/final.md",
     "schema": null
   },
@@ -427,7 +427,7 @@
     "date": "2026-07-14",
     "description": "A comprehensive guide for estate executors, trustees, and fiduciaries navigating digital asset estate administration — covering asset discovery, wallet access, date-of-death fair market value determination, USPAP-compliant qualified appraisals, and IRS Form 706 reporting requirements for cryptocurrency and NFT holdings.",
     "category": "QDAV",
-    "image": "/blog/2026-07-14-cryptocurrency-estate-administration-fiduciary-guide/feature_image.png",
+    "image": "/blog/2026-07-14-cryptocurrency-estate-administration-fiduciary-guide/feature_image.webp",
     "path": "/blog/2026-07-14-cryptocurrency-estate-administration-fiduciary-guide/final.md",
     "schema": null
   },
@@ -439,7 +439,7 @@
     "date": "2026-06-19",
     "description": "A definitive guide to applying USPAP's income capitalization approach for digital asset valuation — covering when staking yields, DeFi protocol revenue, and discounted cash flow analysis serve as credible evidence for IRS-qualified appraisals of cryptocurrency and token assets.",
     "category": "QDAV",
-    "image": "/blog/2026-06-19-income-approach-digital-asset-valuation-uspap-methodology/feature_image.png",
+    "image": "/blog/2026-06-19-income-approach-digital-asset-valuation-uspap-methodology/feature_image.webp",
     "path": "/blog/2026-06-19-income-approach-digital-asset-valuation-uspap-methodology/final.md",
     "schema": null
   },
@@ -451,7 +451,7 @@
     "date": "2026-06-16",
     "description": "A definitive guide to the IRS qualified appraisal requirements for digital assets under IRC Section 170(f)(11) — covering who qualifies as a qualified appraiser, what USPAP standards apply, the critical distinction between crypto tax software reports and defensible appraisals, and the penalty framework for noncompliance.",
     "category": "QDAV",
-    "image": "/blog/2026-06-16-qualified-appraisal-digital-assets-irs-requirements/feature_image.png",
+    "image": "/blog/2026-06-16-qualified-appraisal-digital-assets-irs-requirements/feature_image.webp",
     "path": "/blog/2026-06-16-qualified-appraisal-digital-assets-irs-requirements/final.md",
     "schema": null
   },
@@ -463,7 +463,7 @@
     "date": "2026-06-12",
     "description": "A comprehensive guide to IRS-qualified appraisal requirements for cryptocurrency and digital assets held in trust structures — covering trust funding, gift tax filings, estate tax planning, step-up in basis, and fiduciary duties of trustees under USPAP Standards 7 and 9.",
     "category": "QDAV",
-    "image": "/blog/2026-06-12-crypto-trusts-digital-asset-qualified-appraisals-estate-planning/feature_image.png",
+    "image": "/blog/2026-06-12-crypto-trusts-digital-asset-qualified-appraisals-estate-planning/feature_image.webp",
     "path": "/blog/2026-06-12-crypto-trusts-digital-asset-qualified-appraisals-estate-planning/final.md",
     "schema": null
   },
@@ -475,7 +475,7 @@
     "date": "2026-06-09",
     "description": "The Appraisal Standards Board adopted Advisory Opinion 41 on April 23, 2026, replacing AO-18 and AO-37 with modernized guidance on technology use in appraisals. This guide examines AO-41's implications for digital asset and cryptocurrency valuation — covering appraiser responsibility, AI and blockchain tool competency, confidentiality in cloud-based systems, and workfile documentation requirements.",
     "category": "QDAV",
-    "image": "/blog/2026-06-09-uspap-ao-41-digital-asset-appraisal-technology-guidance/feature_image.png",
+    "image": "/blog/2026-06-09-uspap-ao-41-digital-asset-appraisal-technology-guidance/feature_image.webp",
     "path": "/blog/2026-06-09-uspap-ao-41-digital-asset-appraisal-technology-guidance/final.md",
     "schema": null
   },
@@ -487,7 +487,7 @@
     "date": "2026-05-19",
     "description": "A comprehensive guide to estate planning for cryptocurrency and NFT holders, covering Form 706 estate tax requirements, step-up in basis rules, digital executor roles, and the critical importance of USPAP-compliant qualified appraisals for IRS-defensible digital asset valuations.",
     "category": "Agentic Workflows",
-    "image": "/blog/2026-05-19/feature_image.png",
+    "image": "/blog/2026-05-19/feature_image.webp",
     "path": "/blog/2026-05-19/final.md",
     "schema": "/blog/2026-05-19/sdira_compliance_schema.json"
   },
@@ -499,7 +499,7 @@
     "date": "2026-05-09",
     "description": "A comprehensive guide to digital asset tax compliance in 2026, covering Form 1099-DA, cost basis reporting changes, and the critical importance of IRS-qualified appraisals for cryptocurrency and NFT valuations exceeding $5,000.",
     "category": "QDAV",
-    "image": "/blog/2026-05-09/feature_image.png",
+    "image": "/blog/2026-05-09/feature_image.webp",
     "path": "/blog/2026-05-09/final.md",
     "schema": "/blog/2026-05-09/sdira_compliance_schema.json"
   },
@@ -511,7 +511,7 @@
     "date": "2026-05-05",
     "description": "A deep-dive into how professional appraisers determine fair market value for cryptocurrencies, NFTs, and complex digital assets under USPAP Standards 7 and 9 — and why exchange spot prices alone do not constitute a qualified appraisal.",
     "category": "QDAV",
-    "image": "/blog/2026-05-05/feature_image.png",
+    "image": "/blog/2026-05-05/feature_image.webp",
     "path": "/blog/2026-05-05/final.md",
     "schema": "/blog/2026-05-05/sdira_compliance_schema.json"
   },
@@ -523,7 +523,7 @@
     "date": "2026-04-24",
     "description": "Understand IRS requirements for cryptocurrency and NFT charitable donations. Learn when you need a qualified appraisal, how to comply with Form 8283, and why price trackers don't satisfy Treasury regulations.",
     "category": "QDAV",
-    "image": "/blog/2026-04-24-irs-crypto-appraisal-requirements-guide/feature_image.png",
+    "image": "/blog/2026-04-24-irs-crypto-appraisal-requirements-guide/feature_image.webp",
     "path": "/blog/2026-04-24-irs-crypto-appraisal-requirements-guide/final.md",
     "schema": "/blog/2026-04-24-irs-crypto-appraisal-requirements-guide/sdira_compliance_schema.json"
   },
@@ -535,7 +535,7 @@
     "date": "2026-04-21",
     "description": "Inheriting cryptocurrency triggers complex IRS valuation requirements — from step-up basis calculations under IRC §1014 to qualified appraisals for Form 706 reporting. This guide covers everything estate attorneys, CPAs, and beneficiaries need to know about digital asset estate tax compliance.",
     "category": "Estate & Tax Planning",
-    "image": "/blog/2026-04-21/feature_image.png",
+    "image": "/blog/2026-04-21/feature_image.webp",
     "path": "/blog/2026-04-21/final.md",
     "schema": null
   },
@@ -547,7 +547,7 @@
     "date": "2026-04-14",
     "description": "New IRS Form 1099-DA reporting rules take effect in 2026, creating unprecedented compliance demands for self-directed IRA holders with cryptocurrency. Learn why a USPAP-compliant qualified appraisal is now essential for SDIRA digital asset valuation.",
     "category": "Agentic Workflows",
-    "image": "/blog/2026-04-14/feature_image.png",
+    "image": "/blog/2026-04-14/feature_image.webp",
     "path": "/blog/2026-04-14/final.md",
     "schema": "/blog/2026-04-14/sdira_compliance_schema.json"
   },
@@ -559,7 +559,7 @@
     "date": "2026-04-13",
     "description": "The IRS requires a qualified appraisal for cryptocurrency donations exceeding $5,000—even though crypto trades on exchanges with real-time prices. Here is what you need to know to protect your charitable deduction.",
     "category": "Regulatory Compliance",
-    "image": "/blog/2026-04-13/feature_image.png",
+    "image": "/blog/2026-04-13/feature_image.webp",
     "path": "/blog/2026-04-13/final.md",
     "schema": "/blog/2026-04-13/sdira_compliance_schema.json"
   },
@@ -583,8 +583,8 @@
       "CCA 202302012"
     ],
     "meta_description": "The IRS requires a qualified appraisal for all cryptocurrency and NFT charitable donations exceeding $5,000. Learn what Section 170 demands, how to file Form 8283, and why exchange prices will not protect your deduction.",
-    "featured_image": "feature_image.png",
-    "image": "/blog/2026-04-11/feature_image.png",
+    "featured_image": "feature_image.webp",
+    "image": "/blog/2026-04-11/feature_image.webp",
     "path": "/blog/2026-04-11/final.md",
     "schema": "/blog/2026-04-11/sdira_compliance_schema.json"
   },
@@ -606,8 +606,8 @@
       "fair market value"
     ],
     "meta_description": "Understand the IRS appraisal requirements for cryptocurrency held in self-directed IRAs. Learn why a USPAP-compliant qualified appraisal protects your retirement portfolio from audit risk in 2026.",
-    "featured_image": "feature_image.png",
-    "image": "/blog/2026-04-07/feature_image.png",
+    "featured_image": "feature_image.webp",
+    "image": "/blog/2026-04-07/feature_image.webp",
     "path": "/blog/2026-04-07/final.md",
     "schema": "/blog/2026-04-07/sdira_compliance_schema.json"
   },
@@ -618,7 +618,7 @@
     "author": "Sage Financial Team",
     "date": "2026-04-03",
     "description": "Learn how to safely invest in cryptocurrency within your Self-Directed IRA (SDIRA). Our expert guide covers custodians, prohibited transactions, and tax compliance.",
-    "image": "/blog/2026-04-03/feature_image.png",
+    "image": "/blog/2026-04-03/feature_image.webp",
     "path": "/blog/2026-04-03/final.md",
     "schema": "/blog/2026-04-03/sdira_compliance_schema.json"
   }

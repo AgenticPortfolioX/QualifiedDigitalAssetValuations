@@ -13,7 +13,7 @@ author: "QDAV"
 
 ## Introduction: The Price Is Observable. The Property Interest Is Not.
 
-A digital asset price is rarely the point of disagreement. Prices are published continuously, aggregated across venues, and reproducible to the second. When a return is examined, the dispute is almost never whether a token traded at a particular number. The dispute is whether that number describes the property interest that actually changed hands.
+A [digital asset](https://www.irs.gov/filing/digital-assets) price is rarely the point of disagreement. Prices are published continuously, aggregated across venues, and reproducible to the second. When a return is examined, the dispute is almost never whether a token traded at a particular number. The dispute is whether that number describes the property interest that actually changed hands.
 
 Those are different questions, and the distance between them is where valuation discounts live. A position representing a material share of a token's tradable supply cannot be liquidated at the quoted price without moving that price. A position subject to a vesting schedule, a protocol lockup, or a contractual transfer restriction cannot be converted to cash on the valuation date at all. A digital asset held through an LLC or a family partnership is not the token — it is an entity interest with its own rights, restrictions, and market. In each case a willing buyer, knowing what the seller knows, would pay less than the exchange quotation multiplied by the quantity held.
 
@@ -47,7 +47,7 @@ Both deductions operate on one standard. Fair Market Value is the price at which
 | Express authority | Treas. Reg. §20.2031-2(e) and §25.2512-2(e) — stocks and bonds | No express rule; measured under the general Fair Market Value standard |
 | Framework interaction | Not prohibited in the tax framework | ASC 820 permits only asset-characteristic adjustments |
 
-A report prepared under USPAP states the standard of value applied and the definition relied upon, and discloses the difference where the assignment calls for IRS Fair Market Value rather than the market value definition in the appraisal standards. Fair Market Value is the phrase that matters on the return, and it is also the phrase that governs the discount analysis.
+A report prepared under [USPAP](https://appraisalfoundation.org/) states the standard of value applied and the definition relied upon, and discloses the difference where the assignment calls for IRS Fair Market Value rather than the market value definition in the appraisal standards. Fair Market Value is the phrase that matters on the return, and it is also the phrase that governs the discount analysis.
 
 ## Part Two: What the Authorities Actually Say
 
@@ -214,7 +214,7 @@ Contemporaneous, date-stamped market data; the position measured against freely 
 
 ### What happens if the IRS disallows a valuation discount on digital assets?
 
-The adjustment increases the reported value, which raises the tax due and can trigger accuracy-related penalties under IRC §6662 where the misstatement reaches the substantial or gross thresholds. The defense is not the size of the discount but the file behind it: a conclusion derived from valuation-date market evidence and documented contemporaneously is a defensible position. A percentage selected by convention is not.
+The adjustment increases the reported value, which raises the tax due and can trigger accuracy-related penalties under [IRC §6662](https://www.law.cornell.edu/uscode/text/26/6662) where the misstatement reaches the substantial or gross thresholds. The defense is not the size of the discount but the file behind it: a conclusion derived from valuation-date market evidence and documented contemporaneously is a defensible position. A percentage selected by convention is not.
 
 ## Conclusion: A Discount Is a Conclusion, Not a Convention
 

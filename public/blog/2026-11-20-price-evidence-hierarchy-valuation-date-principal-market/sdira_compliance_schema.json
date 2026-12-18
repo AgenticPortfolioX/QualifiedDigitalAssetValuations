@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market"
       },
-      "image": "https://qdav.mba/blog/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-11-20-price-evidence-hierarchy-valuation-date-principal-market/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Selection of price evidence in a digital asset appraisal for estate, gift, and charitable purposes",
@@ -59,7 +59,7 @@
           "name": "How is cryptocurrency valued for estate tax purposes?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "At fair market value on the date of death under IRC Section 2031, or on the alternate valuation date six months later if the executor elects under Section 2032 and the election reduces both the gross estate and the estate tax. Fair market value means the price at which the property would change hands between a willing buyer and a willing seller, neither under compulsion, both having reasonable knowledge of the relevant facts."
+            "text": "At fair market value on the date of death under IRC \u00a72031, or on the alternate valuation date six months later if the executor elects under \u00a72032 and the election reduces both the gross estate and the estate tax. Fair market value means the price at which the property would change hands between a willing buyer and a willing seller, neither under compulsion, both having reasonable knowledge of the relevant facts."
           }
         },
         {
@@ -75,7 +75,7 @@
           "name": "What if the asset had no trades on the valuation date?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Treasury Regulation Section 20.2031-2 anticipates this. Value may be derived from the nearest sales before and after the date, weighted inversely by the number of trading days between each sale and the valuation date, or from bona fide bid and asked prices where sales are unavailable across a reasonable period. Where the market is dormant or the observation is stale, the price ceases to be reliable evidence and a supported method is required."
+            "text": "The regulation anticipates this. Value may be derived from the nearest sales before and after the date, weighted inversely by the number of trading days between each sale and the valuation date, or from bona fide bid and asked prices where sales are unavailable across a reasonable period. Where the market is dormant or the observation is stale, the price ceases to be reliable evidence and a supported method is required."
           }
         },
         {
@@ -83,7 +83,7 @@
           "name": "Can you average prices from several exchanges?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only where the sources agree closely enough that the average reduces noise rather than hiding disagreement. Where sources diverge materially, the divergence has a cause such as a stale feed, a wrong contract address, a thin venue, a depegged quote currency, or restricted access, and the cause determines the treatment. Averaging without identifying the cause produces a number that cannot be defended."
+            "text": "Only where the sources agree closely enough that the average reduces noise rather than hiding disagreement. Where sources diverge materially, the divergence has a cause \u2014 stale feed, wrong contract, thin venue, depegged quote currency, restricted access \u2014 and the cause determines the treatment. Averaging without identifying the cause produces a number that cannot be defended."
           }
         },
         {

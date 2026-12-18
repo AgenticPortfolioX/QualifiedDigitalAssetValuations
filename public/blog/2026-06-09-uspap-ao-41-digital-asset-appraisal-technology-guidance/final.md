@@ -12,7 +12,7 @@ author: "QDAV"
 
 ---
 
-On April 23, 2026, the Appraisal Standards Board (ASB) of The Appraisal Foundation took a significant step into the future of professional valuation. In a public meeting whose outcome will reverberate across every appraisal discipline — from real estate to personal property to the rapidly evolving field of digital asset valuation — the board formally adopted **Advisory Opinion 41 (AO-41)** , providing comprehensive guidance on the use of technology in appraisal and appraisal review assignments.
+On April 23, 2026, the Appraisal Standards Board (ASB) of The Appraisal Foundation took a significant step into the future of professional valuation. In a public meeting whose outcome will reverberate across every appraisal discipline — from real estate to personal property to the rapidly evolving field of [digital asset](https://www.irs.gov/filing/digital-assets) valuation — the board formally adopted **Advisory Opinion 41 (AO-41)** , providing comprehensive guidance on the use of technology in appraisal and appraisal review assignments.
 
 For professionals engaged in the valuation of cryptocurrencies, non-fungible tokens (NFTs), and other digital assets, AO-41 is more than a routine standards update. It is a foundational document that defines how we must engage with the technological tools that are inextricably woven into blockchain-based valuation. This guide provides a thorough examination of AO-41, its key provisions, and — most importantly — what it means for digital asset appraisers, their clients, and the CPAs and estate attorneys who rely on qualified appraisals for IRS compliance.
 
@@ -24,7 +24,7 @@ For professionals engaged in the valuation of cryptocurrencies, non-fungible tok
 
 The appraisal profession operates in an environment that would have been unrecognizable a decade ago. Automated valuation models (AVMs) process millions of data points in seconds. Machine learning algorithms identify patterns in markets that human analysts might miss. Generative artificial intelligence can draft narrative reports, analyze market trends, and — in the context of digital assets — evaluate thousands of NFT trait combinations across multiple marketplaces simultaneously.
 
-Yet until April 2026, the formal USPAP guidance governing technology use had not been meaningfully updated since the adoption of Advisory Opinion 18 (AVMs) and Advisory Opinion 37 (computer-assisted valuation tools) — advisories developed in an era before blockchain, before generative AI, and before digital assets constituted a trillion-dollar asset class requiring professional valuation.
+Yet until April 2026, the formal [USPAP](https://appraisalfoundation.org/) guidance governing technology use had not been meaningfully updated since the adoption of Advisory Opinion 18 (AVMs) and Advisory Opinion 37 (computer-assisted valuation tools) — advisories developed in an era before blockchain, before generative AI, and before digital assets constituted a trillion-dollar asset class requiring professional valuation.
 
 ### What AO-41 Replaces
 
@@ -208,7 +208,7 @@ QDAV's appraisal methodology has always been grounded in the principle that tech
 
 For CPAs, estate attorneys, SDIRA custodians, and HNW individuals who rely on QDAV's qualified appraisals, AO-41 represents an additional layer of assurance. The advisory confirms that professional appraisal firms with established methodologies, documented processes, and transparent technology use are operating within a rigorous standards framework that courts and the IRS recognize as authoritative.
 
-When you receive a QDAV qualified appraisal, you can be confident that:
+When you receive a QDAV [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17), you can be confident that:
 - Every technology tool used in the appraisal process has been evaluated for reliability and appropriateness
 - Tool outputs have been subjected to professional analysis and judgment before being incorporated into conclusions
 - Confidentiality protections extend to your blockchain holdings, wallet information, and portfolio data

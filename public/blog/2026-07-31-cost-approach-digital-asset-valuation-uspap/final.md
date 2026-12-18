@@ -13,7 +13,7 @@ author: "QDAV"
 
 ## Introduction: The Third Approach
 
-Every professional appraisal of a digital asset begins with the same structural question: which valuation approach provides the most credible evidence of **Fair Market Value**? USPAP — the Uniform Standards of Professional Appraisal Practice — recognizes three families of procedures: the market approach, the income approach, and the cost approach. For digital assets, two of the three are now well understood in professional practice. We examined the market approach — comparable sales, trading volume adjustments, and collection-level analysis — in our July 21 analysis, and the income approach — staking yields, DeFi returns, and protocol revenue capitalization — in our June 19 analysis.
+Every professional appraisal of a digital asset begins with the same structural question: which valuation approach provides the most credible evidence of **Fair Market Value**? [USPAP](https://appraisalfoundation.org/) — the Uniform Standards of Professional Appraisal Practice — recognizes three families of procedures: the market approach, the income approach, and the cost approach. For digital assets, two of the three are now well understood in professional practice. We examined the market approach — comparable sales, trading volume adjustments, and collection-level analysis — in our July 21 analysis, and the income approach — staking yields, DeFi returns, and protocol revenue capitalization — in our June 19 analysis.
 
 The cost approach remains the least understood and, in our experience, the most frequently misapplied. It is also the approach most often confused with something it is not: the tax concept of cost basis. That confusion is costly. In our appraisal practice, we routinely encounter estate attorneys, CPAs, and high-net-worth holders who assume that "what we paid for it" answers the valuation question, or conversely, that development cost is irrelevant to value. Both assumptions are wrong, and both produce the kind of indefensible conclusions that invite IRS scrutiny.
 
@@ -67,7 +67,7 @@ For a commissioned digital artwork or a 1-of-1 NFT created for a specific collec
 
 ### 5. Early-Stage Protocol Tokens for Estate, Gift, and SDIRA Purposes
 
-When an estate holds a significant position in an early-stage protocol token — no active market, no listed exchange — the executor faces a Form 706 valuation requirement that cannot be met with a price screenshot. Similarly, gifting pre-market tokens requires a Form 709 value, and a self-directed IRA holding such assets requires an annual value attestation. In each case, the cost approach supplies the disciplined, documented methodology the IRS expects — not because cost equals value, but because it is the most credible evidence available when market and income indications are unavailable or unreliable.
+When an estate holds a significant position in an early-stage protocol token — no active market, no listed exchange — the executor faces a [Form 706](https://www.irs.gov/forms-pubs/about-form-706) valuation requirement that cannot be met with a price screenshot. Similarly, gifting pre-market tokens requires a [Form 709](https://www.irs.gov/forms-pubs/about-form-709) value, and a self-directed IRA holding such assets requires an annual value attestation. In each case, the cost approach supplies the disciplined, documented methodology the IRS expects — not because cost equals value, but because it is the most credible evidence available when market and income indications are unavailable or unreliable.
 
 ## Section 3: Cost as Basis vs. Cost as Evidence of Fair Market Value
 
@@ -116,7 +116,7 @@ The two analyses are distinct but complementary. An executor who lumps "the mini
 
 ### Scenario C: Contributing a Unique NFT to Charity (IRS Section 170)
 
-A collector contributes a commissioned, 1-of-1 digital artwork to a museum. The contribution exceeds $5,000, triggering the qualified appraisal requirement under **IRS Section 170**(f)(11)(C), and the donor must file Form 8283 with the return.
+A collector contributes a commissioned, 1-of-1 digital artwork to a museum. The contribution exceeds $5,000, triggering the [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) requirement under **IRS Section 170**(f)(11)(C), and the donor must file [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) with the return.
 
 The NFT has never been resold. Market comps are thin — a few comparable commissions by the same artist sold in private transactions. The production cost is documented: $40,000 in artist fees, $6,000 in smart contract and authentication engineering. The appraiser:
 
@@ -125,7 +125,7 @@ The NFT has never been resold. Market comps are thin — a few comparable commis
 3. Weighs both against the asset's unique characteristics — the artwork's place in the artist's oeuvre, the collector's provenance.
 4. Concludes a value and documents the reasoning.
 
-Because the IRS scrutinizes charitable contribution deductions for digital assets aggressively — and because the accuracy-related penalty under IRC Section 6662 applies at 20% for valuation misstatements and 40% for gross valuation misstatements — the appraisal must stand on documented evidence, not assertion. Cost evidence, properly developed, is exactly the kind of contemporaneous documentation the IRS expects.
+Because the IRS scrutinizes charitable contribution deductions for digital assets aggressively — and because the accuracy-related penalty under [IRC Section 6662](https://www.law.cornell.edu/uscode/text/26/6662) applies at 20% for valuation misstatements and 40% for gross valuation misstatements — the appraisal must stand on documented evidence, not assertion. Cost evidence, properly developed, is exactly the kind of contemporaneous documentation the IRS expects.
 
 ## Section 5: Depreciation and Obsolescence in Digital Asset Terms
 

@@ -27,7 +27,7 @@
 - Expected rich results: Article, FAQ (8 questions), LocalBusiness
 
 #### 4. Featured Image
-- Upload the generated feature image to `/blog_images/feature_image.png`
+- Upload the generated feature image to `/blog_images/feature_image.webp`
 - Set as Open Graph image (`og:image`)
 - Recommended: 1280x720px, 16:9 ratio
 - Alt text: "Professional digital asset appraisal documentation for self-directed IRA cryptocurrency holdings"

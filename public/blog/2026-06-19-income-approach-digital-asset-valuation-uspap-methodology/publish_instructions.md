@@ -19,7 +19,7 @@
 **Tags/Keywords:** income approach digital asset valuation, USPAP income capitalization cryptocurrency, staking yield qualified appraisal, DeFi protocol valuation methodology, fair market value staking rewards, discounted cash flow crypto assets, crypto appraisal income approach, proof of stake valuation IRS
 
 ### 2. Featured Image
-**Source:** `blog_images/feature_image.png`
+**Source:** `blog_images/feature_image.webp`
 **Alt Text:** "USPAP income capitalization methodology for digital asset valuation — staking yields and DeFi protocol revenue as qualified appraisal evidence"
 **Expected dimensions:** 1280×720px (16:9)
 
@@ -41,7 +41,7 @@
 ### 6. SEO Checklist
 - [ ] Meta title: "Income Approach to Digital Asset Valuation: USPAP Staking Yield & DeFi Appraisal"
 - [ ] Meta description: "Expert guide on applying USPAP income capitalization methodology to staking yields, DeFi protocol revenue, and DCF analysis for IRS-qualified crypto asset appraisals."
-- [ ] Open Graph image: feature_image.png (1200×630 recommended)
+- [ ] Open Graph image: feature_image.webp (1200×630 recommended)
 - [ ] Canonical URL: https://qdav.mba/#blog
 - [ ] h1 heading matches article title
 - [ ] h2 section headings match Table of Contents

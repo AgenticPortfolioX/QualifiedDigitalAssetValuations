@@ -20,7 +20,7 @@ Adopted through final regulations issued by the Treasury Department and the IRS 
 
 For estate attorneys, CPAs, trust officers, and high-net-worth individuals who hold or advise on digital asset portfolios, understanding these rules is not optional — it is a fiduciary imperative. And critically, despite the enhanced reporting regime, a **qualified appraisal** remains indispensable for a wide range of digital asset transactions.
 
-This guide provides a comprehensive, authority-supported analysis of the new cost basis reporting requirements, their practical implications, and the specific scenarios in which a USPAP-compliant qualified appraisal remains the only defensible documentation for IRS purposes.
+This guide provides a comprehensive, authority-supported analysis of the new cost basis reporting requirements, their practical implications, and the specific scenarios in which a [USPAP](https://appraisalfoundation.org/)-compliant qualified appraisal remains the only defensible documentation for IRS purposes.
 
 ---
 
@@ -149,7 +149,7 @@ The two serve fundamentally different purposes, and one does not substitute for 
 
 #### 4.2.1 Charitable Contributions (IRC §170)
 
-Under IRC Section 170(f)(11)(C), a qualified appraisal is required for any charitable contribution deduction exceeding $5,000. For deductions exceeding $500,000, the qualified appraisal must be attached to the tax return. IRS Chief Counsel Advice has specifically confirmed that cryptocurrency and digital asset donations fall within this requirement, and that reliance on exchange-reported value does not constitute a good-faith effort sufficient to invoke the reasonable-cause exception.
+Under [IRC Section 170(f)(11)](https://www.law.cornell.edu/uscode/text/26/170)(C), a qualified appraisal is required for any charitable contribution deduction exceeding $5,000. For deductions exceeding $500,000, the qualified appraisal must be attached to the tax return. IRS Chief Counsel Advice has specifically confirmed that cryptocurrency and digital asset donations fall within this requirement, and that reliance on exchange-reported value does not constitute a good-faith effort sufficient to invoke the reasonable-cause exception.
 
 This means that a taxpayer donating $100,000 in Bitcoin to a donor-advised fund cannot rely on the exchange price at the time of transfer. A USPAP-compliant qualified appraisal, performed by a qualified appraiser meeting the standards of IRC Section 170(f)(11)(E), is required to substantiate the deduction.
 
@@ -157,7 +157,7 @@ Notably, legislation introduced in the House (H.R. 3633-related provisions and t
 
 #### 4.2.2 Estate Tax Valuation (IRC §2031 and §2032)
 
-For estates that include digital assets, the executor must report the fair market value of those assets on Form 706 (the federal estate tax return). The relevant valuation date is the date of death (IRC §2031) or the alternate valuation date (IRC §2032), if elected.
+For estates that include digital assets, the executor must report the fair market value of those assets on [Form 706](https://www.irs.gov/forms-pubs/about-form-706) (the federal estate tax return). The relevant valuation date is the date of death (IRC §2031) or the alternate valuation date (IRC §2032), if elected.
 
 Broker-reported cost basis — which reflects what the decedent paid for the asset, not its value at death — is irrelevant for this purpose. The estate needs a **date-of-death appraisal** establishing fair market value as of the specific date the decedent died.
 
@@ -165,7 +165,7 @@ For estates with significant digital asset holdings, the difference between cost
 
 #### 4.2.3 Gift Tax Valuation (IRC §2512 and §2523)
 
-Digital asset gifts must be reported on Form 709 at their fair market value on the date of the gift. While Form 709 does not require a qualified appraisal to be attached (unlike Form 8283 for charitable contributions), the failure to adequately disclose the valuation methodology prevents the statute of limitations from starting — leaving the donor exposed to an IRS valuation challenge indefinitely.
+Digital asset gifts must be reported on [Form 709](https://www.irs.gov/forms-pubs/about-form-709) at their fair market value on the date of the gift. While Form 709 does not require a qualified appraisal to be attached (unlike [Form 8283](https://www.irs.gov/forms-pubs/about-form-8283) for charitable contributions), the failure to adequately disclose the valuation methodology prevents the statute of limitations from starting — leaving the donor exposed to an IRS valuation challenge indefinitely.
 
 For gifts of:
 - Liquid cryptocurrency exceeding the $19,000 annual exclusion (2025/2026)
@@ -176,7 +176,7 @@ A USPAP-compliant qualified appraisal provides the documentation necessary to st
 
 #### 4.2.4 Self-Directed IRA Annual Valuation
 
-Holders of self-directed IRAs (SDIRAs) that include digital assets are required to obtain an annual fair market value attestation for Form 5498 reporting. Exchange screenshots do not meet the standard for a qualified appraisal, and insufficient documentation creates SDIRA disqualification risk — a potentially catastrophic outcome that could trigger immediate taxation of the entire account balance.
+Holders of self-directed IRAs (SDIRAs) that include digital assets are required to obtain an annual fair market value attestation for [Form 5498](https://www.irs.gov/forms-pubs/about-form-5498) reporting. Exchange screenshots do not meet the standard for a qualified appraisal, and insufficient documentation creates SDIRA disqualification risk — a potentially catastrophic outcome that could trigger immediate taxation of the entire account balance.
 
 #### 4.2.5 Noncovered Assets and Complex Portfolios
 

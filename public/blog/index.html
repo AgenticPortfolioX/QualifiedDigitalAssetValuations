@@ -395,6 +395,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
           <li><a href="tel:+12483138955">(248) 313-8955</a></li>
           <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
           <li>Auburn Hills, MI &middot; appraisals nationwide</li>
+          
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
@@ -416,7 +417,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 </script>
 <script>
 (function(){
-  var desk = 'appraisal' + String.fromCharCode(64) + 'qdav' + '.mba';
+  var desk = 'appraisals' + String.fromCharCode(64) + 'qdav' + '.mba';
   ['mail-footer','mail-inline','mail-btn'].forEach(function(id){
     var el = document.getElementById(id); if (!el) return;
     el.href = 'mailto:' + desk + (el.getAttribute('data-subject') ? '?subject=' + encodeURIComponent(el.getAttribute('data-subject')) : '');

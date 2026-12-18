@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/"
       },
-      "image": "https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-12-01-stablecoin-depeg-par-redemption-fair-market-value/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Fair market value determination for stablecoin positions on estate, gift and charitable contribution valuation dates",
@@ -71,7 +71,7 @@
           "name": "Do I need a qualified appraisal for a stablecoin donation over $5,000?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. The December 2025 instructions for Form 8283 define a digital asset to include stable coins and place digital assets at box k in Section B, Part I, line 2. Section A, which requires no qualified appraisal, is reserved for property of $5,000 or less and for publicly traded securities in any amount; a stable coin is neither. A deduction above $500,000 requires the appraisal attached to the return."
+            "text": "Yes. The December 2025 instructions for Form 8283 define a digital asset to include stable coins and place digital assets at box \"k\" in Section B, Part I, line 2. Section A, which requires no qualified appraisal, is reserved for property of $5,000 or less and for publicly traded securities in any amount; a stable coin is neither. A deduction above $500,000 requires the appraisal attached to the return."
           }
         },
         {

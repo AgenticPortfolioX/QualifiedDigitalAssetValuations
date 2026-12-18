@@ -5,7 +5,7 @@
       "@type": "Article",
       "@id": "https://qdav.mba/#article-2026-09-18",
       "headline": "Digital Assets in Donor-Advised Funds and Charitable Remainder Trusts: Valuation at Contribution, Form 8283 Substantiation, Form 8282 Disposition Reporting, and the Section 6664(c)(3) Reasonable-Cause Rule",
-      "description": "A practitioner-level analysis of how the charitable vehicle — direct gift, donor-advised fund, or charitable remainder trust — changes the donee, the AGI ceiling, the annual valuation burden, and the disposition-reporting chain, and why none of it changes the qualified appraisal requirement under IRS Section 170. Covers the One Big Beautiful Bill Act deduction framework effective 2026, the Section 170(f)(11) threshold ladder, sponsor-as-donee mechanics and Form 8283 Section B signature requirements, the charitable remainder unitrust annual revaluation obligation under Section 664(d)(2), the Section 6664(c)(3) carve-out from the reasonable-cause exception to the Section 6662 accuracy penalty, and the Form 8282 three-year disposition lookback.",
+      "description": "A practitioner-level analysis of how the charitable vehicle \u2014 direct gift, donor-advised fund, or charitable remainder trust \u2014 changes the donee, the AGI ceiling, the annual valuation burden, and the disposition-reporting chain, and why none of it changes the qualified appraisal requirement under IRS Section 170. Covers the One Big Beautiful Bill Act deduction framework effective 2026, the Section 170(f)(11) threshold ladder, sponsor-as-donee mechanics and Form 8283 Section B signature requirements, the charitable remainder unitrust annual revaluation obligation under Section 664(d)(2), the Section 6664(c)(3) carve-out from the reasonable-cause exception to the Section 6662 accuracy penalty, and the Form 8282 three-year disposition lookback.",
       "datePublished": "2026-09-18",
       "dateModified": "2026-09-18",
       "author": {
@@ -24,7 +24,7 @@
         "@type": "WebPage",
         "@id": "https://qdav.mba/#blog-post/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal"
       },
-      "image": "https://qdav.mba/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.png",
+      "image": "https://qdav.mba/blog/2026-09-18-digital-assets-donor-advised-funds-charitable-remainder-trusts-qualified-appraisal/feature_image.webp",
       "about": {
         "@type": "Thing",
         "name": "Digital Assets in Donor-Advised Funds and Charitable Remainder Trusts",
@@ -61,7 +61,7 @@
           "name": "Do you need a Qualified Appraisal to donate crypto to a donor-advised fund?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, where the claimed deduction exceeds $5,000. The requirement under IRC Section 170(f)(11)(C) attaches to the contribution of property other than cash or publicly traded securities. Cryptocurrency is not a publicly traded security, as the Office of Chief Counsel concluded in CCA 202302012, so it applies whether the recipient is an operating charity, a donor-advised fund sponsor, or a charitable remainder trust."
+            "text": "Yes, where the claimed deduction exceeds $5,000. The requirement under IRC \u00a7170(f)(11)(C) attaches to the contribution of property other than cash or publicly traded securities. Cryptocurrency is not a publicly traded security, as the Office of Chief Counsel concluded in CCA 202302012, so it applies whether the recipient is an operating charity, a donor-advised fund sponsor, or a charitable remainder trust."
           }
         },
         {
@@ -77,15 +77,15 @@
           "name": "Can a charitable remainder trust hold cryptocurrency?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. Digital assets may fund either a charitable remainder annuity trust under Section 664(d)(1) or a charitable remainder unitrust under Section 664(d)(2). The practical constraints are the trustee's administrative capability, the liquidity needed to satisfy the payment obligation, exposure to the 100% excise tax on unrelated business taxable income under Section 664(c)(2), and the Section 4941 self-dealing rules."
+            "text": "Yes. Digital assets may fund either a charitable remainder annuity trust under \u00a7664(d)(1) or a charitable remainder unitrust under \u00a7664(d)(2). The practical constraints are the trustee's administrative capability, the liquidity needed to satisfy the payment obligation, exposure to the 100% excise tax on unrelated business taxable income under \u00a7664(c)(2), and the \u00a74941 self-dealing rules."
           }
         },
         {
           "@type": "Question",
-          "name": "What is IRC Section 6664(c)(3) and why does it matter to digital asset donors?",
+          "name": "What is IRC \u00a76664(c)(3) and why does it matter to digital asset donors?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "It provides that the reasonable-cause exception in Section 6664(c)(1) does not apply to an underpayment attributable to a substantial or gross valuation overstatement with respect to charitable deduction property, unless the claimed value was based on a Qualified Appraisal made by a qualified appraiser and the taxpayer made a good-faith investigation of the value of the contributed property. For a donor claiming a deduction above $5,000, the Qualified Appraisal is therefore the statutory condition on which penalty relief depends."
+            "text": "It provides that the reasonable-cause exception in \u00a76664(c)(1) does not apply to an underpayment attributable to a substantial or gross valuation overstatement with respect to charitable deduction property \u2014 unless the claimed value was based on a Qualified Appraisal made by a qualified appraiser and the taxpayer made a good-faith investigation of the value of the contributed property. For a donor claiming a deduction above $5,000, the Qualified Appraisal is therefore the statutory condition on which penalty relief depends."
           }
         },
         {
@@ -101,7 +101,7 @@
           "name": "What AGI limit applies to a donation of appreciated cryptocurrency in 2026?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Appreciated long-term capital gain property contributed to a public charity or donor-advised fund sponsor is deductible up to 30% of adjusted gross income, with a five-year carryover for unused amounts; the same property contributed to a private foundation is subject to a 20% ceiling. For 2026 the Section 170(b)(1)(I) floor also applies: an itemizer may deduct contributions only to the extent they exceed 0.5% of adjusted gross income, and the floor applies to cash and non-cash contributions alike."
+            "text": "Appreciated long-term capital gain property contributed to a public charity or donor-advised fund sponsor is deductible up to 30% of adjusted gross income, with a five-year carryover for unused amounts; the same property contributed to a private foundation is subject to a 20% ceiling. For 2026 the \u00a7170(b)(1)(I) floor also applies: an itemizer may deduct contributions only to the extent they exceed 0.5% of adjusted gross income, and the floor applies to cash and non-cash contributions alike."
           }
         },
         {
@@ -109,7 +109,7 @@
           "name": "When does the appraisal date have to fall relative to the contribution date?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Under Treasury Regulation Section 1.170A-17(a)(4), the Qualified Appraisal must be signed and dated no earlier than 60 days before the date of the contribution and no later than the due date of the return, including extensions, on which the deduction is first claimed. Where the deduction is first claimed on an amended return, the appraisal must be received before the amended return is filed."
+            "text": "Under Reg. \u00a71.170A-17(a)(4), the Qualified Appraisal must be signed and dated no earlier than 60 days before the date of the contribution and no later than the due date of the return, including extensions, on which the deduction is first claimed. Where the deduction is first claimed on an amended return, the appraisal must be received before the amended return is filed."
           }
         },
         {
@@ -117,7 +117,7 @@
           "name": "Is the valuation date the contribution date or the date the charity liquidates the asset?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The valuation date is the contribution date. The deduction is measured by the Fair Market Value of the contributed property as of the effective date of the completed contribution, which the appraisal must state under Treasury Regulation Section 1.170A-17(a)(3). A subsequent liquidation is reported separately on Form 8282, and any variance between the claimed value and realized proceeds is reconciled through the methodology stated in the appraisal rather than by re-dating the valuation."
+            "text": "The valuation date is the contribution date. The deduction is measured by the Fair Market Value of the contributed property as of the effective date of the completed contribution, which the appraisal must state under Reg. \u00a71.170A-17(a)(3). A subsequent liquidation is reported separately on Form 8282, and any variance between the claimed value and realized proceeds is reconciled through the methodology stated in the appraisal rather than by re-dating the valuation. ---"
           }
         }
       ]
@@ -177,7 +177,7 @@
       "@type": "Service",
       "@id": "https://qdav.mba/#service",
       "name": "Qualified Digital Asset Appraisal Services",
-      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation — serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes charitable engagements by the obligation the report must support: contribution-date appraisals for direct gifts and donor-advised fund contributions, prepared to the content and timing requirements of Treasury Regulation 1.170A-17 and supporting Form 8283 Section B, the claimed deduction, and the good-faith investigation of value required by IRC Section 6664(c)(3); contribution-date appraisals with remainder analysis for charitable remainder trusts, driving the deduction measure and the 10 percent minimum remainder test; recurring annual trust valuations supporting the unitrust amount computation under IRC Section 664(d)(2) and Regulation 1.664-3(a)(1)(i)(a); reconciliation analysis where Form 8282 reported proceeds differ from the claimed Fair Market Value; and audit support where a claimed value has been questioned, including re-presentation of methodology in an examiner-ready format and analysis of the Section 6662(e)(1)(A) and Section 6662(h) valuation misstatement thresholds.",
+      "description": "USPAP-compliant qualified appraisals for cryptocurrency, NFT, and digital asset valuation \u2014 serving HNW individuals, estate attorneys, CPAs, personal representatives, trust officers, donors, SDIRA holders and custodians, and tax professionals requiring IRS-defensible valuations. QDAV scopes charitable engagements by the obligation the report must support: contribution-date appraisals for direct gifts and donor-advised fund contributions, prepared to the content and timing requirements of Treasury Regulation 1.170A-17 and supporting Form 8283 Section B, the claimed deduction, and the good-faith investigation of value required by IRC Section 6664(c)(3); contribution-date appraisals with remainder analysis for charitable remainder trusts, driving the deduction measure and the 10 percent minimum remainder test; recurring annual trust valuations supporting the unitrust amount computation under IRC Section 664(d)(2) and Regulation 1.664-3(a)(1)(i)(a); reconciliation analysis where Form 8282 reported proceeds differ from the claimed Fair Market Value; and audit support where a claimed value has been questioned, including re-presentation of methodology in an examiner-ready format and analysis of the Section 6662(e)(1)(A) and Section 6662(h) valuation misstatement thresholds.",
       "provider": {
         "@type": "LocalBusiness",
         "@id": "https://qdav.mba/#localbusiness"

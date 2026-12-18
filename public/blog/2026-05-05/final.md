@@ -13,9 +13,9 @@ author: "QDAV"
 
 ## Executive Summary
 
-As the IRS expands digital asset enforcement through Form 1099-DA broker reporting and intensified audit programs, the question of *how* digital asset value is determined has become as important as *whether* value was reported. Exchange spot prices — the go-to reference for most taxpayers and practitioners — represent only the most superficial layer of valuation analysis. For high-net-worth individuals, estate attorneys, CPAs, and fiduciaries managing significant digital asset portfolios, understanding the professional appraisal methodology behind a defensible fair market value conclusion is essential.
+As the IRS expands [digital asset](https://www.irs.gov/filing/digital-assets) enforcement through [Form 1099-DA](https://www.irs.gov/forms-pubs/about-form-1099-da) broker reporting and intensified audit programs, the question of *how* digital asset value is determined has become as important as *whether* value was reported. Exchange spot prices — the go-to reference for most taxpayers and practitioners — represent only the most superficial layer of valuation analysis. For high-net-worth individuals, estate attorneys, CPAs, and fiduciaries managing significant digital asset portfolios, understanding the professional appraisal methodology behind a defensible fair market value conclusion is essential.
 
-This article examines the professional framework for digital asset valuation under the Uniform Standards of Professional Appraisal Practice (USPAP), the specific methodologies appraisers apply to different asset types, and the critical distinctions between a broker-generated price check and a qualified appraisal.
+This article examines the professional framework for digital asset valuation under the Uniform Standards of Professional Appraisal Practice ([USPAP](https://appraisalfoundation.org/)), the specific methodologies appraisers apply to different asset types, and the critical distinctions between a broker-generated price check and a [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17).
 
 ---
 

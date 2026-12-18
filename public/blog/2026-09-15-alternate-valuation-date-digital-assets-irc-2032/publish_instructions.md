@@ -14,7 +14,7 @@
 | File | Source path | Destination |
 |---|---|---|
 | Blog post body | `blog_posts/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/blog_final/final.md` | Blog content field |
-| Featured image | `blog_posts/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/blog_images/feature_image.png` | Post hero image, 1280x720 (16:9) |
+| Featured image | `blog_posts/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/blog_images/feature_image.webp` | Post hero image, 1280x720 (16:9) |
 | Structured data | `blog_posts/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/sdira_compliance_schema/sdira_compliance_schema.json` | Post `<head>` as a single JSON-LD `application/ld+json` block |
 
 ## 2. Frontmatter fields (already embedded in `final.md`)
@@ -37,7 +37,7 @@ Before publishing, confirm:
 
 - [ ] The JSON parses without error (validate at `https://validator.schema.org`).
 - [ ] `Article.datePublished` reads `2026-09-15`.
-- [ ] `Article.image` resolves at `https://qdav.mba/assets/images/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/feature_image.png` — upload the featured image to that path.
+- [ ] `Article.image` resolves at `https://qdav.mba/assets/images/2026-09-15-alternate-valuation-date-digital-assets-irc-2032/feature_image.webp` — upload the featured image to that path.
 - [ ] The telephone number in `LocalBusiness` reads `(248) 313-8955`.
 - [ ] The `Service.description` digital asset terms are not truncated.
 

@@ -17,7 +17,7 @@ In 2026, over 560 million people worldwide own cryptocurrency. What was once a n
 
 Consider this: a recent survey found that **89% of cryptocurrency owners are concerned their families may struggle to identify and access these assets after their death**. That concern is well-founded. Without proper planning, a lifetime of digital asset accumulation — Bitcoin, Ethereum, NFTs, DeFi positions — can become irretrievably lost or, worse, a source of costly IRS disputes.
 
-This guide provides a comprehensive framework for estate planning professionals, executors, and digital asset holders navigating the complex intersection of estate tax law, qualified appraisal requirements, and blockchain asset management.
+This guide provides a comprehensive framework for estate planning professionals, executors, and digital asset holders navigating the complex intersection of estate tax law, [qualified appraisal](https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17) requirements, and blockchain asset management.
 
 ---
 
@@ -35,7 +35,7 @@ Digital assets present valuation complexities that traditional estate appraisers
 
 **Volatility**: Bitcoin has historically experienced drawdowns of 80% or more within a single tax year. The value of a portfolio on the date of death may differ dramatically from its value even days earlier. Yet the IRS requires the fair market value (FMV) on the specific date of death — not a moving average, not a range.
 
-**Illiquidity**: NFTs, in particular, pose significant valuation challenges. A Bored Ape Yacht Club NFT, for example, may trade infrequently, making comparable sales analysis difficult. Trait-specific valuations, floor price analysis, and market condition adjustments all require professional judgment grounded in USPAP standards.
+**Illiquidity**: NFTs, in particular, pose significant valuation challenges. A Bored Ape Yacht Club NFT, for example, may trade infrequently, making comparable sales analysis difficult. Trait-specific valuations, floor price analysis, and market condition adjustments all require professional judgment grounded in [USPAP](https://appraisalfoundation.org/) standards.
 
 **Portfolio complexity**: A single decedent may hold assets across multiple blockchains, exchanges, DeFi protocols, and wallets, each requiring separate valuation analysis. Wrapped tokens, staked assets, and liquidity pool positions add further layers of complexity.
 
@@ -51,7 +51,7 @@ Digital assets sit uncomfortably in existing legal frameworks. Different jurisdi
 
 For estates of decedents dying in 2025, the federal estate tax exemption is **$13.99 million per individual** (or $27.98 million for married couples using portability). Under the Tax Cuts and Jobs Act (TCJA) sunset scheduled for the end of 2025 — and which has now taken effect in 2026 — this exemption is projected to revert to approximately **$7 million per individual**, indexed for inflation.
 
-This means many more estates will face Form 706 filing requirements in 2026 and beyond. For digital asset holders who accumulated significant wealth during the crypto market's growth cycles, estate tax exposure is a real and pressing concern.
+This means many more estates will face [Form 706](https://www.irs.gov/forms-pubs/about-form-706) filing requirements in 2026 and beyond. For digital asset holders who accumulated significant wealth during the crypto market's growth cycles, estate tax exposure is a real and pressing concern.
 
 **Key consideration**: Even if the gross estate falls below the exemption threshold, it may be advantageous to file Form 706 to elect portability of the deceased spousal unused exclusion (DSUE) amount. This election must be made on a timely filed Form 706.
 
@@ -84,7 +84,7 @@ For digital asset estates, the risk is even greater. Without a USPAP-compliant q
 
 ### 3.1 How Step-Up in Basis Works for Digital Assets
 
-Under IRC §1014, when a decedent owns property at death, the beneficiary's basis in the property is "stepped up" to its fair market value on the date of death (or the alternate valuation date, if elected). Because the IRS classifies cryptocurrency as property under IRS Notice 2014-21, digital assets are eligible for this treatment.
+Under [IRC §1014](https://www.law.cornell.edu/uscode/text/26/1014), when a decedent owns property at death, the beneficiary's basis in the property is "stepped up" to its fair market value on the date of death (or the alternate valuation date, if elected). Because the IRS classifies cryptocurrency as property under IRS Notice 2014-21, digital assets are eligible for this treatment.
 
 **Practical example**: If a decedent purchased 10 Bitcoin for a total of $50,000 in 2015, and those Bitcoin are worth $600,000 on the date of death, the beneficiary's new basis is $600,000. If the beneficiary sells immediately, they owe little to no capital gains tax.
 
@@ -205,7 +205,7 @@ For high-net-worth individuals with strong charitable inclinations, donating dig
 
 ### 6.2 Form 8283 Requirements for Digital Asset Donations
 
-For non-cash charitable contributions exceeding $5,000, the donor must obtain a qualified appraisal and file **Form 8283** with their income tax return. For contributions of art or collectibles valued at $20,000 or more, a complete copy of the appraisal must be attached.
+For non-cash charitable contributions exceeding $5,000, the donor must obtain a qualified appraisal and file **[Form 8283](https://www.irs.gov/forms-pubs/about-form-8283)** with their income tax return. For contributions of art or collectibles valued at $20,000 or more, a complete copy of the appraisal must be attached.
 
 For digital asset donations, the Form 8283 must be signed by both the donor and the qualified appraiser, and by the donee organization acknowledging receipt. The IRS uses this form to verify that the claimed value is supportable.
 
@@ -255,7 +255,7 @@ For digital asset donations, the Form 8283 must be signed by both the donor and 
 
 The costs of failing to properly plan for digital asset estates are substantial and multifaceted:
 
-**Tax costs**: Without a qualified appraisal to establish date-of-death FMV, beneficiaries may overpay capital gains tax when selling inherited assets — or underpay and face IRS scrutiny. The accuracy-related penalty under IRC §6662 can add 20% to any underpayment.
+**Tax costs**: Without a qualified appraisal to establish date-of-death FMV, beneficiaries may overpay capital gains tax when selling inherited assets — or underpay and face IRS scrutiny. The accuracy-related penalty under [IRC §6662](https://www.law.cornell.edu/uscode/text/26/6662) can add 20% to any underpayment.
 
 **Legal costs**: Estate disputes over digital asset valuation can consume significant legal fees. The *Kollsman* litigation, which involved relatively traditional assets, spanned years and multiple appeals.
 
