@@ -27,6 +27,7 @@ import { CFG, BASE, esc, document as doc, orgNode, orgRef, breadcrumb, clampTitl
 import { forCpas, forAttorneys, sdiraValuations, faqSchema } from './static/pages.mjs';
 import { buyerPages } from './static/buyerPages.mjs';
 import { aboutAppraiser } from './static/appraiser.mjs';
+import { privacyPage, termsPage } from './static/legal.mjs';
 
 const ROOT = process.cwd();
 const PUB = path.join(ROOT, 'public');
@@ -86,12 +87,26 @@ function firstSentence(text = '', max = 230) {
 
 /** Rewrite legacy hash routes and anchor links to the canonical clean paths. */
 function fixLinks(html) {
-  return html
+  const hashMap = {
+    quote: '/quote/',
+    privacy: '/privacy/',
+    terms: '/terms/',
+    scope: '/services/',
+    compliance: '/compliance-hub/',
+    confirmation: '/confirmation/',
+    about: '/about-appraiser/',
+    blog: '/blog/',
+  };
+  let out = html
     .replace(/href="(?:https:\/\/qdav\.mba)?\/?#blog-post\/([a-z0-9-]+)"/gi, 'href="/blog/$1/"')
-    .replace(/href="(?:https:\/\/qdav\.mba)?#blog-post\/([a-z0-9-]+)"/gi, 'href="/blog/$1/"')
-    .replace(/href="(?:https:\/\/qdav\.mba)?\/#(scope|quote|compliance|about|blog|confirmation|privacy|terms)"/gi, 'href="/#$1"')
-    .replace(/href="#(scope|quote|compliance|about|blog|privacy|terms)"/gi, 'href="/#$1"')
-    .replace(/<a\s([^>]*href="https?:\/\/(?!qdav\.mba)[^"]+"[^>]*)>/gi, (m, attrs) => {
+    .replace(/href="(?:https:\/\/qdav\.mba)?#blog-post\/([a-z0-9-]+)"/gi, 'href="/blog/$1/"');
+  for (const [hash, path] of Object.entries(hashMap)) {
+    out = out
+      .replace(new RegExp(`href="(?:https:\\/\\/qdav\\.mba)?\\/?#${hash}"`, 'gi'), `href="${path}"`)
+      .replace(new RegExp(`href="(?:https:\\/\\/qdav\\.mba)?#${hash}"`, 'gi'), `href="${path}"`)
+      .replace(new RegExp(`href="#${hash}"`, 'gi'), `href="${path}"`);
+  }
+  return out.replace(/<a\s([^>]*href="https?:\/\/(?!qdav\.mba)[^"]+"[^>]*)>/gi, (m, attrs) => {
       let a = attrs;
       if (!/\brel=/i.test(a)) a += ' rel="noopener"';
       else if (!/noopener/i.test(a)) a = a.replace(/rel="([^"]*)"/i, 'rel="noopener $1"');
@@ -342,7 +357,7 @@ function serviceCta(post) {
   return `<div class="callout" style="margin-top:34px">
   <p style="margin:0 0 6px"><strong>${label}</strong></p>
   <p style="margin:0 0 10px">${copy}</p>
-  <p style="margin:0"><a href="${post.pillar.cta}"><strong>See how an engagement works &rarr;</strong></a> &nbsp;&middot;&nbsp; <a href="/#quote">Request a quote</a></p>
+  <p style="margin:0"><a href="${post.pillar.cta}"><strong>See how an engagement works &rarr;</strong></a> &nbsp;&middot;&nbsp; <a href="/quote/">Request a quote</a></p>
 </div>`;
 }
 
@@ -482,6 +497,34 @@ function staticPage(page, extraLd = []) {
   });
 }
 
+function legalPage(page) {
+  return doc({
+    title: clampTitle(page.title, 60),
+    description: clampDesc(page.description, 155),
+    canonical: `${BASE}${page.path}`,
+    body: `<main id="main">${page.body}</main>`,
+    jsonLd: [
+      {
+        '@type': 'WebPage',
+        '@id': `${BASE}${page.path}#webpage`,
+        url: `${BASE}${page.path}`,
+        name: page.title,
+        description: page.description,
+        inLanguage: 'en-US',
+        isPartOf: orgRef(),
+        publisher: orgRef(),
+        about: orgRef(),
+      },
+      breadcrumb([
+        { name: 'Home', url: `${BASE}/` },
+        { name: page.h1, url: `${BASE}${page.path}` },
+      ]),
+      orgNode(),
+    ],
+    activePath: page.activePath,
+  });
+}
+
 /* ------------------------------------------------------------------- feeds */
 function sitemap(posts) {
   const urls = [
@@ -490,6 +533,11 @@ function sitemap(posts) {
     { loc: `${BASE}/for-attorneys/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
     { loc: `${BASE}/sdira-valuations/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
     { loc: `${BASE}/about-appraiser/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
+    { loc: `${BASE}/quote/`, lastmod: PAGE_LASTMOD, pri: '0.9', freq: 'monthly' },
+    { loc: `${BASE}/services/`, lastmod: PAGE_LASTMOD, pri: '0.6', freq: 'monthly' },
+    { loc: `${BASE}/compliance-hub/`, lastmod: PAGE_LASTMOD, pri: '0.6', freq: 'monthly' },
+    { loc: `${BASE}/privacy/`, lastmod: PAGE_LASTMOD, pri: '0.3', freq: 'yearly' },
+    { loc: `${BASE}/terms/`, lastmod: PAGE_LASTMOD, pri: '0.3', freq: 'yearly' },
     ...['/form-8283-crypto-appraisal/', '/date-of-death-bitcoin-valuation/', '/self-directed-ira-crypto-valuation/',
         '/divorce-crypto-valuation/', '/estate-crypto-appraisal/', '/cp2000-crypto-valuation/',
         '/amended-return-crypto-valuation/'].map((p) => (
@@ -585,12 +633,13 @@ const HOME_MARKUP = `
     <p class="ph-kicker">Qualified appraiser under Treas. Reg. &sect; 1.170A-17 &middot; USPAP Standards 7 and 8</p>
     <h1>QDAV: digital asset appraisals an examiner cannot argue with</h1>
     <p class="ph-lede">Qualified Digital Asset Valuations (QDAV) prepares independent, USPAP-compliant appraisals of Bitcoin, cryptocurrency, tokens, and NFTs for charitable contributions, estate and gift returns, self-directed IRAs, and litigation. One appraiser signs the report, certifies the number, and keeps the workfile, in all fifty states.</p>
-    <p class="ph-cta"><a class="ph-btn" href="/#quote">Request a quote</a> <a class="ph-link" href="/about-appraiser/">See the credentials and a sample report</a>${CFG.bookingUrl ? ` <a class="ph-link" href="${esc(CFG.bookingUrl)}" rel="noopener" target="_blank">Book a 15-minute consult</a>` : ''}</p>
+    <p class="ph-cta"><a class="ph-btn" href="/quote/">Request a quote</a> <a class="ph-link" href="/about-appraiser/">See the credentials and a sample report</a>${CFG.bookingUrl ? ` <a class="ph-link" href="${esc(CFG.bookingUrl)}" rel="noopener" target="_blank">Book a 15-minute consult</a>` : ''}</p>
+    <p class="ph-cta ph-more"><a class="ph-link" href="/services/">Scope and services</a> <a class="ph-link" href="/compliance-hub/">Compliance hub</a></p>
   </div>
 
   <section class="ph-sec">
     <h2>What QDAV does</h2>
-    <p>QDAV is an independent appraisal practice for digital assets as personal property. Reports are prepared under USPAP Standards 7 and 8, signed by Justin Gramke, MBA, CAMS, a qualified appraiser under Treas. Reg. &sect; 1.170A-17 (IRC &sect; 170(f)(11)(E)). Engagements are fixed-fee, never contingent on the value concluded, and typically delivered in 48 to 72 hours. The firm does not prepare tax returns, does not provide legal or tax advice, and does not opine on tax treatment.</p>
+    <p>QDAV is an independent appraisal practice for digital assets as personal property. Reports are prepared under USPAP Standards 7 and 8, signed by Justin Gramke, MBA, CAMS, a qualified appraiser under Treas. Reg. &sect; 1.170A-17 (IRC &sect; 170(f)(11)(E)). Engagements are fixed-fee, never contingent on the value concluded, and typically delivered in 48 to 72 hours after the signed engagement letter and documents are received. The firm does not prepare tax returns, does not provide legal or tax advice, and does not opine on tax treatment.</p>
   </section>
 
   <section class="ph-sec">
@@ -639,7 +688,7 @@ const HOME_MARKUP = `
     <p>SDIRA custodians require an independent annual Fair Market Value (FMV) appraisal to report asset values to the IRS on Form 5498, verify account solvency, and calculate Required Minimum Distributions (RMDs).</p>
   </section>
 
-  <p class="ph-foot">${esc(CFG.phoneDisplay)} &middot; ${esc(CFG.address.city)}, ${esc(CFG.address.region)} &middot; <a href="/about-appraiser/">Justin Gramke, MBA, CAMS</a>, qualified appraiser under Treas. Reg. &sect; 1.170A-17, all fifty states</p>
+  <p class="ph-foot">${esc(CFG.phoneDisplay)} &middot; <a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a> &middot; ${esc(CFG.address.city)}, ${esc(CFG.address.region)} &middot; <a href="/about-appraiser/">Justin Gramke, MBA, CAMS</a>, qualified appraiser under Treas. Reg. &sect; 1.170A-17, all fifty states &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms of Service</a></p>
 </div>`.trim();
 
 const HOME_CSS = `
@@ -656,6 +705,9 @@ const HOME_CSS = `
 #prerender-home .ph-card h2{font-size:18px;margin:0 0 8px;font-weight:800}
 #prerender-home .ph-card h2 a{color:#202124;text-decoration:none}
 #prerender-home .ph-card p{margin:0;font-size:15px;line-height:1.55;color:#3c4043}
+#prerender-home .ph-cta{margin:0 0 12px}
+#prerender-home .ph-more{margin:0 0 18px}
+#prerender-home .ph-more .ph-link:first-child{margin-left:0}
 #prerender-home .ph-foot{max-width:980px;margin:26px auto 0;font-size:13.5px;color:#5f6368}
 #prerender-home .ph-sec{max-width:980px;margin:0 auto 30px}
 #prerender-home .ph-sec>h2{font-size:22px;font-weight:850;margin:0 0 10px;letter-spacing:-.01em}
@@ -683,7 +735,9 @@ function injectHome() {
       `<link rel="canonical" href="https://qdav.mba/" />\n    <link rel="alternate" type="application/rss+xml" title="${CFG.feedTitle}" href="${BASE}${CFG.feedPath}" />`
     );
   }
-  if (!html.includes('prerender-home-style')) {
+  if (html.includes('prerender-home-style')) {
+    html = html.replace(/<style id="prerender-home-style">[\s\S]*?<\/style>/, HOME_CSS.trim());
+  } else {
     html = html.replace('</head>', `${HOME_CSS}\n  </head>`);
   }
 
@@ -762,6 +816,8 @@ function main() {
   for (const page of buyerPages) {
     writeOut(path.join(page.path.replace(/^\/|\/$/g, ''), 'index.html'), staticPage(page));
   }
+  writeOut('privacy/index.html', legalPage(privacyPage));
+  writeOut('terms/index.html', legalPage(termsPage));
 
   // feeds and discovery files
   writeOut('sitemap.xml', sitemap(posts));
@@ -771,7 +827,7 @@ function main() {
   injectHome();
 
   log(`${posts.length} post pages`);
-  log('indexes: /blog/ + 4 service pages + 7 buyer-query pages');
+  log('indexes: /blog/ + 4 service pages + 7 buyer-query pages + /privacy/ + /terms/');
   log('sitemap.xml, feed.xml, llms.txt, robots.txt, index.html updated');
   const pillars = {};
   for (const p of posts) pillars[p.pillar.label] = (pillars[p.pillar.label] || 0) + 1;

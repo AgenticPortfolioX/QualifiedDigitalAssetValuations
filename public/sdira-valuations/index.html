@@ -2,6 +2,22 @@
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
+<script>window.__QD_REDIRECTING=false;(function(){
+  var map={quote:'/quote/',privacy:'/privacy/',terms:'/terms/',scope:'/services/',compliance:'/compliance-hub/',confirmation:'/confirmation/',blog:'/blog/',about:'/about-appraiser/'};
+  function go(){
+    var hash=String(location.hash||'');
+    var h=hash.replace('#','');
+    if(h.charAt(0)==='/') h=h.slice(1);
+    h=h.split('/')[0].split('?')[0].toLowerCase();
+    if(map[h]){window.__QD_REDIRECTING=true;location.replace(map[h]);return;}
+    if(hash.toLowerCase().indexOf('#blog-post/')===0){
+      var slug=hash.slice(11).split('#')[0].split('?')[0];
+      if(slug){window.__QD_REDIRECTING=true;location.replace('/blog/'+slug+'/');}
+    }
+  }
+  go();
+  window.addEventListener('hashchange', go);
+})();</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Crypto IRA Valuation | Year-End FMV, Self-Directed IRAs</title>
 <meta name="description" content="Annual fair market value for self-directed IRAs holding Bitcoin and crypto: Roth conversions, in-kind distributions, custodian-ready Form 5498 support.">
@@ -160,7 +176,7 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
   <a class="brand" href="/"><span class="mark">QDAV</span><span class="name">Qualified Digital Asset Valuations</span></a>
-  <nav class="site-nav" aria-label="Primary"><a href="/for-cpas/">For CPAs</a><a href="/for-attorneys/">For Attorneys</a><a href="/sdira-valuations/" aria-current="page">SDIRA Valuations</a><a href="/about-appraiser/">The Appraiser</a><a href="/blog/">Insights</a><a href="https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation" rel="noopener" target="_blank" onclick="gtag('event','booking_click',{'method':'cal_com','url':'https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation'})">Book a call</a><a class="cta" href="/#quote">Request a quote</a></nav>
+  <nav class="site-nav" aria-label="Primary"><a href="/for-cpas/">For CPAs</a><a href="/for-attorneys/">For Attorneys</a><a href="/sdira-valuations/" aria-current="page">SDIRA Valuations</a><a href="/about-appraiser/">The Appraiser</a><a href="/blog/">Insights</a><a href="https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation" rel="noopener" target="_blank" onclick="gtag('event','booking_click',{'method':'cal_com','url':'https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation'})">Book a call</a><a class="cta" href="/quote/">Request a quote</a></nav>
 </div></header>
 <main id="main">
 <section class="hero"><div class="narrow">
@@ -219,9 +235,9 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
   <h2>Book the December 31 valuation</h2>
   <p>Send the custodian, the account type, and the positions held. You will get a fixed annual fee and a delivery date that clears the filing window.</p>
   <div class="btn-row">
-    <a class="btn" href="/#quote">Request a quote</a>
+    <a class="btn" href="/quote/">Request a quote</a>
     <a class="btn ghost" href="https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation" rel="noopener" target="_blank" onclick="gtag('event','booking_click',{'method':'cal_com','url':'https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation'})">Book a 15-minute consult</a>
-    <a class="btn ghost" id="mail-btn" data-subject="Appraisal question">Email the firm</a>
+    <a class="btn ghost" href="mailto:appraisals@qdav.mba?subject=Appraisal%20question">Email the firm</a>
   </div>
   <p class="meta" style="color:#8e99a6;font-size:13.5px;margin:16px 0 0">(248) 313-8955 &middot; Auburn Hills, MI</p>
 </div></section>
@@ -247,18 +263,20 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
         <h3>Contact</h3>
         <ul>
           <li><a href="tel:+12483138955">(248) 313-8955</a></li>
-          <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
+          <li><a href="mailto:appraisals@qdav.mba">appraisals@qdav.mba</a></li>
+          <li><a href="/quote/">the appraisal desk</a></li>
           <li>Auburn Hills, MI &middot; appraisals nationwide</li>
           <li><a href="https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation" rel="noopener" target="_blank" onclick="gtag('event','booking_click',{'method':'cal_com','url':'https://cal.com/justin-gramke-hcmvtx/15-minute-cpa-attorney-consultation'})">Book a 15-minute consult</a></li>
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
     </div>
-    <p class="legal">Qualified Digital Asset Valuations provides valuation and appraisal services only, and does not provide legal, tax, or accounting advice. An opinion of value is issued under a signed engagement letter for the intended use and intended users identified in the report. Digital asset values change continuously; a valuation speaks only as of its stated date of value.</p>
+    <p class="legal">Qualified Digital Asset Valuations provides valuation and appraisal services only, and does not provide legal, tax, or accounting advice. An opinion of value is issued under a signed engagement letter for the intended use and intended users identified in the report. Digital asset values change continuously; a valuation speaks only as of its stated date of value. &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms of Service</a></p>
   </div>
 </footer>
 <script>
 (function(){
+  if (window.__QD_REDIRECTING) return; /* legacy hash redirect in progress: let the target page count the view */
   var id = "G-LWDXZEWDHE";
   if (!/^G-[A-Z0-9]{6,}$/.test(id)) return; /* no valid Measurement ID: no tag loaded */
   window.dataLayer = window.dataLayer || [];
@@ -269,15 +287,6 @@ footer.site .legal{border-top:1px solid var(--line);padding-top:18px;font-size:1
   gtag('js', new Date()); gtag('config', id);
 })();
 </script>
-<script>
-(function(){
-  var desk = 'appraisals' + String.fromCharCode(64) + 'qdav' + '.mba';
-  ['mail-footer','mail-inline','mail-btn'].forEach(function(id){
-    var el = document.getElementById(id); if (!el) return;
-    el.href = 'mailto:' + desk + (el.getAttribute('data-subject') ? '?subject=' + encodeURIComponent(el.getAttribute('data-subject')) : '');
-    if (el.getAttribute('data-addr') === '1') el.textContent = desk;
-  });
-})();
-</script>
+<script src="/chat.js" defer></script>
 </body>
 </html>

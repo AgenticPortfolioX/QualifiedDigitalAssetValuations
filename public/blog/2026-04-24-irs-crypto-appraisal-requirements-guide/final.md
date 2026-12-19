@@ -531,7 +531,7 @@ The NFT market differs fundamentally from cryptocurrency markets:
 - NFT analytics platforms (OpenSea API, Blur, Dune Analytics)
 - On-chain verification scripts
 
-**Timeline:** 1-3 business days depending on asset complexity.
+**Timeline:** Data collection is part of the engagement; reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received.
 
 ---
 
@@ -549,7 +549,7 @@ The NFT market differs fundamentally from cryptocurrency markets:
 - **NFTs:** Trait-based comparable sales, rarity ranking, floor price adjustments
 - **Illiquid assets:** Discounted market approach, historical sales with adjustments
 
-**Timeline:** 2-5 business days after data collection complete.
+**Timeline:** Valuation is part of the engagement; reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received.
 
 ---
 
@@ -573,7 +573,7 @@ The NFT market differs fundamentally from cryptocurrency markets:
 9. **Certification:** Appraiser's signed statement of compliance
 10. **Limiting Conditions:** Assumptions and constraints affecting the appraisal
 
-**Timeline:** 3-5 business days after valuation analysis complete.
+**Timeline:** Report preparation is part of the engagement; reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received.
 
 ---
 
@@ -615,12 +615,7 @@ Contact QDAV at (248) 313-8955 or appraisals@qdav.mba for a specific quote tailo
 
 #### Q: How long does a qualified appraisal take?
 
-**A:** Typical turnaround is 5-10 business days from engagement to final report. Expedited service (3-5 days) available for urgent donation deadlines.
-
-Key milestones:
-- **Day 1-2:** Data collection and verification
-- **Day 3-7:** Valuation analysis
-- **Day 8-10:** Report preparation and quality review
+**A:** Reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received. Rush delivery is available for urgent donation deadlines.
 
 Plan ahead! The appraisal must be received before filing your tax return, and you need time to complete Form 8283 with the charity.
 
@@ -722,7 +717,7 @@ Cryptocurrency and NFT charitable donations can generate significant tax benefit
 2. **Qualified appraiser:** Must be independent, USPAP-certified, and demonstrate digital asset expertise
 3. **FMV determination:** Based on exact donation date timestamp, not acquisition cost or convenient prices
 4. **Price trackers don't count:** CoinMarketCap, CoinGecko, or exchange screenshots are not qualified appraisals
-5. **Timeline:** Allow 5-10 days for QDAV to complete a compliant appraisal; plan ahead of tax filing deadlines
+5. **Timeline:** Reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received. Plan ahead of tax filing deadlines
 
 **QDAV commitment:** As Michigan's premier digital asset appraisal firm, QDAV provides USPAP-compliant, IRS-qualified appraisals that withstand audit scrutiny. We specialize in cryptocurrency, NFTs, and complex digital assets, offering the expertise that general appraisal firms cannot provide.
 
@@ -730,7 +725,7 @@ Cryptocurrency and NFT charitable donations can generate significant tax benefit
 
 1. Contact QDAV for a quote: (248) 313-8955 or appraisals@qdav.mba
 2. Provide wallet addresses and donation details
-3. Receive compliant appraisal within 5-10 business days
+3. Receive a report: reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received
 4. Complete Form 8283 with charity's signature
 5. File with tax return and enjoy peace of mind
 

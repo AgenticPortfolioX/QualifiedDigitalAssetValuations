@@ -167,9 +167,14 @@ export default function ScopeServicesPage({ onBack, onStart, setView }: { onBack
             <p className="text-white/70 text-sm font-bold mt-4">Qualified Digital Asset Valuations is a DBA of Renowned Value Restoration LLC.</p>
             
             <div className="flex gap-4 mt-6">
-              <button onClick={() => setView("privacy")} className="text-[10px] text-white/50 hover:text-white transition-colors uppercase font-black underline">Privacy Policy</button>
-              <button onClick={() => setView("terms")} className="text-[10px] text-white/50 hover:text-white transition-colors uppercase font-black underline">Terms of Service</button>
+              <a href="/privacy/" className="text-[10px] text-white/50 hover:text-white transition-colors uppercase font-black underline">Privacy Policy</a>
+              <a href="/terms/" className="text-[10px] text-white/50 hover:text-white transition-colors uppercase font-black underline">Terms of Service</a>
             </div>
+            <p className="text-white/70 text-xs mt-3">
+              <a href="tel:+12483138955" className="hover:text-white transition-colors">(248) 313-8955</a>
+              <span className="mx-1">·</span>
+              <a href="mailto:appraisals@qdav.mba" className="hover:text-white transition-colors">appraisals@qdav.mba</a>
+            </p>
           </div>
           <button 
             onClick={onStart}

@@ -15,6 +15,19 @@ export default defineConfig(({mode}) => {
         '@': path.resolve(__dirname, '.'),
       },
     },
+    build: {
+      rollupOptions: {
+        // index.html is the static text homepage (no React). The app views each
+        // have their own real address so nothing takes over the homepage root.
+        input: {
+          main: path.resolve(__dirname, 'index.html'),
+          quote: path.resolve(__dirname, 'quote/index.html'),
+          services: path.resolve(__dirname, 'services/index.html'),
+          'compliance-hub': path.resolve(__dirname, 'compliance-hub/index.html'),
+          confirmation: path.resolve(__dirname, 'confirmation/index.html'),
+        },
+      },
+    },
     server: {
       // HMR is disabled via DISABLE_HMR env var.
       // Do not modifyâfile watching is disabled to prevent flickering during agent edits.

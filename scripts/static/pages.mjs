@@ -1,6 +1,6 @@
 // The four B2B conversion and authority pages. Each export is a pure data
 // object: metadata, body HTML, and the FAQ pairs that also feed FAQPage JSON-LD.
-import { CFG, BASE, bookingUrl } from './site.mjs';
+import { CFG, BASE, bookingUrl, esc } from './site.mjs';
 
 export function faqHtml(items) {
   return `<div class="faq">${items
@@ -23,7 +23,7 @@ export function ext(url, label) {
   return `<a href="${url}" rel="noopener" target="_blank">${label}</a>`;
 }
 
-export function ctaBand(headline, copy, primary = '/#quote') {
+export function ctaBand(headline, copy, primary = '/quote/') {
   const bUrl = bookingUrl();
   return `<section class="cta-band"><div class="wrap">
   <h2>${headline}</h2>
@@ -31,7 +31,7 @@ export function ctaBand(headline, copy, primary = '/#quote') {
   <div class="btn-row">
     <a class="btn" href="${primary}">Request a quote</a>
     ${bUrl ? `<a class="btn ghost" href="${bUrl}" rel="noopener" target="_blank" onclick="gtag('event','booking_click',{'method':'cal_com','url':'${bUrl}'})">Book a 15-minute consult</a>` : ''}
-    <a class="btn ghost" id="mail-btn" data-subject="Appraisal question">Email the firm</a>
+    <a class="btn ghost" href="mailto:${esc(CFG.email)}?subject=Appraisal%20question">Email the firm</a>
   </div>
   <p class="meta" style="color:#8e99a6;font-size:13.5px;margin:16px 0 0">${CFG.phoneDisplay} &middot; ${CFG.address.city}, ${CFG.address.region}</p>
 </div></section>`;
@@ -61,7 +61,7 @@ const cpasFaq = [
   },
   {
     q: 'How fast can you turn a report around, and what does it cost?',
-    a: `<p>Standard turnaround is 48 to 72 hours from receipt of verified records; 24-hour delivery is available for filing deadlines. Fees are fixed per engagement and are never contingent on the value concluded, because a contingent fee disqualifies the appraisal.</p>`,
+    a: `<p>Reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received; rush delivery is available for filing deadlines. Fees are fixed per engagement and are never contingent on the value concluded, because a contingent fee disqualifies the appraisal.</p>`,
   },
 ];
 
@@ -80,7 +80,7 @@ export const forCpas = {
   <p class="kicker">For CPAs, EAs, and tax preparers</p>
   <h1>The digital asset file your CPA practice can hand to an examiner</h1>
   <p class="lede">A client holds crypto, donates it, and the return now needs a qualified appraisal your firm is not positioned to sign. QDAV produces the report, completes Form 8283 Section B, and signs Part IV as the qualified appraiser.</p>
-  <p class="meta">Fixed fee &middot; 48&ndash;72 hours &middot; <a href="/about-appraiser/">Credentials and methodology</a></p>
+  <p class="meta">Fixed fee &middot; typically delivered in 48 to 72 hours after the signed engagement letter and documents are received &middot; <a href="/about-appraiser/">Credentials and methodology</a></p>
 </div></section>
 
 <article><div class="prose">
@@ -121,7 +121,7 @@ export const forCpas = {
     <li><strong>Intake.</strong> You or the client provide the asset, the quantity, the transfer date, and the destination organization. We confirm scope and fix the fee in an engagement letter.</li>
     <li><strong>Verification.</strong> We verify quantity and custody from public ledger data at a bounded block height, using two independent sources, and confirm the transfer to the donee.</li>
     <li><strong>Valuation.</strong> We build the unit value from the primary active marketplace, test it against the cross-venue range, and document any discount decision rather than omitting it.</li>
-    <li><strong>Report and signature.</strong> The report is issued with Form 8283 prepared for signature. Standard turnaround is 48 to 72 hours from verified records.</li>
+    <li><strong>Report and signature.</strong> The report is issued with Form 8283 prepared for signature. Reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received.</li>
   </ol>
 
   <h2>Where the risk actually sits</h2>
@@ -221,7 +221,7 @@ export const forAttorneys = {
   </div>
 
   <h2>Turnaround and scope</h2>
-  <p>Standard delivery is 48 to 72 hours from receipt of verified records, with 24-hour delivery for filing deadlines. Multi-account estates and heavy reconstruction take longer and are scoped before the engagement letter is signed. Fees are fixed and never contingent on the value concluded.</p>
+  <p>Reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received, with rush delivery for filing deadlines. Multi-account estates and heavy reconstruction take longer and are scoped before the engagement letter is signed. Fees are fixed and never contingent on the value concluded.</p>
 
   <p class="meta">Related pages: <a href="/estate-crypto-appraisal/">Estate and trust crypto appraisal</a> &middot; <a href="/divorce-crypto-valuation/">Divorce crypto valuation</a> &middot; <a href="/date-of-death-bitcoin-valuation/">Date-of-death Bitcoin valuation</a></p>
 

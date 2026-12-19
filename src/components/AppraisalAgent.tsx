@@ -54,7 +54,7 @@ const KNOWLEDGE_BASE = [
   },
   {
     triggers: ["turnaround", "time", "speed", "fast", "timeline", "how long", "deadline"],
-    answer: "Standard qualified digital asset appraisal reports are typically delivered within 48 to 72 hours following receipt of public wallet records. Expedited 24-hour turnaround is also available for urgent tax filing deadlines.",
+    answer: "Qualified digital asset appraisal reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received. Rush turnaround is also available for urgent tax filing deadlines.",
     actionText: "Request Expedited Quote",
     actionView: "quote"
   },
@@ -68,7 +68,7 @@ const KNOWLEDGE_BASE = [
     triggers: ["key", "private key", "security", "seed phrase", "safe"],
     answer: "QDAV NEVER requests or accepts private keys or seed phrases. Our appraisal analysis is conducted entirely using read-only public blockchain addresses, transaction hashes, and custodian statements.",
     actionText: "Read Security & Privacy Policy",
-    actionView: "about"
+    actionView: "privacy"
   },
   {
     triggers: ["contact", "phone", "email", "call", "human", "speak"],

@@ -46,10 +46,10 @@
 A: No. Under Treasury Regulation § 1.170A-17 and IRS CCA 202302012, cryptocurrency is classified as property, not cash or publicly traded securities with readily available market quotations under the statutory definition. Any donation exceeding $5,000 requires an appraisal prepared by an independent qualified appraiser and Form 8283 signed by that appraiser.
 
 **Q: What is the turnaround time for a QDAV qualified appraisal?**
-A: Standard institutional appraisals are completed within 48 to 72 hours following receipt of verified public wallet records and transaction data. Expedited 24-hour delivery is available for urgent tax filing deadlines.
+A: Reports are typically delivered in 48 to 72 hours after the signed engagement letter and documents are received. Rush delivery is available for urgent tax filing deadlines.
 
 **Q: Where can clients or CPAs request an appraisal or engagement letter?**
-A: Quotes can be initiated online at https://qdav.mba/#quote or by contacting appraisals@qdav.mba or (248) 313-8955.
+A: Quotes can be initiated online at https://qdav.mba/quote/ or by contacting appraisals@qdav.mba or (248) 313-8955.
 
 ## Sample Deliverable (Published for Review)
 QDAV publishes a redacted, fifteen-page sample of a completed qualified appraisal so that attorneys and CPAs can evaluate the work product before retaining the firm.

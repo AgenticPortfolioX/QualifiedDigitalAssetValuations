@@ -49,8 +49,8 @@ export default function ConfirmationPage({ onBack, setView }: ConfirmationPagePr
           <div className="bg-gray-50 p-4 rounded-2xl border border-gray-100 flex flex-col items-start">
             <Clock className="w-6 h-6 text-accent-blue mb-2" />
             <h2 className="text-xs font-bold text-gray-400 uppercase tracking-wider">Turnaround</h2>
-            <p className="text-sm font-bold text-gray-800 mt-1">48–72 Hours</p>
-            <p className="text-[11px] text-gray-500 mt-0.5">Expedited 24h available</p>
+            <p className="text-sm font-bold text-gray-800 mt-1">Typically delivered in 48 to 72 hours after the signed engagement letter and documents are received</p>
+            <p className="text-[11px] text-gray-500 mt-0.5">Rush available</p>
           </div>
 
           <div className="bg-gray-50 p-4 rounded-2xl border border-gray-100 flex flex-col items-start">
@@ -87,7 +87,7 @@ export default function ConfirmationPage({ onBack, setView }: ConfirmationPagePr
               className="flex items-center gap-1.5 px-4 py-2 bg-white border border-gray-200 text-gray-700 rounded-xl text-xs font-bold hover:bg-gray-50 transition-colors"
             >
               <Mail className="w-3.5 h-3.5 text-accent-blue" />
-              Email
+              appraisals@qdav.mba
             </a>
           </div>
         </div>
@@ -101,6 +101,11 @@ export default function ConfirmationPage({ onBack, setView }: ConfirmationPagePr
           <ArrowLeft className="w-4 h-4" />
           Return to QDAV Home
         </button>
+
+        <div className="flex gap-4 justify-center mt-6 text-[10px] text-gray-400 uppercase font-black underline">
+          <a href="/privacy/" className="hover:text-accent-blue transition-colors">Privacy Policy</a>
+          <a href="/terms/" className="hover:text-accent-blue transition-colors">Terms of Service</a>
+        </div>
       </motion.div>
     </main>
   );

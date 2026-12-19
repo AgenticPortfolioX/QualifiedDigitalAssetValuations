@@ -1,7 +1,7 @@
 /**
- * Regression test: every page load and every in-app (#hash) navigation must send
- * exactly ONE GA4 page_view. Analytics requests are intercepted and answered
- * locally, so nothing reaches Google.
+ * Regression test: every page load must send exactly ONE GA4 page_view, and the
+ * retired #hash addresses must redirect to their real page without double-counting.
+ * Analytics requests are intercepted and answered locally, so nothing reaches Google.
  *
  *   npm run build
  *   npx vite preview --port 4173 &
@@ -22,7 +22,7 @@ const SETTLE_MS = 7000;
 const browser = await chromium.launch({ channel: 'chrome' });
 let failed = 0;
 
-async function check(label, path, navigations = []) {
+async function check(label, path, expectPath) {
   const context = await browser.newContext();
   const page = await context.newPage();
   let views = 0;
@@ -38,24 +38,21 @@ async function check(label, path, navigations = []) {
 
   await page.goto(BASE + path, { waitUntil: 'load' });
   await page.waitForTimeout(SETTLE_MS);
-  const counts = [views];
-  for (const hash of navigations) {
-    const before = views;
-    await page.evaluate((h) => { window.location.hash = h; }, hash);
-    await page.waitForTimeout(SETTLE_MS);
-    counts.push(views - before);
-  }
-  await context.close();
-
-  const ok = counts.every((c) => c === 1);
+  const landed = new URL(page.url()).pathname;
+  const ok = views === 1 && (!expectPath || landed === expectPath);
   if (!ok) failed++;
-  console.log(`${ok ? 'PASS' : 'FAIL'}  ${label}: page_views per step = [${counts.join(', ')}] (want all 1)`);
+  console.log(
+    `${ok ? 'PASS' : 'FAIL'}  ${label}: page_views = ${views} (want 1), landed ${landed}${expectPath ? ` (want ${expectPath})` : ''}`
+  );
+  await context.close();
 }
 
-await check('home load', '/');
-await check('deep link to #quote', '/#quote');
-await check('static page load', '/for-cpas/');
-await check('home then 2 in-app navigations', '/', ['about', 'scope']);
+await check('home load', '/', '/');
+await check('#quote redirect', '/#quote', '/quote/');
+await check('#privacy redirect', '/#privacy', '/privacy/');
+await check('static page load', '/for-cpas/', '/for-cpas/');
+await check('quote app page', '/quote/', '/quote/');
+await check('services app page', '/services/', '/services/');
 
 await browser.close();
 process.exit(failed ? 1 : 0);

@@ -1,8 +1,9 @@
 // Five buyer-query landing pages. Each targets the exact query a CPA, attorney,
 // or fiduciary types before a filing deadline. Copy approved by Justin Gramke
 // 2026-12-14 with compliance edits: USPAP Standards 7 and 8, "qualified appraiser"
-// phrasing (IRC 170(f)(11)(E) / Treas. Reg. 1.170A-17 on Form 8283), 2-4 business
-// day turnaround with rush available, Part III donor statement, CAMS on-chain flow
+// phrasing (IRC 170(f)(11)(E) / Treas. Reg. 1.170A-17 on Form 8283), one turnaround
+// standard (typically delivered in 48 to 72 hours after signed engagement letter and
+// documents received) with rush available, Part III donor statement, CAMS on-chain flow
 // analysis on the divorce page.
 import { CFG } from './site.mjs';
 import { faqHtml, ctaBand, ext } from './pages.mjs';
@@ -13,7 +14,7 @@ const SCOPE =
 const SCOPE_8283 =
   '<p class="meta"><strong>Scope of engagement.</strong> QDAV provides independent fair market value opinions and appraisal reports only. QDAV does not provide legal, tax, or accounting advice, and nothing on this page is a substitute for the advice of your attorney or CPA. An appraisal is not a guarantee of any tax outcome or of acceptance by the IRS. Every report is signed by Justin Gramke, MBA, CAMS, a qualified appraiser (IRC § 170(f)(11)(E); ' + ext('https://www.ecfr.gov/current/title-26/chapter-I/subchapter-A/part-1/subject-group-ECFRcc67ec453a5e514/section-1.170A-17', 'Treas. Reg. § 1.170A-17') + ') working in all 50 states.</p>';
 
-const TURN = 'Fixed fee &middot; typically 2&ndash;4 business days &middot; rush available';
+const TURN = 'Fixed fee &middot; typically delivered in 48 to 72 hours after the signed engagement letter and documents are received &middot; rush available';
 
 /* ------------------------------------------------------- Form 8283 */
 const form8283Faq = [
@@ -65,7 +66,7 @@ export const form8283 = {
     <li><strong>Timestamped valuation methodology</strong> documenting the contribution date, the principal market selected, exchange pricing, and volume weighting.</li>
     <li><strong>Signed Form 8283 Section B Part IV declaration of appraiser</strong> as part of the report package.</li>
     <li><strong>Position-level schedule</strong> with quantities, cost or basis data where supplied, and fair market value at the contribution date.</li>
-    <li><strong>Typically 2 to 4 business days</strong> from receipt of complete position data, with rush turnaround available. All 50 states, handled remotely.</li>
+    <li><strong>Typically delivered in 48 to 72 hours after the signed engagement letter and documents are received</strong>, with rush turnaround available. All 50 states, handled remotely.</li>
   </ul>
 
   <h2>Valuation date and appraisal date</h2>
@@ -136,7 +137,7 @@ export const dateOfDeath = {
     <li><strong>Timestamped price methodology:</strong> the principal market selected, the venues used, the time of the price, and the weighting applied across exchanges.</li>
     <li><strong>Position-level schedule</strong> covering exchange balances, self-custodied wallets, staking and locked balances, DeFi positions, and NFTs.</li>
     <li><strong>Treatment of illiquid and non-exchange-traded assets,</strong> including any discount supported by evidence rather than assumption.</li>
-    <li><strong>Report formatted to support the Form 706 schedules</strong> and any ` + ext('https://www.irs.gov/forms-pubs/about-form-1041', 'Form 1041') + ` use by the estate. Typically 2 to 4 business days, rush available.</li>
+    <li><strong>Report formatted to support the Form 706 schedules</strong> and any ` + ext('https://www.irs.gov/forms-pubs/about-form-1041', 'Form 1041') + ` use by the estate. Typically delivered in 48 to 72 hours after the signed engagement letter and documents are received, rush available.</li>
   </ul>
 
   <p class="meta">Related: <a href="/for-attorneys/">For estate and tax attorneys</a> &middot; <a href="/estate-crypto-appraisal/">Estate and trust appraisals</a></p>
@@ -203,7 +204,7 @@ export const sdiraYearEnd = {
     <li><strong>Position-level schedule</strong> listing each holding, quantity, valuation source, and value, in a format a custodian can file from.</li>
     <li><strong>Separate valuation at the Roth conversion date or in-kind distribution date</strong> where the transaction fell mid-year.</li>
     <li><strong>Methodology documented</strong> with the pricing venue, timestamp, and weighting, so the number is defensible rather than a screenshot.</li>
-    <li><strong>Typically 2 to 4 business days</strong> from receipt of complete position data, rush available for year-end and filing deadlines. All 50 states, handled remotely with the custodian and any advisor you name.</li>
+    <li><strong>Typically delivered in 48 to 72 hours after the signed engagement letter and documents are received</strong>, rush available for year-end and filing deadlines. All 50 states, handled remotely with the custodian and any advisor you name.</li>
   </ul>
 
   <p class="meta">Related: <a href="/for-cpas/">For CPAs and tax preparers</a> &middot; <a href="/sdira-valuations/">Self-directed IRA valuations</a></p>
@@ -271,7 +272,7 @@ export const divorceValuation = {
     <li><strong>Documented price methodology:</strong> principal market, venue, timestamp, exchange spread reconciliation, and any liquidity adjustment supported by evidence.</li>
     <li><strong>Wallet and exchange analysis</strong> that documents transfers, balances, and the records supporting each position, so counsel can see how the value was built.</li>
     <li><strong>Position-level schedule</strong> suitable for exhibits and discovery responses.</li>
-    <li><strong>Litigation-ready reporting and expert witness testimony availability,</strong> subject to engagement and the court&rsquo;s qualification requirements. Typically 2 to 4 business days, rush available.</li>
+    <li><strong>Litigation-ready reporting and expert witness testimony availability,</strong> subject to engagement and the court&rsquo;s qualification requirements. Typically delivered in 48 to 72 hours after the signed engagement letter and documents are received, rush available.</li>
   </ul>
 
   <p class="meta">Related: <a href="/for-attorneys/">For estate and tax attorneys</a> &middot; <a href="/estate-crypto-appraisal/">Estate and trust appraisals</a></p>
@@ -338,7 +339,7 @@ export const estateAppraisal = {
     <li><strong>Valuation of wallets, exchange balances, staking positions, illiquid tokens,</strong> and interests in digital assets held through an entity or trust.</li>
     <li><strong>Documented methodology:</strong> principal market, venue, timestamp, spread reconciliation, and any discount supported by evidence.</li>
     <li><strong>Report structured for probate court filings, fiduciary accountings, and distribution schedules,</strong> with a position-level exhibit counsel can attach.</li>
-    <li><strong>Coordination with the trustee&rsquo;s attorney and CPA,</strong> including delivery in the form the court or accountant requires. Typically 2 to 4 business days, rush available.</li>
+    <li><strong>Coordination with the trustee&rsquo;s attorney and CPA,</strong> including delivery in the form the court or accountant requires. Typically delivered in 48 to 72 hours after the signed engagement letter and documents are received, rush available.</li>
   </ul>
 
   <p class="meta">Related: <a href="/for-attorneys/">For estate and tax attorneys</a> &middot; <a href="/date-of-death-bitcoin-valuation/">Date-of-death valuations</a></p>

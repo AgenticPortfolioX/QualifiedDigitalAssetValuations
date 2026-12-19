@@ -387,9 +387,14 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
             Your data is encrypted and protected by my Security Promise.
           </p>
           <div className="flex gap-3 justify-center">
-            <button onClick={() => setView("privacy")} className="text-[10px] text-gray-400 hover:text-accent-blue transition-colors uppercase font-black underline cursor-pointer">Privacy Policy</button>
-            <button onClick={() => setView("terms")} className="text-[10px] text-gray-400 hover:text-accent-blue transition-colors uppercase font-black underline cursor-pointer">Terms of Service</button>
+            <a href="/privacy/" className="text-[10px] text-gray-400 hover:text-accent-blue transition-colors uppercase font-black underline cursor-pointer">Privacy Policy</a>
+            <a href="/terms/" className="text-[10px] text-gray-400 hover:text-accent-blue transition-colors uppercase font-black underline cursor-pointer">Terms of Service</a>
           </div>
+          <p className="text-xs text-gray-400 font-medium">
+            <a href="tel:+12483138955" className="hover:text-accent-blue transition-colors">(248) 313-8955</a>
+            <span className="mx-1">·</span>
+            <a href="mailto:appraisals@qdav.mba" className="hover:text-accent-blue transition-colors">appraisals@qdav.mba</a>
+          </p>
           <div className="flex gap-2 items-start max-w-lg mx-auto text-left">
             <input 
               type="checkbox" 
@@ -399,7 +404,7 @@ export default function QuoteWorkflow({ onBack, setView }: { onBack: () => void;
               className="mt-1 w-4 h-4 rounded border-gray-300 text-accent-blue focus:ring-accent-blue cursor-pointer shrink-0"
             />
             <label htmlFor="sms-consent" className="text-[10px] text-gray-500 font-bold leading-tight cursor-pointer">
-              By providing your phone number, you agree to receive text messages from Qualified Digital Asset Valuations for the purpose of valuation services and project updates. Consent is not a condition of purchase or service. Message and data rates may apply. Message frequency varies. Reply <span className="font-bold">HELP</span> for help or <span className="font-bold">STOP</span> to cancel. View our <a href="#privacy" onClick={(e) => { e.preventDefault(); setView("privacy"); }} className="text-accent-blue underline hover:opacity-80">Privacy Policy</a> and <a href="#terms" onClick={(e) => { e.preventDefault(); setView("terms"); }} className="text-accent-blue underline hover:opacity-80">Terms of Service</a>.
+              By providing your phone number, you agree to receive text messages from Qualified Digital Asset Valuations for the purpose of valuation services and project updates. Consent is not a condition of purchase or service. Message and data rates may apply. Message frequency varies. Reply <span className="font-bold">HELP</span> for help or <span className="font-bold">STOP</span> to cancel. View our <a href="/privacy/" className="text-accent-blue underline hover:opacity-80">Privacy Policy</a> and <a href="/terms/" className="text-accent-blue underline hover:opacity-80">Terms of Service</a>.
             </label>
           </div>
         </div>

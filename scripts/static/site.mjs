@@ -196,6 +196,7 @@ export function bookingAnchor(label = 'Book a 15-minute consult') {
 export function gaLoader(ga4Id) {
   return `<script>
 (function(){
+  if (window.__QD_REDIRECTING) return; /* legacy hash redirect in progress: let the target page count the view */
   var id = ${JSON.stringify(ga4Id || '')};
   if (!/^G-[A-Z0-9]{6,}$/.test(id)) return; /* no valid Measurement ID: no tag loaded */
   window.dataLayer = window.dataLayer || [];
@@ -208,6 +209,31 @@ export function gaLoader(ga4Id) {
 </script>`;
 }
 
+/**
+ * Retired #hash addresses. Runs first in <head> so a bookmarked /#quote,
+ * /#privacy or /#terms lands on the real page. Sets a flag that suppresses the
+ * GA4 page_view on this hop so the destination counts exactly one view.
+ */
+export const LEGACY_HASH_SCRIPT = `<script>window.__QD_REDIRECTING=false;(function(){
+  var map={quote:'/quote/',privacy:'/privacy/',terms:'/terms/',scope:'/services/',compliance:'/compliance-hub/',confirmation:'/confirmation/',blog:'/blog/',about:'/about-appraiser/'};
+  function go(){
+    var hash=String(location.hash||'');
+    var h=hash.replace('#','');
+    if(h.charAt(0)==='/') h=h.slice(1);
+    h=h.split('/')[0].split('?')[0].toLowerCase();
+    if(map[h]){window.__QD_REDIRECTING=true;location.replace(map[h]);return;}
+    if(hash.toLowerCase().indexOf('#blog-post/')===0){
+      var slug=hash.slice(11).split('#')[0].split('?')[0];
+      if(slug){window.__QD_REDIRECTING=true;location.replace('/blog/'+slug+'/');}
+    }
+  }
+  go();
+  window.addEventListener('hashchange', go);
+})();</script>`;
+
+/** Vanilla chat assistant (public/chat.js). Deferred: it never blocks rendering. */
+export const CHAT_SCRIPT = '<script src="/chat.js" defer></script>';
+
 export function header(activePath) {
   const links = NAV.map(
     (n) =>
@@ -215,7 +241,7 @@ export function header(activePath) {
   ).join('');
   return `<header class="site-header"><div class="wrap">
   <a class="brand" href="/"><span class="mark">QDAV</span><span class="name">${esc(CFG.brand)}</span></a>
-  <nav class="site-nav" aria-label="Primary">${links}${bookingAnchor('Book a call')}<a class="cta" href="/#quote">Request a quote</a></nav>
+  <nav class="site-nav" aria-label="Primary">${links}${bookingAnchor('Book a call')}<a class="cta" href="/quote/">Request a quote</a></nav>
 </div></header>`;
 }
 
@@ -241,29 +267,17 @@ export function footer() {
         <h3>Contact</h3>
         <ul>
           <li><a href="tel:${CFG.phoneE164}">${esc(CFG.phoneDisplay)}</a></li>
-          <li><a id="mail-footer" href="/#quote">the appraisal desk</a></li>
+          <li><a href="mailto:${esc(CFG.email)}">${esc(CFG.email)}</a></li>
+          <li><a href="/quote/">the appraisal desk</a></li>
           <li>${esc(CFG.address.city)}, ${CFG.address.region} &middot; appraisals nationwide</li>
           ${bookingAnchor('Book a 15-minute consult') ? `<li>${bookingAnchor('Book a 15-minute consult')}</li>` : ''}
           <li><a href="/feed.xml">RSS feed</a></li>
         </ul>
       </div>
     </div>
-    <p class="legal">${esc(CFG.brand)} provides valuation and appraisal services only, and does not provide legal, tax, or accounting advice. An opinion of value is issued under a signed engagement letter for the intended use and intended users identified in the report. Digital asset values change continuously; a valuation speaks only as of its stated date of value.</p>
+    <p class="legal">${esc(CFG.brand)} provides valuation and appraisal services only, and does not provide legal, tax, or accounting advice. An opinion of value is issued under a signed engagement letter for the intended use and intended users identified in the report. Digital asset values change continuously; a valuation speaks only as of its stated date of value. &middot; <a href="/privacy/">Privacy Policy</a> &middot; <a href="/terms/">Terms of Service</a></p>
   </div>
 </footer>`;
-}
-
-export function mailScript() {
-  return `<script>
-(function(){
-  var desk = 'appraisals' + String.fromCharCode(64) + 'qdav' + '.mba';
-  ['mail-footer','mail-inline','mail-btn'].forEach(function(id){
-    var el = document.getElementById(id); if (!el) return;
-    el.href = 'mailto:' + desk + (el.getAttribute('data-subject') ? '?subject=' + encodeURIComponent(el.getAttribute('data-subject')) : '');
-    if (el.getAttribute('data-addr') === '1') el.textContent = desk;
-  });
-})();
-</script>`;
 }
 
 /**
@@ -306,6 +320,7 @@ export function document(opts) {
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
+${LEGACY_HASH_SCRIPT}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
@@ -333,7 +348,7 @@ ${header(activePath)}
 ${body}
 ${footer()}
 ${gaLoader(CFG.ga4Id)}
-${mailScript()}
+${CHAT_SCRIPT}
 </body>
 </html>`;
 }

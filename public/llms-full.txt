@@ -16,7 +16,7 @@ Qualified Digital Asset Valuations (QDAV), a DBA of Renowned Value Restoration L
 5. **CCA 202302012**: The IRS Office of Chief Counsel formally clarified that taxpayers cannot rely on cryptocurrency exchange prices or automated portfolio tools to bypass the qualified appraisal requirement for donations exceeding $5,000.
 
 ## Appraisal Workflow
-1. **Initial Scope & Intake**: Asset type, blockchain network, valuation date, and statutory purpose are confirmed via https://qdav.mba/#quote.
+1. **Initial Scope & Intake**: Asset type, blockchain network, valuation date, and statutory purpose are confirmed via https://qdav.mba/quote/.
 2. **Data Ingestion**: Public wallet addresses, transaction hashes, and custodian statements are reviewed. Zero private keys are ever requested or accepted.
 3. **Market Analysis**: Historical volume-weighted spot pricing, order book depth, liquidity tiers, and smart contract protocol parameters are evaluated.
 4. **Report Preparation**: Narrative appraisal report with USPAP certification, methodology documentation, and signed IRS Form 8283 Section B Part IV.
@@ -33,7 +33,7 @@ The firm publishes a redacted fifteen-page sample of a completed qualified appra
 - SDIRA Annual Valuations & Form 5498 Reporting: https://qdav.mba/#compliance
 - Estate Date of Death & Step-Up Basis Valuations: https://qdav.mba/#scope
 - Digital Asset Litigation & Legal Expert Support: https://qdav.mba/#scope
-- Online Appraisal Intake: https://qdav.mba/#quote
+- Online Appraisal Intake: https://qdav.mba/quote/
 - Security & Privacy Promise: https://qdav.mba/#about
 - Compliance Hub & Regulatory Precedents: https://qdav.mba/#compliance
 
