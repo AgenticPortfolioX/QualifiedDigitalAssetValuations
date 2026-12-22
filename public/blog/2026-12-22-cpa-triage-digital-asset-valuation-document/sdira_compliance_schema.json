@@ -1,0 +1,242 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://qdav.mba/#article-2026-12-22",
+   "headline": "The Triage Before the Appraisal: How a CPA Sorts a Digital Asset Client Into the Right Valuation Document, the Four Thresholds That Trigger a Qualified Appraisal, and the Five Situations Where No Statute Commands One but the Value Still Has to Hold",
+   "description": "Four different documents get called a valuation, and only one of them requires a qualified appraiser's signature. This sets out the threshold ladder in IRC Section 170(f)(11) at $500, $5,000 and $500,000, why digital assets cannot use Form 8283 Section A, the five return situations where no statute commands an appraisal but the value still has to be defensible, and the three questions a CPA asks before calling an appraiser.",
+   "datePublished": "2026-12-22",
+   "dateModified": "2026-12-22",
+   "author": {
+    "@type": "Organization",
+    "@id": "https://qdav.mba/#organization",
+    "name": "Qualified Digital Asset Valuations (QDAV)",
+    "url": "https://qdav.mba"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://qdav.mba/#organization",
+    "name": "Qualified Digital Asset Valuations (QDAV)",
+    "url": "https://qdav.mba"
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://qdav.mba/blog/2026-12-22-cpa-triage-digital-asset-valuation-document/"
+   },
+   "image": "https://qdav.mba/blog/2026-12-22-cpa-triage-digital-asset-valuation-document/feature_image.webp",
+   "about": {
+    "@type": "Thing",
+    "name": "Selecting the valuation document for a digital asset client: qualified appraisal thresholds, Form 8283 Section A and B, and the returns that require no appraisal",
+    "description": "How a CPA, enrolled agent, or tax preparer determines which valuation document a digital asset client needs. Addresses IRC Section 170(f)(11)(A)(i) (no deduction over $500 without substantiation), (A)(ii)(I) (the publicly traded securities exception, defined by Section 6050L(a)(2)(B)), (A)(ii)(II) (reasonable cause), (B) (property description over $500), (C) (qualified appraisal over $5,000), (D) (qualified appraisal attached over $500,000), and (E) (definitions of qualified appraisal and qualified appraiser); IRC Section 6662(g) (substantial estate or gift tax valuation understatement at 65 percent and 40 percent); IRC Section 6501(c)(9) and Treas. Reg. Section 301.6501(c)-1(f)(1), (f)(2)(iv), (f)(3)(i) (adequate disclosure and the appraisal submitted in lieu of the method description); IRC Sections 2031 and 2032 (estate valuation and alternate valuation); IRC Section 2512 (gift valuation); IRC Sections 6035 and 1014(f) (Form 8971 consistent basis); IRC Section 408 and Section 4974 (self-directed IRA value and the distribution shortfall); IRC Sections 7491 and 6662 (burden of proof and accuracy penalties); Treas. Reg. Sections 1.170A-16(d)(4), 1.170A-17(a)(4), (a)(5)(ii), (a)(9) (no percentage-based fee) and (b) (qualified appraiser tests); Instructions for Form 8283 (Rev. December 2025) including Section A and B scope, similar items of property, Part IV Declaration of Appraiser and Part V Donee Acknowledgment; Instructions for Form 706 (Rev. July 2026) Schedule F and the instruction to attach appraisals used; CCA 202302012 (exchange-reported value is not a qualified appraisal; no reasonable cause); Pankratz v. Commissioner; Notice 2014-21; USPAP and the substance and principles requirement; Form 8283, Form 706, Form 709, Form 5498 box 5, Form 8949."
+   },
+   "keywords": [
+    "does my client need a qualified appraisal for crypto",
+    "Form 8283 Section A vs Section B",
+    "qualified appraisal requirements digital assets",
+    "similar items of property $5,000",
+    "who signs Form 8283 Part IV",
+    "Form 706 digital assets appraisal",
+    "adequate disclosure Form 709 crypto",
+    "Form 5498 year-end value",
+    "exchange statement is not an appraisal",
+    "qualified appraisal",
+    "fair market value",
+    "USPAP Compliant",
+    "IRS Section 170",
+    "Defensible Data"
+   ],
+   "articleSection": "Client Education for Attorneys & CPAs",
+   "wordCount": 4797,
+   "inLanguage": "en-US",
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://qdav.mba/#faq-2026-12-22",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Does a $6,000 cryptocurrency donation need a qualified appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. A claimed deduction above $5,000 requires a qualified appraisal under IRC Section 170(f)(11)(C) and a Section B filing. Digital assets are not among the exceptions in Section 170(f)(11)(A)(ii)(I), and CCA 202302012 concludes that neither the exchange-reported value nor the reasonable-cause exception substitutes for the appraisal. The appraisal must be signed no earlier than 60 days before the contribution and received before the return is due."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is Form 8283 an appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. The Instructions for Form 8283 state that the form is an appraisal summary and not an appraisal. The qualified appraisal is a separate document prepared to Treasury Regulation Section 1.170A-17(a), signed by a qualified appraiser, and delivered to the donor. For a deduction above $500,000 the appraisal itself is attached to the return; the form is filed in every case above $500."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can a CPA prepare the value instead of an appraiser?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A CPA can prepare a trade reconciliation, and can value property for a gift tax return's adequate disclosure so long as the appraiser requirements of Section 301.6501(c)-1(f)(3)(i) are met. For Form 8283 Section B the individual who signs Part IV must qualify under Section 1.170A-17(b): a recognized designation, or the required education and two years of experience, plus a practice of preparing appraisals for pay. A preparer who meets those tests may sign; most do not."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does a Form 706 require a qualified appraisal for cryptocurrency?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No statute requires one. The gross estate is valued at fair market value on the date of death under Section 2031, or at the alternate valuation date if the executor elects under Section 2032, and the instructions direct the executor to attach any appraisals used to value property on the return. The practical exposure is Section 6662(g), which penalizes an understatement at 65 percent or less by twenty percent and at 40 percent or less by forty percent."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How long does the client have to get the appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The signature must be dated no earlier than 60 days before the contribution, and the donor must receive the appraisal before the return is due, including extensions, or before an amended return is filed if the deduction is first claimed there. An appraisal signed after the gift is permitted and takes the contribution date as its effective date. An appraisal signed more than 60 days before the gift is not a qualified appraisal."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do several small crypto gifts add up to the $5,000 threshold?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Similar items of property donated to the same donee are tested as a group, so a series of gifts that each fall below $5,000 can produce a Section B filing with no appraisal behind it. The instructions treat items of the same general category or type as similar, and then require each item above $100 to be listed separately within the group."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://qdav.mba/#localbusiness",
+   "name": "Qualified Digital Asset Valuations (QDAV)",
+   "legalName": "Renowned Value Restoration LLC",
+   "description": "USPAP-compliant appraisals for cryptocurrencies, NFTs, and complex digital assets for tax, estate, and charitable contribution purposes.",
+   "url": "https://qdav.mba",
+   "telephone": "(248) 313-8955",
+   "email": "appraisals@qdav.mba",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Auburn Hills",
+    "addressRegion": "MI",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Metro Detroit"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Wayne County"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Oakland County"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Genesee County"
+    }
+   ],
+   "priceRange": "$$",
+   "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "opens": "09:00",
+    "closes": "17:00"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/company/qdav",
+    "https://x.com/qdav_mba"
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://qdav.mba/#service",
+   "name": "Digital Asset Valuation Document Triage for Tax Preparers",
+   "description": "USPAP-compliant valuation work under USPAP Standards 9 and 10 that answers the question a preparer asks at intake: which document the return demands. Engagements produce a qualified appraisal under IRC Section 170(f)(11)(C) and Treas. Reg. Section 1.170A-17 where Form 8283 Section B is required, a date-of-death determination for Schedule F of Form 706, an adequate disclosure valuation for Form 709 under Treas. Reg. Section 301.6501(c)-1(f), a year-end value supporting Form 5498 box 5 and the required minimum distribution, and a reconstruction of acquisition records and receipt-date fair market value for a CP2000 response. Each report fixes the valuation effective date to the date of contribution, death, or gift, states the price evidence considered and rejected at the size actually held, and is signed by an appraiser who meets the independence and qualification tests the engagement requires.",
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://qdav.mba/#localbusiness"
+   },
+   "serviceType": "Digital Asset Valuation Document Selection and Qualified Appraisal under USPAP Standards 9 and 10",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": [
+     "CPAs",
+     "Tax Preparers",
+     "Estate Attorneys",
+     "Trusts and Estates Counsel",
+     "Fiduciaries",
+     "Donors",
+     "Charitable Organizations"
+    ]
+   },
+   "areaServed": [
+    "Metro Detroit",
+    "Michigan",
+    "United States"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Digital Asset Valuation Documents for Tax Preparers",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Qualified Appraisal for Form 8283 Section B Over $5,000",
+       "description": "A qualified appraisal under IRC Section 170(f)(11)(C) and Treas. Reg. Section 1.170A-17, signed inside the 60-day window, with the appraiser declaration for Part IV."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Date-of-Death Determination for Schedule F of Form 706",
+       "description": "Fair market value at the date of death or the alternate valuation date under IRC Section 2032, with the price evidence and method an executor can attach."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Gift Tax Adequate Disclosure Valuation for Form 709",
+       "description": "A valuation prepared for adequate disclosure under Treas. Reg. Section 301.6501(c)-1(f)(3), including the method, data, restrictions and discounts required to start the assessment period."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Self-Directed IRA Year-End Value and Distribution Base",
+       "description": "Year-end fair market value supporting the custodian's Form 5498 box 5 report and the required minimum distribution base."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "CP2000 Reconstruction and Receipt-Date Fair Market Value",
+       "description": "Reconstruction of acquisition records, exchange statements, and fair market value on the dates tokens were received as income or staking rewards."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Valuation of Restricted, Locked, Vesting or Illiquid Digital Asset Positions",
+       "description": "A determination for positions whose value cannot be read off a market quotation at the size held."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
