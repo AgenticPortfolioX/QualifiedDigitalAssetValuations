@@ -22,7 +22,7 @@
 ## Pre-publish checks (all passed before handoff)
 
 - Frontmatter begins at byte 0 with `---`; five keys; `category: "QDAV"`; `author: "QDAV"`.
-- Prose-only word count 4,350 (raw 4,606 including the comparison table and frontmatter). Within the 3,000–5,000 QDAV band.
+- Prose-only word count 4,338 (raw 4,594 including the comparison table and frontmatter). Within the 3,000–5,000 QDAV band.
 - Zero em dashes. No banned terms. The phrase "IRS-qualified" does not appear.
 - 6 outbound primary-source links, all HTTP 200: appraisalfoundation.org (USPAP), ecfr.gov (Treas. Reg. 1.170A-17), law.cornell.edu (IRC 170, IRC 6695A), irs.gov (Form 8283, Instructions for Form 8283).
 - 3 internal links: two blog posts (2026-09-29, 2026-11-10) and the `/for-cpas/` CTA. All resolve 200.
