@@ -1,0 +1,256 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://qdav.mba/#article-2026-12-25",
+   "headline": "The Second Opinion Is Not a Second Appraisal: What a USPAP Standard 3 Appraisal Review Concludes, the Five Quality Dimensions a Reviewer Must Test, and Why a Review Memorandum Cannot Stand In for a Qualified Appraisal Under Treasury Regulation Section 1.170A-17",
+   "description": "An appraisal review is its own engagement under Standards 3 and 4 of USPAP, and it ends in an opinion about the quality of another appraiser's work rather than a new value. This sets out what Standards Rule 3-3 requires a reviewer to test, the five quality dimensions applied to a digital asset report, the four things a review can never be, and how a practitioner decides between a review and a new qualified appraisal.",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@type": "Organization",
+    "@id": "https://qdav.mba/#organization",
+    "name": "Qualified Digital Asset Valuations (QDAV)",
+    "url": "https://qdav.mba"
+   },
+   "publisher": {
+    "@type": "Organization",
+    "@id": "https://qdav.mba/#organization",
+    "name": "Qualified Digital Asset Valuations (QDAV)",
+    "url": "https://qdav.mba"
+   },
+   "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://qdav.mba/blog/2026-12-25-uspap-appraisal-review-standard-3-second-opinion/"
+   },
+   "image": "https://qdav.mba/blog/2026-12-25-uspap-appraisal-review-standard-3-second-opinion/feature_image.webp",
+   "about": {
+    "@type": "Thing",
+    "name": "Appraisal review of a digital asset valuation under USPAP Standards 3 and 4, and its relation to the qualified appraisal requirement of IRC Section 170(f)(11)",
+    "description": "How an appraisal review works under USPAP Standards 3 and 4 when the subject property is a cryptocurrency, NFT, or other digital asset position. Addresses Standards Rule 3-1 (general development requirements), Standards Rule 3-2 (problem identification: client and intended users, intended use, purpose including whether the review states the reviewer's own opinion of value, identification of the work under review, extraordinary assumptions and hypothetical conditions, scope of work), Standards Rule 3-3 (opinion on whether the analyses are appropriate and the conclusions credible, whether the report is appropriate and not misleading, reasons for disagreement) and its five quality dimensions of completeness, accuracy, adequacy, relevance, and reasonableness; Standards Rule 4-1 (the review report must be separate from the work under review), Standards Rule 4-2 (review report content, including the date of the review report and clear and conspicuous disclosure of extraordinary assumptions and hypothetical conditions with a statement that their use might have affected the assignment results), Standards Rule 4-3 (signed certification), Standards Rule 4-4 (oral review reports); the USPAP Ethics Rule conduct provision requiring impartiality, objectivity, and independence and prohibiting advocacy of the cause or interest of any party or issue; the USPAP Competency Rule; the USPAP Record Keeping Rule (workfile required for every appraisal or appraisal review assignment; retention of at least five years after preparation or two years after final disposition of a judicial proceeding); Advisory Opinion 41, Use of Technology in an Appraisal or Appraisal Review Assignment, adopted April 23, 2026; Standards 9 and 10 as the standards governing the work under review when the subject is an intangible asset; Treas. Reg. Section 1.170A-17(a)(1) and (a)(2) (qualified appraisal prepared by a qualified appraiser in accordance with generally accepted appraisal standards, defined as the substance and principles of USPAP), (a)(3)(i)(D) (fair market value on the valuation effective date), (a)(3)(v) (signature and date signed), (a)(3)(vi) (appraiser declaration referring to Section 6695A and 31 U.S.C. 330(c)), (a)(4) (signature no earlier than 60 days before the contribution and no later than the return due date), (a)(8) (receipt before the return due date), (a)(9) (no fee based on appraised value), and (b) (qualified appraiser tests and exclusions); IRC Section 170(f)(11); IRC Section 6695A and its penalty computation; Form 8283 Section B and Part IV Declaration of Appraiser; Form 706 Schedule F; Form 709.",
+    "keywords": [
+     "appraisal review",
+     "USPAP Standard 3",
+     "USPAP Standard 4",
+     "qualified appraisal",
+     "digital asset appraisal",
+     "Treas. Reg. 1.170A-17",
+     "IRC 6695A",
+     "advisory opinion 41",
+     "competency rule"
+    ]
+   },
+   "keywords": [
+    "USPAP appraisal review",
+    "appraisal review vs second appraisal",
+    "USPAP Standard 3 appraisal review",
+    "USPAP Standard 4 review report",
+    "can an appraiser review another appraiser's work",
+    "crypto appraisal review",
+    "digital asset appraisal review",
+    "qualified appraisal defective cure",
+    "how to challenge a crypto appraisal value",
+    "appraisal review form 8283",
+    "who can sign form 8283 part IV",
+    "five quality dimensions appraisal review",
+    "qualified appraisal",
+    "fair market value",
+    "USPAP Compliant",
+    "Defensible Data"
+   ],
+   "articleSection": "Appraiser Standards & Professional Practice",
+   "wordCount": 4606,
+   "inLanguage": "en-US",
+   "isAccessibleForFree": true
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://qdav.mba/#faq-2026-12-25",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What is an appraisal review under USPAP?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It is the act of developing and communicating an opinion about the quality of another appraiser's work performed as part of an appraisal or appraisal review assignment. It is governed by Standards 3 and 4 of USPAP, and it is a separate assignment with its own client, intended users, and purpose. It tests whether the work was appropriate and its conclusions credible; it does not revalue the property."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is an appraisal review the same as a second appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. A second appraisal is a new opinion of value, developed independently by an appraiser and reported under the appraisal standards. A review develops an opinion about the quality of work already performed. A reviewer may include their own opinion of value, but the standards treat that opinion as appraisal development in its own right, and the scope must say so before the engagement begins."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can an appraisal review replace a qualified appraisal for Form 8283?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Treasury Regulation 1.170A-17(a)(3) requires the document to state fair market value on the valuation effective date, to carry the appraiser's signature and date, and to contain the prescribed declaration referring to Section 6695A. A review that concludes the work is credible states none of these. A review that also states its own value conclusion may serve as a qualified appraisal only if every element of the regulation is present and the signature falls inside the timing window."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who is allowed to review a digital asset appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A reviewer must be competent for the work under review, meaning the technical knowledge and experience the asset requires, and must be independent of the original appraiser and free of advocacy for any party. An appraiser whose background is real property or tangible personal property may disclose a competency gap, take steps to acquire the knowledge, or decline. For digital assets the competency question is decided before acceptance, and the review report should state the reviewer's experience in valuing the type of property."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the five quality dimensions a reviewer tests?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The commentary to Standards Rule 3-3 names completeness, accuracy, adequacy, relevance, and reasonableness. Completeness tests whether every required analysis was performed or its exclusion explained. Accuracy tests whether figures and dates reconcile. Adequacy tests whether the evidence supports the conclusion. Relevance tests whether the evidence is about the same asset and right. Reasonableness tests whether the conclusion follows from the analysis."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Should a CPA order an appraisal review or a new qualified appraisal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Order a review when the question is whether an existing report is credible and well supported. Order a new qualified appraisal when no qualifying document exists yet, because a review cannot substitute for one and cannot be signed into compliance after the return due date. Where both are true, order both and paper each document for the standard that governs it."
+     }
+    }
+   ]
+  },
+  {
+   "@type": "LocalBusiness",
+   "@id": "https://qdav.mba/#localbusiness",
+   "name": "Qualified Digital Asset Valuations (QDAV)",
+   "legalName": "Renowned Value Restoration LLC",
+   "description": "USPAP-compliant appraisals for cryptocurrencies, NFTs, and complex digital assets for tax, estate, and charitable contribution purposes.",
+   "url": "https://qdav.mba",
+   "telephone": "(248) 313-8955",
+   "email": "appraisals@qdav.mba",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Auburn Hills",
+    "addressRegion": "MI",
+    "addressCountry": "US"
+   },
+   "areaServed": [
+    {
+     "@type": "City",
+     "name": "Metro Detroit"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Wayne County"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Oakland County"
+    },
+    {
+     "@type": "AdministrativeArea",
+     "name": "Genesee County"
+    }
+   ],
+   "priceRange": "$$",
+   "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+     "Monday",
+     "Tuesday",
+     "Wednesday",
+     "Thursday",
+     "Friday"
+    ],
+    "opens": "09:00",
+    "closes": "17:00"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/company/qdav",
+    "https://x.com/qdav_mba"
+   ]
+  },
+  {
+   "@type": "Service",
+   "@id": "https://qdav.mba/#service-appraisal-review",
+   "name": "Appraisal Review of a Digital Asset Valuation under USPAP Standards 3 and 4",
+   "description": "A formal appraisal review of another appraiser's digital asset valuation, developed under USPAP Standard 3 and reported under USPAP Standard 4. The review identifies the work under review, tests the analyses and conclusions against the five quality dimensions of completeness, accuracy, adequacy, relevance, and reasonableness, and reports its findings in a document separate from the work under review with a signed certification. Where the scope includes the reviewer's own opinion of value, that conclusion is developed as an appraisal under USPAP Standards 9 and 10 and can be papered to meet Treas. Reg. Section 1.170A-17(a) only if every required element is present and the signature falls inside the timing window of 1.170A-17(a)(4).",
+   "provider": {
+    "@type": "LocalBusiness",
+    "@id": "https://qdav.mba/#localbusiness"
+   },
+   "serviceType": "Digital Asset Appraisal Review under USPAP Standards 3 and 4",
+   "audience": {
+    "@type": "Audience",
+    "audienceType": [
+     "CPAs",
+     "Tax Preparers",
+     "Estate Attorneys",
+     "Trusts and Estates Counsel",
+     "Fiduciaries",
+     "Executors and Trustees",
+     "Donors",
+     "Charitable Organizations"
+    ]
+   },
+   "areaServed": [
+    "Metro Detroit",
+    "Michigan",
+    "United States"
+   ],
+   "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Digital Asset Appraisal Review Engagements",
+    "itemListElement": [
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Credibility Review of an Existing Digital Asset Appraisal",
+       "description": "A Standards 3 and 4 review limited to whether the analyses are appropriate and the conclusions are credible. Produces a report separate from the work under review with findings sorted by their effect on the conclusion."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Appraisal Review Including the Reviewer's Independent Opinion of Value",
+       "description": "A review that also states the reviewer's own value conclusion, developed under USPAP Standards 9 and 10 and papered for the statutory qualified appraisal elements where the timing window permits."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Review of a Date-of-Death or Contribution-Date Valuation",
+       "description": "A review of the price evidence, timestamp convention, and quantity reconciliation supporting a value fixed to the date of death, the date of gift, or the date of contribution."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Review for an Examination or IDR Response",
+       "description": "A review documenting whether the value relied on for a return is supported by the report's own development, for use in responding to an examiner or in counsel's penalty analysis."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Review of a Restricted, Vesting, or Illiquid Position Valuation",
+       "description": "A review of whether restrictions, lockups, free float, and position size were analyzed as Standards Rule 9-4 requires where they affect credibility."
+      }
+     },
+     {
+      "@type": "Offer",
+      "itemOffered": {
+       "@type": "Service",
+       "name": "Review of an Exchange-Derived or Third-Party Valuation",
+       "description": "A review where the number in the file came from an exchange statement, a pricing feed, or a portfolio tool rather than an appraisal, identifying whether a new qualified appraisal is required instead."
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
